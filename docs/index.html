@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نبض — غرفة الأخبار المباشرة | العراق والعالم</title>
+  <meta name="description" content="منصة أخبار عربية مباشرة مرتبطة بمصادر العراق والعالم مع تحديث تلقائي مستمر للأخبار العاجلة والاقتصاد والرياضة والتكنولوجيا." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Thin auto-refresh progress bar -->
+  <div class="refresh-rail" aria-hidden="true">
+    <div id="refresh-progress" class="refresh-rail-bar"></div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-meta">
+        <span id="today-date" class="utility-date">—</span>
+        <span class="utility-sep" aria-hidden="true">•</span>
+        <span id="live-status" class="live-status" title="حالة الاتصال بالخادم">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="live-status-text">متصل مباشر</span>
+        </span>
+      </div>
+
+      <div class="utility-controls">
+        <label class="interval-control" for="refresh-interval" title="مدة التحديث التلقائي">
+          <span class="interval-label">تحديث كل</span>
+          <select id="refresh-interval" aria-label="مدة التحديث التلقائي">
+            <option value="15">15 ثانية</option>
+            <option value="30">30 ثانية</option>
+            <option value="60" selected>دقيقة</option>
+            <option value="120">دقيقتين</option>
+            <option value="300">5 دقائق</option>
+          </select>
+        </label>
+
+        <span id="countdown-label" class="countdown-label" title="الوقت المتبقي للتحديث القادم">—</span>
+
+        <button id="manual-refresh-btn" class="util-btn" type="button" title="تحديث الأخبار الآن">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+            <polyline points="21 3 21 9 15 9" />
+          </svg>
+          <span>تحديث الآن</span>
+        </button>
+
+        <button id="theme-toggle-btn" class="util-btn icon-only" type="button" aria-label="تبديل المظهر الداكن والفاتح" title="تبديل المظهر">
+          <svg id="theme-icon-moon" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="theme-icon-sun" class="icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Masthead Header -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="#top" id="brand-home" class="brand" aria-label="العودة إلى الرئيسية">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong class="brand-title">نبض</strong>
+          <small class="brand-tagline">غرفة أخبار مباشرة من العراق والعالم</small>
+        </span>
+      </a>
+
+      <div class="masthead-actions">
+        <div class="search-box">
+          <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input id="search-input" type="search" placeholder="ابحث في العناوين أو المصادر..." autocomplete="off" aria-label="البحث في الأخبار" />
+          <button id="search-clear-btn" class="search-clear hidden" type="button" aria-label="مسح البحث">×</button>
+        </div>
+
+        <button id="open-sources-btn" class="action-btn" type="button">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 11a9 9 0 0 1 9 9" />
+            <path d="M4 4a16 16 0 0 1 16 16" />
+            <circle cx="5" cy="19" r="1" />
+          </svg>
+          <span>المصادر</span>
+          <span id="sources-count-badge" class="btn-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breaking News Ticker -->
+  <div class="ticker-bar" aria-label="شريط الأخبار العاجلة">
+    <div class="container ticker-inner">
+      <div class="ticker-label">
+        <span class="ticker-pulse" aria-hidden="true"></span>
+        عاجل
+      </div>
+      <div class="ticker-viewport">
+        <div id="ticker-track" class="ticker-track">
+          <span class="ticker-item">جاري جلب آخر الأخبار من المصادر المعتمدة…</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Category Navigation -->
+  <nav class="cat-nav" aria-label="أقسام الأخبار">
+    <div class="container cat-nav-inner">
+      <div id="category-tabs" class="category-tabs" role="tablist">
+        <button class="cat-tab active" data-category="all" role="tab" aria-selected="true" type="button">
+          الرئيسية <span class="tab-count" data-count-for="all">0</span>
+        </button>
+        <button class="cat-tab" data-category="iraq" role="tab" aria-selected="false" type="button">
+          العراق <span class="tab-count" data-count-for="iraq">0</span>
+        </button>
+        <button class="cat-tab" data-category="world" role="tab" aria-selected="false" type="button">
+          عالمي <span class="tab-count" data-count-for="world">0</span>
+        </button>
+        <button class="cat-tab" data-category="economy" role="tab" aria-selected="false" type="button">
+          اقتصاد <span class="tab-count" data-count-for="economy">0</span>
+        </button>
+        <button class="cat-tab" data-category="sport" role="tab" aria-selected="false" type="button">
+          رياضة <span class="tab-count" data-count-for="sport">0</span>
+        </button>
+        <button class="cat-tab" data-category="tech" role="tab" aria-selected="false" type="button">
+          تكنولوجيا <span class="tab-count" data-count-for="tech">0</span>
+        </button>
+        <button class="cat-tab" data-category="saved" role="tab" aria-selected="false" type="button">
+          المحفوظات <span class="tab-count" data-count-for="saved">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Source Filter Strip -->
+  <div class="source-strip">
+    <div class="container">
+      <div id="source-chips" class="source-chips" aria-label="تصفية حسب المصدر"></div>
+    </div>
+  </div>
+
+  <!-- Floating New Headlines Notification -->
+  <div id="new-items-banner" class="new-banner hidden" role="status" aria-live="polite">
+    <button id="show-new-items-btn" type="button">
+      <span class="new-banner-dot" aria-hidden="true"></span>
+      <span id="new-items-text">وصلت أخبار جديدة — عرض الآن</span>
+    </button>
+  </div>
+
+  <!-- Main Content -->
+  <main id="top" class="container main-content">
+    <h1 class="sr-only">آخر أخبار العراق والعالم — تغطية مباشرة ومحدثة تلقائياً</h1>
+
+    <!-- Status Summary Row -->
+    <div class="feed-meta-row">
+      <div id="feed-heading" class="feed-heading">أبرز الأخبار الآن</div>
+      <div id="feed-updated-text" class="feed-updated">جاري الاتصال بالمصادر…</div>
+    </div>
+
+    <!-- Loading Skeleton -->
+    <div id="loading-skeleton" class="skeleton-wrap">
+      <div class="skeleton-hero"></div>
+      <div class="skeleton-grid">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
+    </div>
+
+    <!-- Hero Editorial Band -->
+    <section id="hero-section" class="hero-section hidden" aria-label="القصة الرئيسية"></section>
+
+    <!-- News Grid -->
+    <section id="news-grid" class="news-grid" aria-label="قائمة الأخبار"></section>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="empty-state hidden">
+      <svg class="empty-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" />
+        <path d="M18 14h-8" />
+        <path d="M15 18h-5" />
+        <path d="M10 6h8v4h-8V6Z" />
+      </svg>
+      <h2 id="empty-title">لا توجد أخبار مطابقة</h2>
+      <p id="empty-desc">جرّب تغيير البحث أو اختيار قسم آخر أو تفعيل المزيد من المصادر.</p>
+      <button id="reset-filters-btn" class="primary-btn" type="button">عرض جميع الأخبار</button>
+    </div>
+
+    <!-- Load More -->
+    <div id="load-more-wrap" class="load-more-wrap hidden">
+      <button id="load-more-btn" class="secondary-btn" type="button">عرض المزيد من الأخبار</button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>نبض</strong> — منصة تجمع الأخبار تلقائياً من خلاصات RSS الرسمية للمصادر العربية والعراقية وتحدّثها باستمرار.
+      </div>
+      <div id="footer-stats" class="footer-stats">—</div>
+    </div>
+  </footer>
+
+  <!-- Article Reader Modal -->
+  <div id="reader-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="modal-backdrop" data-close-reader></div>
+    <article class="modal-dialog reader-dialog">
+      <button class="modal-close" type="button" data-close-reader aria-label="إغلاق">×</button>
+      <div class="reader-media">
+        <img id="reader-image" src="" alt="" />
+        <span id="reader-cat-badge" class="cat-badge"></span>
+      </div>
+      <div class="reader-body">
+        <div class="reader-meta">
+          <span id="reader-source" class="source-pill"></span>
+          <span id="reader-time" class="reader-time"></span>
+        </div>
+        <h2 id="reader-title" class="reader-title"></h2>
+        <p id="reader-summary" class="reader-summary"></p>
+        <div class="reader-actions">
+          <a id="reader-link" class="primary-btn" href="#" target="_blank" rel="noopener noreferrer">
+            اقرأ المقال كاملاً في المصدر ↗
+          </a>
+          <button id="reader-bookmark-btn" class="secondary-btn" type="button">حفظ الخبر</button>
+          <button id="reader-copy-btn" class="secondary-btn" type="button">نسخ الرابط</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- Sources Manager Drawer -->
+  <aside id="sources-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="sources-drawer-title">
+    <div class="drawer-backdrop" data-close-sources></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <h2 id="sources-drawer-title">إدارة المصادر المباشرة</h2>
+          <p class="drawer-subtitle">فعّل أو أوقف أي مصدر، أو أضف رابط RSS خاص بك.</p>
+        </div>
+        <button class="modal-close static" type="button" data-close-sources aria-label="إغلاق">×</button>
+      </div>
+
+      <form id="add-source-form" class="add-source-form">
+        <h3>إضافة مصدر RSS جديد</h3>
+        <div class="form-row">
+          <input id="custom-source-name" type="text" placeholder="اسم المصدر (مثلاً: قناة الشرقية)" required maxlength="60" />
+          <select id="custom-source-category" aria-label="القسم">
+            <option value="iraq">العراق</option>
+            <option value="world" selected>عالمي</option>
+            <option value="economy">اقتصاد</option>
+            <option value="sport">رياضة</option>
+            <option value="tech">تكنولوجيا</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <input id="custom-source-url" type="url" placeholder="https://example.com/rss.xml" dir="ltr" required />
+          <button id="add-source-submit" class="primary-btn" type="submit">إضافة</button>
+        </div>
+        <p id="add-source-feedback" class="form-feedback hidden"></p>
+      </form>
+
+      <div id="sources-list" class="sources-list"></div>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -9,11 +9,11 @@ const CATEGORY_LABELS = {
 };
 
 const FALLBACK_IMAGES = {
-  iraq: '/assets/iraq.jpg',
-  world: '/assets/world.jpg',
-  economy: '/assets/economy.jpg',
-  sport: '/assets/sports.jpg',
-  tech: '/assets/economy.jpg',
+  iraq: './assets/iraq.jpg',
+  world: './assets/world.jpg',
+  economy: './assets/economy.jpg',
+  sport: './assets/sports.jpg',
+  tech: './assets/economy.jpg',
 };
 
 const PAGE_SIZE = 24;
@@ -535,12 +535,29 @@ function closeSourcesDrawer() {
   document.body.style.overflow = '';
 }
 
+const IS_STATIC_HOST = /\.github\.io$/i.test(window.location.hostname);
+
 async function fetchNews({ showBannerIfNew = false, newIds = [], force = false } = {}) {
   try {
-    const url = force ? '/api/news?force=1' : '/api/news';
-    const res = await fetch(url, { cache: 'no-store' });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
+    let data = null;
+    if (!IS_STATIC_HOST && !state.staticMode) {
+      const url = force ? '/api/news?force=1' : '/api/news';
+      const res = await fetch(url, { cache: 'no-store' });
+      if (res.ok) {
+        data = await res.json();
+      } else {
+        state.staticMode = true;
+      }
+    } else {
+      state.staticMode = true;
+    }
+
+    if (state.staticMode) {
+      const staticRes = await fetch(`./data/news.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (!staticRes.ok) throw new Error(`HTTP ${staticRes.status}`);
+      data = await staticRes.json();
+      data.serverless = true;
+    }
 
     const prevIds = new Set(state.items.map((i) => i.id));
     const prevCount = state.items.length;
@@ -615,15 +632,20 @@ async function triggerManualRefresh() {
   els.manualRefreshBtn.classList.add('spinning');
   els.manualRefreshBtn.disabled = true;
   try {
-    const res = await fetch('/api/refresh', { method: 'POST' });
-    const data = await res.json();
-    await fetchNews({ force: true });
-    if (data.throttled) {
-      showToast('الأخبار محدثة بالفعل منذ لحظات');
-    } else if (data.newCount > 0) {
-      showToast(`تم جلب ${data.newCount} أخبار جديدة`);
+    if (state.staticMode || IS_STATIC_HOST) {
+      await fetchNews({ force: true });
+      showToast('تم فحص آخر الأخبار المحدّثة');
     } else {
-      showToast('تم فحص جميع المصادر — أنت على آخر الأخبار');
+      const res = await fetch('/api/refresh', { method: 'POST' });
+      const data = await res.json();
+      await fetchNews({ force: true });
+      if (data.throttled) {
+        showToast('الأخبار محدثة بالفعل منذ لحظات');
+      } else if (data.newCount > 0) {
+        showToast(`تم جلب ${data.newCount} أخبار جديدة`);
+      } else {
+        showToast('تم فحص جميع المصادر — أنت على آخر الأخبار');
+      }
     }
   } catch {
     showToast('تعذر التحديث الآن، حاول مرة أخرى');
@@ -634,7 +656,7 @@ async function triggerManualRefresh() {
 }
 
 function connectSSE() {
-  if (state.serverless) return;
+  if (state.serverless || state.staticMode || IS_STATIC_HOST) return;
   if (state.eventSource) {
     state.eventSource.close();
   }
@@ -735,6 +757,12 @@ function bindEvents() {
 
   els.refreshInterval.addEventListener('change', async () => {
     const sec = Number(els.refreshInterval.value);
+    if (state.staticMode || IS_STATIC_HOST) {
+      state.refreshIntervalSec = sec;
+      startServerlessPolling();
+      showToast(`تم ضبط التحديث التلقائي كل ${sec >= 60 ? `${sec / 60} دقيقة` : `${sec} ثانية`}`);
+      return;
+    }
     try {
       const res = await fetch('/api/settings', {
         method: 'POST',
