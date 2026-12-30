@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "c21cd9e7b1a1d8",
+      "title": "أرقام قياسية وجدل وحضور دولي: حصاد السينما العربية في 2026",
+      "summary": "تجاوز شباك التذاكر السعودي مليار ريال (نحو 266.67 مليون دولار) للمرة الأولى، وسجّلت مصر نحو 2.532 مليار جنيه (نحو 47.12 مليون دولار)، وأثارت أعمال عدة جدلًا نقديًا، وشاركت أفلام عربية في تظاهرات كان وفينيسيا.",
+      "link": "https://arabic.cnn.com/entertainment/article/2026/12/30/arab-cinema-2026-records-controversy-global-presence",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354061.jpg",
+      "publishedAt": "2026-12-30T19:41:02.000Z",
+      "publishedMs": 1798659662000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "منوعات"
+    },
+    {
+      "id": "dfab7a24dc59be",
+      "title": "قبل سنوات من النوبة القلبية.. تقنية ترصد الخطر الصامت",
+      "summary": "طوّر فريق دولي من العلماء، بقيادة باحثين من جامعة أكسفورد، أداة تعتمد على الذكاء الاصطناعي، تساعد الأطباء على رصد المؤشرات التحذيرية لأمراض القلب والأوعية الدموية.",
+      "link": "https://www.skynewsarabia.com/technology/1914714-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%A8%D9%8A%D8%A9-%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D8%AE%D8%B7%D8%B1-%D8%A7%D9%84%D8%B5%D8%A7%D9%85%D8%AA",
+      "image": "",
+      "publishedAt": "2026-12-30T19:09:48.000Z",
+      "publishedMs": 1798657788000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "526d2889040e94",
+      "title": "آيزنكوت: أهداف الحرب المستمرة على جبهات متعددة لم تتحقق بعد",
+      "summary": "تعهد رئيس الوزراء الإسرائيلي غادي آيزنكوت، الأربعاء، بصياغة \"مفهوم جديد للأمن القومي\" لحماية إسرائيل خلال الـ140 يوما المقبلة، مشيرا إلى أن أهداف الحرب المستمرة على جبهات متعددة لم تتحقق بعد.",
+      "link": "https://www.skynewsarabia.com/world/1914719-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9-%D8%AA%D8%AA%D8%AD%D9%82%D9%82",
+      "image": "",
+      "publishedAt": "2026-12-30T19:08:49.000Z",
+      "publishedMs": 1798657729000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
       "id": "71059b1ded25a6",
       "title": "إثيوبيا ترد على تصريحات وزير خارجية بريطانيا بشأن هجمات الدعم السريع",
       "summary": "قالت وزارة الخارجية الإثيوبية إن ضربات للجيش السوداني أدت إلى مقتل وإصابة العشرات في مناطق إثيوبية حدودية، الأحد الماضي، في معرض تعبيرها عن \"استيائها\" من بيان لوزير الخارجية البريطاني إد ميليباند.",
@@ -440,6 +495,25 @@
       "rawCategory": ""
     },
     {
+      "id": "ae095dc43e9653",
+      "title": "ساعات صدام الأخيرة.. لأول مرة أحد منفذي الإعدام يكشف أسرار ليلة التنفيذ",
+      "summary": "بعد عقدين من إعدام صدام حسين، يكشف وثائقي \"ساعات صدام الأخيرة\" شهادات حصرية لمسؤولين وأحد منفذي الحكم، الذي يتحدث للمرة الأولى، مستعرضا كواليس القرار العراقي والدور الأمريكي.",
+      "link": "https://www.aljazeera.net/politics/2026/12/30/%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-%d8%b5%d8%af%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1%d8%a9-%d9%84%d8%a3%d9%88%d9%84-%d9%85%d8%b1%d8%a9-%d8%a3%d8%ad%d8%af-%d9%85%d9%86%d9%81%d8%b0%d9%8a-2",
+      "image": "",
+      "publishedAt": "2026-12-30T16:23:01.000Z",
+      "publishedMs": 1798647781000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "iraq",
+      "categories": [
+        "world",
+        "iraq"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
       "id": "f899928a834b93",
       "title": "الجيش الإسرائيلي يعلن استهداف حافلة تحمل أسلحة لحزب الله قرب طرابلس بشمال لبنان",
       "summary": "أعلن الجيش الإسرائيلي الأربعاء استهداف مركبة تقلّ شحنة من \"الوسائل القتالية\" التابعة لحزب الله في طرابلس، كبرى مدن شمال لبنان، وهي الضربة الأولى من نوعها في هذه المنطقة منذ آذار/مارس 2026. وتأتي هذه الغارة بعد أيّام من غارة إسرائيلية استهدفت منطقة تقع جنوب…",
@@ -474,6 +548,25 @@
         "world"
       ],
       "rawCategory": "العالم"
+    },
+    {
+      "id": "4f3747b7cd52e0",
+      "title": "خرجوا للاحتفال فعادوا في توابيت… 10 رحلات أودت بحياة نجوم الرياضة",
+      "summary": "أعادت وفاة حارس سانتوس في نزهة عائلية إلى الأذهان حكايات نجوم رحلوا خارج الملاعب، أحدهم خرج لتحديد موعد زفافه وآخر توفي بعد عرسه بـ11 يوما وثالث صدمه أحد مشجعيه.",
+      "link": "https://www.aljazeera.net/sport/2026/12/30/%d8%ae%d8%b1%d8%ac%d9%88%d8%a7-%d9%84%d9%84%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84-%d9%81%d8%b9%d8%a7%d8%af%d9%88%d8%a7-%d9%81%d9%8a-%d8%aa%d9%88%d8%a7%d8%a8%d9%8a%d8%aa-10",
+      "image": "",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "publishedMs": 1798646400000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
     },
     {
       "id": "594f1fe22b1b16",
@@ -605,7 +698,7 @@
     {
       "id": "e94cbd81125417",
       "title": "آيزنكوت ينتظر في فندق.. نتنياهو وسارة يرفضان إخلاء مقر رئيس الوزراء بحجة \"الرطوبة\"",
-      "summary": "يتمسك نتنياهو بالبقاء في مقر الإقامة الرسمي لرئيس الوزراء، متذرعا بمشكلات أمنية وتجديدات في منزله الخاص، فيما يضطر خلفه غادي آيزنكوت إلى الإقامة في فندق.",
+      "summary": "يتمسك نتنياهو بالبقاء في مقر الإقامة الرسمي لرئيس الوزراء، متذرعا بمشكلات أمنية وتجديدات في منزله الخاص، في حين يضطر خلفه غادي آيزنكوت إلى الإقامة في فندق.",
       "link": "https://www.aljazeera.net/news/2026/12/30/%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%8a%d9%86%d8%aa%d8%b8%d8%b1-%d9%81%d9%8a-%d9%81%d9%86%d8%af%d9%82-%d9%86%d8%aa%d9%86%d9%8a%d8%a7%d9%87%d9%88-%d9%88%d8%b3%d8%a7%d8%b1%d8%a9",
       "image": "",
       "publishedAt": "2026-12-30T15:38:31.000Z",
@@ -1120,44 +1213,6 @@
       "rawCategory": "ثقافة"
     },
     {
-      "id": "d72806cfad778e",
-      "title": "دبلوماسي سوري سابق: إسرائيل تمهد لاستيطان جنوب سوريا وهذا مشروعها هناك",
-      "summary": "من قمة جبل الشيخ إلى مجرى نهر اليرموك، يمتد شريط حدودي بطول نحو 75 كيلومترا نظمه اتفاق فك الاشتباك لعام 1974 تحت رقابة أممية.",
-      "link": "https://www.aljazeera.net/video/scales/2026/12/30/%d8%af%d8%a8%d9%84%d9%88%d9%85%d8%a7%d8%b3%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a-%d8%b3%d8%a7%d8%a8%d9%82-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d8%aa%d9%85%d9%87%d8%af",
-      "image": "",
-      "publishedAt": "2026-12-30T14:26:43.000Z",
-      "publishedMs": 1798640803000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "3437ac9cbb5599",
-      "title": "بين نقص الغاز وحرق المازوت.. تلوث الجو يثقل أنفاس سكان طهران",
-      "summary": "يفاقم نقص الغاز وحرق المازوت تلوث هواء طهران إلى مستوى غير صحي للجميع، مما يزيد من أمراض الجهاز التنفسي بعد عام عُزِيت فيه نحو 56 ألف وفاة إلى التلوث في إيران.",
-      "link": "https://www.aljazeera.net/science/2026/12/30/%d8%a8%d9%8a%d9%86-%d9%86%d9%82%d8%b5-%d8%a7%d9%84%d8%ba%d8%a7%d8%b2-%d9%88%d8%ad%d8%b1%d9%82-%d8%a7%d9%84%d9%85%d8%a7%d8%b2%d9%88%d8%aa-%d8%aa%d9%84%d9%88%d8%ab-%d8%a7%d9%84%d8%ac%d9%88",
-      "image": "",
-      "publishedAt": "2026-12-30T14:15:13.000Z",
-      "publishedMs": 1798640113000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "tech",
-      "categories": [
-        "world",
-        "tech",
-        "economy"
-      ],
-      "rawCategory": "علوم"
-    },
-    {
       "id": "941cf9681ec533",
       "title": "وفاة حارس مرمى سانتوس البرازيلي ونجله ووالدته إثر حادث بحري",
       "summary": "أعلن نادي سانتوس البرازيلي عبر حسابه في منصة \"إكس\"، الأربعاء، وفاة حارس مرماه ديوجينيس فينيسيوس، إثر حادث تصادم بين قاربين قبالة شاطئ دوس أوسوس في مدينة أرماساو دوس بوزيوس التابعة لولاية ريو دي جانيرو.",
@@ -1238,13 +1293,12 @@
       "image": "",
       "publishedAt": "2026-12-30T13:46:04.000Z",
       "publishedMs": 1798638364000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-sport",
+      "sourceName": "سكاي نيوز — رياضة",
+      "sourceShort": "سكاي رياضة",
+      "sourceColor": "#15803d",
+      "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": ""
@@ -1366,13 +1420,12 @@
       "image": "",
       "publishedAt": "2026-12-30T13:19:25.000Z",
       "publishedMs": 1798636765000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-sport",
+      "sourceName": "سكاي نيوز — رياضة",
+      "sourceShort": "سكاي رياضة",
+      "sourceColor": "#15803d",
+      "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": ""
@@ -1667,24 +1720,6 @@
         "world"
       ],
       "rawCategory": "ستايل"
-    },
-    {
-      "id": "e11262e04cb8b3",
-      "title": "بعد الضربات.. خريطة ترصد تحركات الطائرات العسكرية الأمريكية حول كوبا",
-      "summary": "تُظهر بيانات تتبّع الرحلات الجوية أن القوات الجوية الأمريكية واصلت عملياتها حول كوبا منذ الضربات التي وقعت صباح الاثنين.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/30/us-force-operations-flights-cuba-infographic",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_14,w_7640,h_4297,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354029.jpg",
-      "publishedAt": "2026-12-30T11:37:15.000Z",
-      "publishedMs": 1798630635000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "012a8a73cf90f2",
@@ -3253,24 +3288,6 @@
       "rawCategory": ""
     },
     {
-      "id": "27068f6e5e0757",
-      "title": "ماذا يفعل تناول الموز بضغط الدم؟",
-      "summary": "يتميز الموز بغناه بالبوتاسيوم، وهو معدن قد يساعد في الحفاظ على مستويات صحية لضغط الدم، غير أن فوائده قد تختلف تبعا للاحتياجات الصحية والأهداف الخاصة بكل شخص.",
-      "link": "https://www.skynewsarabia.com/technology/1913896-%D9%8A%D9%81%D8%B9%D9%84-%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%B2-%D8%A8%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%85",
-      "image": "",
-      "publishedAt": "2026-12-27T07:57:50.000Z",
-      "publishedMs": 1798358270000,
-      "sourceId": "skynews-tech",
-      "sourceName": "سكاي نيوز — تكنولوجيا",
-      "sourceShort": "سكاي تقنية",
-      "sourceColor": "#334155",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "55d74d6f31c659",
       "title": "كيف يغيّر الحمل دماغ المرأة؟ وما الذي يحدث له؟",
       "summary": "يمكن أن يؤدي الحمل إلى انخفاض المادة الرمادية في الدماغ بنحو 5%. ويعتقد العلماء أن هذا التغيير قد يكون جزءاً من استعداد الدماغ للتحول إلى مرحلة الأبوة والأمومة.",
@@ -3508,12 +3525,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 192,
-    "iraq": 16,
+    "all": 193,
+    "iraq": 17,
     "world": 97,
-    "economy": 34,
-    "sport": 54,
-    "tech": 41
+    "economy": 33,
+    "sport": 55,
+    "tech": 40
   },
   "sources": [
     {
@@ -3528,8 +3545,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 694,
-        "checkedAt": "2026-12-30T19:07:29.518Z",
+        "latencyMs": 1303,
+        "checkedAt": "2026-12-30T19:59:11.203Z",
         "error": null
       }
     },
@@ -3545,8 +3562,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 211,
-        "checkedAt": "2026-12-30T19:07:29.086Z",
+        "latencyMs": 521,
+        "checkedAt": "2026-12-30T19:59:10.698Z",
         "error": null
       }
     },
@@ -3562,8 +3579,8 @@
       "status": {
         "ok": true,
         "count": 17,
-        "latencyMs": 387,
-        "checkedAt": "2026-12-30T19:07:29.263Z",
+        "latencyMs": 634,
+        "checkedAt": "2026-12-30T19:59:10.812Z",
         "error": null
       }
     },
@@ -3579,8 +3596,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 216,
-        "checkedAt": "2026-12-30T19:07:29.094Z",
+        "latencyMs": 512,
+        "checkedAt": "2026-12-30T19:59:10.692Z",
         "error": null
       }
     },
@@ -3596,8 +3613,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 319,
-        "checkedAt": "2026-12-30T19:07:29.198Z",
+        "latencyMs": 478,
+        "checkedAt": "2026-12-30T19:59:10.659Z",
         "error": null
       }
     },
@@ -3613,8 +3630,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 219,
-        "checkedAt": "2026-12-30T19:07:29.099Z",
+        "latencyMs": 522,
+        "checkedAt": "2026-12-30T19:59:10.704Z",
         "error": null
       }
     },
@@ -3630,8 +3647,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 443,
-        "checkedAt": "2026-12-30T19:07:29.324Z",
+        "latencyMs": 493,
+        "checkedAt": "2026-12-30T19:59:10.676Z",
         "error": null
       }
     },
@@ -3647,8 +3664,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 329,
-        "checkedAt": "2026-12-30T19:07:29.210Z",
+        "latencyMs": 510,
+        "checkedAt": "2026-12-30T19:59:10.694Z",
         "error": null
       }
     },
@@ -3664,8 +3681,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 361,
-        "checkedAt": "2026-12-30T19:07:29.243Z",
+        "latencyMs": 497,
+        "checkedAt": "2026-12-30T19:59:10.682Z",
         "error": null
       }
     },
@@ -3681,8 +3698,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 329,
-        "checkedAt": "2026-12-30T19:07:29.213Z",
+        "latencyMs": 569,
+        "checkedAt": "2026-12-30T19:59:10.755Z",
         "error": null
       }
     },
@@ -3698,8 +3715,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 287,
-        "checkedAt": "2026-12-30T19:07:29.172Z",
+        "latencyMs": 520,
+        "checkedAt": "2026-12-30T19:59:10.707Z",
         "error": null
       }
     },
@@ -3715,14 +3732,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 489,
-        "checkedAt": "2026-12-30T19:07:29.374Z",
+        "latencyMs": 514,
+        "checkedAt": "2026-12-30T19:59:10.702Z",
         "error": null
       }
     }
   ],
-  "totalAll": 192,
-  "lastUpdated": "2026-12-30T19:07:29.519Z",
+  "totalAll": 193,
+  "lastUpdated": "2026-12-30T19:59:11.204Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
