@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "c366898853e693",
+      "title": "🔴مباشر: الرئيس الكوبي يرفض \"الخضوع للإمبراطورية\" الأمريكية ويؤكد أن مسيرات هافانا لم تشكل يوما تهديدا لواشنطن",
+      "summary": "",
+      "link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261230-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%82%D9%88%D9%84-%D8%A5%D9%86-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D8%AC%D8%B1%D9%8A-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D8%AC%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D9%88%D8%A8%D8%A7",
+      "image": "",
+      "publishedAt": "2026-12-30T15:32:14.000Z",
+      "publishedMs": 1798644734000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
       "id": "2a5e0e8ba6cfb9",
       "title": "طائرة مُسيرة تهاجم حافلة شمالي لبنان.. والجيش الإسرائيلي: استهدفنا \"شحنة أسلحة\"",
       "summary": "تعرضت حافلة لنقل الركاب لهجوم بطائرة مسيرة على طريق أوتوستراد طرابلس بشمالي لبنان، الأربعاء، بحسب الوكالة الوطنية للإعلام.",
@@ -1800,24 +1818,6 @@
       "rawCategory": ""
     },
     {
-      "id": "ab587ca050c5ca",
-      "title": "اليمن: قتلى في قصف على المخا وتصعيد عسكري حوثي يمتد إلى السعودية",
-      "summary": "قالت وكالة ​سبأ اليمنية التابعة للحوثيين اليوم الاثنين ​إن ‌10 أشخاص على ‌الأقل قتلوا وأصيب آخرون في ما وصفته بأنه ​هجوم سعودي ‌على مدينة المخا الساحلية المطلة ‌على البحر ​الأحمر قرب مضيق باب المندب، مضيفة ​أن العدد ​مرشح للزيادة.",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261230-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%82%D8%AA%D9%84%D9%89-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AE%D8%A7-%D9%88%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%AD%D9%88%D8%AB%D9%8A-%D9%8A%D9%85%D8%AA%D8%AF-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
-      "image": "https://s.france24.com/media/display/5b7e501a-042d-11f2-b181-595a5dbdf734/w:1024/p:16x9/AR-20261230-080522-080649-CS.jpg",
-      "publishedAt": "2026-12-30T09:31:15.000Z",
-      "publishedMs": 1798623075000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "d237802e12c89c",
       "title": "محاولة اجتياز امتحان بهوية ابن عمه تنتهي بالقبض على شاب داخل كلية ببغداد",
       "summary": "بغداد اليوم - بغداد أوقفت مفارز نجدة المنصور شاباً حاول دخول قاعة امتحانية في إحدى الكليات الجامعية، منتحلاً صفة ابن عمه لأداء الامتحان بدلاً عنه، بعد كشف المحاولة وإبلاغ الشرطة عبر رقم الطوارئ (911). وقالت قيادة شرطة بغداد الكرخ، في بيان تلقته \"بغداد…",
@@ -3529,8 +3529,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 512,
-        "checkedAt": "2026-12-30T15:33:33.895Z",
+        "latencyMs": 583,
+        "checkedAt": "2026-12-30T15:35:11.291Z",
         "error": null
       }
     },
@@ -3546,8 +3546,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 157,
-        "checkedAt": "2026-12-30T15:33:33.587Z",
+        "latencyMs": 249,
+        "checkedAt": "2026-12-30T15:35:11.000Z",
         "error": null
       }
     },
@@ -3563,8 +3563,8 @@
       "status": {
         "ok": true,
         "count": 17,
-        "latencyMs": 152,
-        "checkedAt": "2026-12-30T15:33:33.584Z",
+        "latencyMs": 231,
+        "checkedAt": "2026-12-30T15:35:10.983Z",
         "error": null
       }
     },
@@ -3580,8 +3580,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 134,
-        "checkedAt": "2026-12-30T15:33:33.567Z",
+        "latencyMs": 179,
+        "checkedAt": "2026-12-30T15:35:10.932Z",
         "error": null
       }
     },
@@ -3597,8 +3597,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 145,
-        "checkedAt": "2026-12-30T15:33:33.579Z",
+        "latencyMs": 331,
+        "checkedAt": "2026-12-30T15:35:11.085Z",
         "error": null
       }
     },
@@ -3614,8 +3614,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 157,
-        "checkedAt": "2026-12-30T15:33:33.593Z",
+        "latencyMs": 263,
+        "checkedAt": "2026-12-30T15:35:11.019Z",
         "error": null
       }
     },
@@ -3631,8 +3631,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 136,
-        "checkedAt": "2026-12-30T15:33:33.573Z",
+        "latencyMs": 324,
+        "checkedAt": "2026-12-30T15:35:11.081Z",
         "error": null
       }
     },
@@ -3648,8 +3648,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 107,
-        "checkedAt": "2026-12-30T15:33:33.545Z",
+        "latencyMs": 358,
+        "checkedAt": "2026-12-30T15:35:11.115Z",
         "error": null
       }
     },
@@ -3665,8 +3665,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 115,
-        "checkedAt": "2026-12-30T15:33:33.554Z",
+        "latencyMs": 348,
+        "checkedAt": "2026-12-30T15:35:11.106Z",
         "error": null
       }
     },
@@ -3682,8 +3682,8 @@
       "status": {
         "ok": true,
         "count": 12,
-        "latencyMs": 206,
-        "checkedAt": "2026-12-30T15:33:33.648Z",
+        "latencyMs": 350,
+        "checkedAt": "2026-12-30T15:35:11.110Z",
         "error": null
       }
     },
@@ -3699,8 +3699,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 147,
-        "checkedAt": "2026-12-30T15:33:33.590Z",
+        "latencyMs": 329,
+        "checkedAt": "2026-12-30T15:35:11.090Z",
         "error": null
       }
     },
@@ -3716,14 +3716,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 116,
-        "checkedAt": "2026-12-30T15:33:33.560Z",
+        "latencyMs": 341,
+        "checkedAt": "2026-12-30T15:35:11.102Z",
         "error": null
       }
     }
   ],
   "totalAll": 192,
-  "lastUpdated": "2026-12-30T15:33:33.897Z",
+  "lastUpdated": "2026-12-30T15:35:11.292Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
