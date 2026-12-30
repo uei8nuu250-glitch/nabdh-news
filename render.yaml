@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: nabdh-news
+    runtime: node
+    plan: free
+    buildCommand: echo "No build step needed"
+    startCommand: npm start
+    healthCheckPath: /api/sources
+    envVars:
+      - key: NODE_ENV
+        value: production

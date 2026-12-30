@@ -1,0 +1,122 @@
+[
+  {
+    "id": "baghdad-today",
+    "name": "بغداد اليوم",
+    "shortName": "بغداد اليوم",
+    "url": "https://baghdadtoday.news/rss.xml",
+    "category": "iraq",
+    "color": "#1d4ed8",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "aljazeera",
+    "name": "الجزيرة نت",
+    "shortName": "الجزيرة",
+    "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+    "category": "world",
+    "color": "#c27803",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "bbc-arabic",
+    "name": "BBC عربي",
+    "shortName": "BBC عربي",
+    "url": "https://feeds.bbci.co.uk/arabic/rss.xml",
+    "category": "world",
+    "color": "#b42318",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "france24",
+    "name": "فرانس 24 عربي",
+    "shortName": "فرانس 24",
+    "url": "https://www.france24.com/ar/rss",
+    "category": "world",
+    "color": "#0284c7",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "skynews",
+    "name": "سكاي نيوز عربية",
+    "shortName": "سكاي نيوز",
+    "url": "https://www.skynewsarabia.com/rss.xml",
+    "category": "world",
+    "color": "#991b1b",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "cnn-arabic",
+    "name": "CNN بالعربية",
+    "shortName": "CNN عربية",
+    "url": "https://arabic.cnn.com/api/v1/rss/rss.xml",
+    "category": "world",
+    "color": "#be123c",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "skynews-business",
+    "name": "سكاي نيوز — اقتصاد",
+    "shortName": "سكاي اقتصاد",
+    "url": "https://www.skynewsarabia.com/web/rss/business.xml",
+    "category": "economy",
+    "color": "#0f766e",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "france24-business",
+    "name": "فرانس 24 — اقتصاد",
+    "shortName": "فرانس 24 اقتصاد",
+    "url": "https://www.france24.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/rss",
+    "category": "economy",
+    "color": "#0e7490",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "skynews-sport",
+    "name": "سكاي نيوز — رياضة",
+    "shortName": "سكاي رياضة",
+    "url": "https://www.skynewsarabia.com/web/rss/sport.xml",
+    "category": "sport",
+    "color": "#15803d",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "france24-sport",
+    "name": "فرانس 24 — رياضة",
+    "shortName": "فرانس 24 رياضة",
+    "url": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/rss",
+    "category": "sport",
+    "color": "#166534",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "cnn-sport",
+    "name": "CNN — رياضة",
+    "shortName": "CNN رياضة",
+    "url": "https://arabic.cnn.com/api/v1/rss/sport/rss.xml",
+    "category": "sport",
+    "color": "#4d7c0f",
+    "enabled": true,
+    "builtin": true
+  },
+  {
+    "id": "skynews-tech",
+    "name": "سكاي نيوز — تكنولوجيا",
+    "shortName": "سكاي تقنية",
+    "url": "https://www.skynewsarabia.com/web/rss/technology.xml",
+    "category": "tech",
+    "color": "#334155",
+    "enabled": true,
+    "builtin": true
+  }
+]
