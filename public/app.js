@@ -535,21 +535,41 @@ function closeSourcesDrawer() {
   document.body.style.overflow = '';
 }
 
-async function fetchNews({ showBannerIfNew = false, newIds = [] } = {}) {
+async function fetchNews({ showBannerIfNew = false, newIds = [], force = false } = {}) {
   try {
-    const res = await fetch('/api/news', { cache: 'no-store' });
+    const url = force ? '/api/news?force=1' : '/api/news';
+    const res = await fetch(url, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
 
+    const prevIds = new Set(state.items.map((i) => i.id));
     const prevCount = state.items.length;
     state.items = Array.isArray(data.items) ? data.items : [];
     state.sources = Array.isArray(data.sources) ? data.sources : [];
     state.categoryCounts = data.categoryCounts || state.categoryCounts;
     state.lastUpdated = data.lastUpdated;
-    state.nextRefreshAt = data.nextRefreshAt;
-    if (data.refreshIntervalSec) {
-      state.refreshIntervalSec = data.refreshIntervalSec;
-      els.refreshInterval.value = String(data.refreshIntervalSec);
+
+    if (data.serverless) {
+      if (!state.serverless) {
+        state.serverless = true;
+        if (state.eventSource) {
+          state.eventSource.close();
+          state.eventSource = null;
+        }
+        els.liveStatus.classList.remove('offline');
+        els.liveStatusText.textContent = 'متصل مباشر';
+        startServerlessPolling();
+      }
+      state.nextRefreshAt = new Date(Date.now() + state.refreshIntervalSec * 1000).toISOString();
+      if (prevCount > 0 && !newIds.length) {
+        newIds = state.items.filter((i) => !prevIds.has(i.id)).map((i) => i.id);
+      }
+    } else {
+      state.nextRefreshAt = data.nextRefreshAt;
+      if (data.refreshIntervalSec) {
+        state.refreshIntervalSec = data.refreshIntervalSec;
+        els.refreshInterval.value = String(data.refreshIntervalSec);
+      }
     }
 
     if (newIds.length) {
@@ -581,13 +601,23 @@ async function fetchNews({ showBannerIfNew = false, newIds = [] } = {}) {
   }
 }
 
+function startServerlessPolling() {
+  if (state.pollTimer) clearTimeout(state.pollTimer);
+  const intervalMs = Math.max(15, state.refreshIntervalSec) * 1000;
+  state.nextRefreshAt = new Date(Date.now() + intervalMs).toISOString();
+  state.pollTimer = setTimeout(async () => {
+    await fetchNews({ showBannerIfNew: true });
+    startServerlessPolling();
+  }, intervalMs);
+}
+
 async function triggerManualRefresh() {
   els.manualRefreshBtn.classList.add('spinning');
   els.manualRefreshBtn.disabled = true;
   try {
     const res = await fetch('/api/refresh', { method: 'POST' });
     const data = await res.json();
-    await fetchNews();
+    await fetchNews({ force: true });
     if (data.throttled) {
       showToast('الأخبار محدثة بالفعل منذ لحظات');
     } else if (data.newCount > 0) {
@@ -604,6 +634,7 @@ async function triggerManualRefresh() {
 }
 
 function connectSSE() {
+  if (state.serverless) return;
   if (state.eventSource) {
     state.eventSource.close();
   }
@@ -667,6 +698,7 @@ function connectSSE() {
   });
 
   es.onerror = () => {
+    if (state.serverless) return;
     els.liveStatus.classList.add('offline');
     els.liveStatusText.textContent = 'إعادة الاتصال…';
   };
@@ -713,6 +745,7 @@ function bindEvents() {
       if (!res.ok) throw new Error(data.error || 'خطأ');
       state.refreshIntervalSec = data.refreshIntervalSec;
       state.nextRefreshAt = data.nextRefreshAt;
+      if (state.serverless) startServerlessPolling();
       showToast(`تم ضبط التحديث التلقائي كل ${sec >= 60 ? `${sec / 60} دقيقة` : `${sec} ثانية`}`);
     } catch (err) {
       showToast(err.message);

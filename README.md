@@ -15,11 +15,15 @@ npm start
 ```
 ثم افتح المتصفح على `http://localhost:3000`.
 
-## النشر أونلاين مجاناً
-### عبر Render
-1. ارفع هذا المستودع على حسابك في GitHub.
-2. ادخل إلى [Render](https://render.com) واضغط **New → Blueprint** واختر المستودع (سيقرأ ملف `render.yaml` تلقائياً).
-3. خلال دقيقة ستحصل على رابط عام `https://...onrender.com` يشتغل 24/7.
+## النشر أونلاين مجاناً (بدون بطاقة بنكية)
+### عبر Vercel (الأسهل — بدون بطاقة نهائياً وبدون نوم)
+1. افتح [Vercel](https://vercel.com/new) وسجّل دخولك بحساب GitHub.
+2. اختر مستودع `nabdh-news` واضغط **Deploy**.
+3. خلال ثوانٍ تحصل على رابط دائم `https://nabdh-news.vercel.app` يجلب الأخبار مباشرة من المصادر الـ 12 ويتحدث تلقائياً!
+
+### عبر Render (يدوي بدون بطاقة)
+1. ادخل إلى [لوحة Render](https://dashboard.render.com) واضغط **New → Web Service** (لا تستخدم Blueprint إذا طلب بطاقة).
+2. اختر مستودع `nabdh-news`، اختر خطة **Free (\$0)**، وأمر التشغيل `npm start`.
 
 ### عبر Railway
 1. ادخل إلى [Railway](https://railway.app) واضغط **New Project → Deploy from GitHub Repo**.
