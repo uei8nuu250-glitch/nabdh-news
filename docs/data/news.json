@@ -1,6 +1,222 @@
 {
   "items": [
     {
+      "id": "0abd483bb19023",
+      "title": "أحداث لا تُنسى من عام 2026.. يرويها مراسلو CNN",
+      "summary": "من حادث إطلاق النار خلال حفل عشاء مراسلي البيت الأبيض، إلى عملية الإنقاذ داخل كهف في لاوس، ومحاكمة ليندسي كلانسي، وكأس العالم لكرة القدم، يستعيد مذيعو ومراسلو CNN القصص التي بقيت عالقة في أذهانهم خلال عام 2026، ويشرحون أسباب ذلك.",
+      "link": "https://arabic.cnn.com/world/video/2026/12/31/v207941-cnn-reporters-unforgettable-stories-2026",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_201,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354101.jpg",
+      "publishedAt": "2026-12-31T08:45:35.000Z",
+      "publishedMs": 1798706735000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
+      "id": "167d77ddc038b9",
+      "title": "الجيش الإيراني يعلن احتراق 7 ناقلات نفط شرق هرمز ويحذّر من \"وعود ترامب\"",
+      "summary": "أعلنت القوات البحرية للجيش الإيراني، الخميس، اشتعال النيران في 7 ناقلات نفط جراء اصطدامها بألغام بحرية شرق مضيق هرمز، ليرتفع إجمالي عدد الناقلات التي اشتعلت فيها النيران في المنطقة خلال الليلتين الماضيتين إلى 13 ناقلة.",
+      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/the-iranian-military-7-oil-tankers-fire-strait-of-hormuz-trump",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354110.jpg",
+      "publishedAt": "2026-12-31T08:45:30.000Z",
+      "publishedMs": 1798706730000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "a729875412fea8",
+      "title": "سقوط حافلة سياحية في تركيا يودي بحياة 23 شخصاً",
+      "summary": "ذكرت الحكومة أن الحافلة سقطت من ارتفاع 50 متراً في منطقة جبلية شرقي تركيا.",
+      "link": "https://www.bbc.com/arabic/articles/c6x22w5w40ygo",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+      "publishedAt": "2026-12-31T08:38:26.000Z",
+      "publishedMs": 1798706306000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "5c5e3231a3b19c",
+      "title": "المياحي في أول بيان بعد إطلاق سراحه: سألتقي أهالي واسط بعد الزيارة الرجبية",
+      "summary": "بغداد اليوم -بغداد علّق النائب محمد جميل المياحي، في أول بيان له عقب إطلاق سراحه، على ما جرى، معرباً عن شكره للقضاء العراقي، ومؤكداً التزامه بسيادة القانون، فيما أعلن عزمه لقاء أهالي محافظة واسط بعد انتهاء مراسم الزيارة الرجبية. وقال المياحي في بيان نشره…",
+      "link": "https://baghdadtoday.news/308493-.html",
+      "image": "",
+      "publishedAt": "2026-12-31T08:31:07.000Z",
+      "publishedMs": 1798705867000,
+      "sourceId": "baghdad-today",
+      "sourceName": "بغداد اليوم",
+      "sourceShort": "بغداد اليوم",
+      "sourceColor": "#1d4ed8",
+      "category": "iraq",
+      "categories": [
+        "iraq"
+      ],
+      "rawCategory": "محليات"
+    },
+    {
+      "id": "5da940fc5f8f90",
+      "title": "الاستخبارات تفك لغز اختفاء شاب في النجف وتلقي القبض على متهمين بقتله",
+      "summary": "بغداد اليوم - النجف أعلنت وكالة الاستخبارات والتحقيقات الاتحادية، اليوم الخميس، إلقاء القبض على متهمين اثنين بقتل شاب في محافظة النجف، بعد كشف ملابسات اختفائه والعثور على جثته في منطقة زراعية بقضاء الكوفة. وذكرت الوكالة في بيان تلقته \"بغداد اليوم\" ، أن…",
+      "link": "https://baghdadtoday.news/308492-.html",
+      "image": "",
+      "publishedAt": "2026-12-31T08:25:01.000Z",
+      "publishedMs": 1798705501000,
+      "sourceId": "baghdad-today",
+      "sourceName": "بغداد اليوم",
+      "sourceShort": "بغداد اليوم",
+      "sourceColor": "#1d4ed8",
+      "category": "iraq",
+      "categories": [
+        "iraq"
+      ],
+      "rawCategory": "أمن"
+    },
+    {
+      "id": "21fdfb8099cf07",
+      "title": "السفر وسط التوترات الإقليمية بالشرق الأوسط.. 5 نصائح قد تجنبك المفاجآت",
+      "summary": "تسبّبت حرب أمريكا وإسرائيل على إيران بفوضى عارمة في حركة الطيران في الشرق الأوسط وخارجه. وإذا أردت البقاء مستعدًا لأي أزمات محتملة أثناء السفر في موسم العطلات هذا، إليك خطوات ينصح بها الخبراء وأخرى يجب عليك تجنّبها.",
+      "link": "https://arabic.cnn.com/travel/article/2026/12/31/travel-advice-middle-east-tension",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/28/images/353839.jpg",
+      "publishedAt": "2026-12-31T08:22:23.000Z",
+      "publishedMs": 1798705343000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "bf64de087f9c3e",
+      "title": "ترامب يدرس استئناف الضربات على إيران وسط تعثر المفاوضات وتصاعد التوتر في مضيق هرمز",
+      "summary": "كشفت تقارير إعلامية أمريكية، الأربعاء، أن الرئيس دونالد ترامب بحث مع فريقه للأمن القومي إمكانية شن ضربات عسكرية جديدة على إيران، في ظل تزايد استياء واشنطن من الهجمات الإيرانية في مضيق هرمز وتعثر المفاوضات. ويأتي بحث خيار التصعيد العسكري، الذي يهدف وفق موقع…",
+      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+      "image": "https://s.france24.com/media/display/267d93d8-e52b-11f1-b098-6b451f569414/w:1024/p:16x9/AP26324669664616.jpg",
+      "publishedAt": "2026-12-31T08:14:34.000Z",
+      "publishedMs": 1798704874000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "f8849ff7b6fc6a",
+      "title": "آخر المستجدات.. من اجتماع ترامب لدراسة ضربات جديدة ضد إيران إلى رفض كوبا إجراء محادثات مع أمريكا",
+      "summary": "صرح كارلوس فرنانديز دي كوسيو، نائب وزير الخارجية الكوبي، بأنه لا توجد حالياً أي مفاوضات بين هافانا وواشنطن، وذلك في أعقاب الضربات التي شهدتها الدولة الكوبية، الاثنين",
+      "link": "https://arabic.cnn.com/world/article/2026/12/31/cuba-says-no-talks-with-the-us-while-trump-weighs-in-new-iran-strikes-the-latest",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_625,w_7842,h_4411,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354085.jpg",
+      "publishedAt": "2026-12-31T08:08:14.000Z",
+      "publishedMs": 1798704494000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
+      "id": "ae77aa2e1e89f2",
+      "title": "ضربة كوبا.. رسالة تكشف عن قانون \"جدلي\" استند إليه ترامب",
+      "summary": "أرسل البيت الأبيض إخطارا رسميا إلى الكونغرس بشأن الضربات على كوبا، أوضح فيه أن الرئيس الأميركي دونالد ترامب استند إلى قانون \"صلاحيات الحرب\" بشأن استهداف هافانا الإثنين الماضي.",
+      "link": "https://www.skynewsarabia.com/world/1914802-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AC%D8%AF%D9%84%D9%8A-%D8%A7%D8%B3%D8%AA%D9%86%D8%AF-%D8%A5%D9%84%D9%8A%D9%87-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+      "image": "",
+      "publishedAt": "2026-12-31T08:07:03.000Z",
+      "publishedMs": 1798704423000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "f761d8e63cfaa3",
+      "title": "ترامب يدرس شن هجمات جديدة على إيران وسط تعثر المفاوضات",
+      "summary": "يدرس الرئيس الأمريكي دونالد ترامب شن ضربات عسكرية جديدة على إيران، وفق ما أفاد به موقع \"أكسيوس\" وصحيفة \"نيويورك تايمز\" الأربعاء. ويأتي ذلك في ظل تزايد استياء واشنطن من الهجمات الإيرانية في مضيق هرمز وتعثر المفاوضات.",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%B4%D9%86-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA",
+      "image": "https://s.france24.com/media/display/e928e684-04da-11f2-bec5-59ec80bf33d0/w:1024/p:16x9/NW331040-O-01-20261231-01.jpg",
+      "publishedAt": "2026-12-31T08:04:39.000Z",
+      "publishedMs": 1798704279000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "197ea1c8aa8c30",
+      "title": "لحماية الأطفال.. قيود جديدة قد تغير تجربة \"سناب شات\"",
+      "summary": "وافقت شركة \"سناب\" على تسوية تصل إلى 500 مليون دولار، مع التأكيد على فرض قيود جديدة على طريقة استخدام المراهقين لمنصتها \"سناب شات\"، وذلك بعد اتهامات بأن الشركة صممت تطبيقها الشهير بطريقة تجعل الأطفال مدمنين عليه، بجانب تضليلها للجمهور فيما يخص مستوى الأمان.",
+      "link": "https://www.skynewsarabia.com/varieties/1914788-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%82%D9%8A%D9%88%D8%AF-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%BA%D9%8A%D8%B1-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%B3%D9%86%D8%A7%D8%A8-%D8%B4%D8%A7%D8%AA",
+      "image": "",
+      "publishedAt": "2026-12-31T08:00:53.000Z",
+      "publishedMs": 1798704053000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "f23dcc073607ad",
+      "title": "اخترقت الأبواب وقطعت مسافة طويلة.. سيارة تقتحم متجرًا في أمريكا",
+      "summary": "اقتحمت سيارة متجرًا تابعًا لسلسلة “هوبي لوبي” في ولاية كولورادو الأمريكية، بعدما اخترقت أبوابه الأمامية وواصلت سيرها داخل المتجر لمسافة طويلة، قبل أن تتوقف على بُعد نحو 6 أمتار فقط من جداره الخلفي.",
+      "link": "https://arabic.cnn.com/miscellaneous/video/2026/12/31/v207937-car-crashes-colorado-hobby-lobby",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354094.jpg",
+      "publishedAt": "2026-12-31T07:55:48.000Z",
+      "publishedMs": 1798703748000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "متفرقات"
+    },
+    {
       "id": "da53890d615e27",
       "title": "أين تتجه ثروات كبار المستثمرين في 2027؟",
       "summary": "يعيد أثرى مستثمري العالم رسم خريطة محافظهم الاستثمارية لعام 2027 وسط مشهد اقتصادي تحكمه معادلة دقيقة، قوامها الحفاظ على حضور فاعل في طفرة الذكاء الاصطناعي، دون السماح لقطاع التكنولوجيا بالهيمنة الكاملة على الثروات أو تعريضها لهزات التقييمات المبالغ فيها.",
@@ -571,6 +787,25 @@
       "rawCategory": ""
     },
     {
+      "id": "a7bf3e5a679fc1",
+      "title": "حين قصد مسعفو 11 سبتمبر هافانا للعلاج.. كيف صنعت كوبا نظامها الطبي؟",
+      "summary": "قصد عمال إنقاذ أمريكيون من نيويورك هافانا عام 2007 لتلقي العلاج، بعدما تعذّر عليهم تحمّل كلفة العلاج في الولايات المتحدة. وبعد نحو عقدين، تكافح مستشفياتها نقص الدواء والوقود بسبب الحصار الأمريكي.",
+      "link": "https://www.aljazeera.net/politics/2026/12/31/%d8%ad%d9%8a%d9%86-%d9%82%d8%b5%d8%af-%d9%85%d8%b3%d8%b9%d9%81%d9%88-11-%d8%b3%d8%a8%d8%aa%d9%85%d8%a8%d8%b1-%d9%87%d8%a7%d9%81%d8%a7%d9%86%d8%a7-%d9%84%d9%84%d8%b9%d9%84%d8%a7%d8%ac",
+      "image": "",
+      "publishedAt": "2026-12-31T05:23:56.000Z",
+      "publishedMs": 1798694636000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "tech",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "علوم"
+    },
+    {
       "id": "a88ef69c60b8db",
       "title": "إغلاق الجبهات أولا.. كيف يفكر آيزنكوت في ضرب إيران؟",
       "summary": "مع عودة الحديث عن احتمال مهاجمة إيران، يرى المحاضر في أكاديمية الجليل الغربي، موشي إلعاد، أن رئيس الوزراء الإسرائيلي غادي آيزنكوت يعطي الأولوية لإغلاق الجبهات، ويربط أي تحرك عسكري ضد طهران بموقف واشنطن.",
@@ -607,6 +842,25 @@
         "tech"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "b845f56ea1851e",
+      "title": "\"أُلقينا في البحر\".. زوجة حارس سانتوس تكشف تفاصيل مرعبة عن مأساة القارب",
+      "summary": "روت زوجة حارس مرمى سانتوس البرازيلي الراحل تفاصيل مأساوية عن حادث القارب الذي أودى بحياة زوجها وطفلها الرضيع، كاشفة عن ملابسات انقلاب القارب.",
+      "link": "https://www.aljazeera.net/sport/2026/12/31/%d8%b2%d9%88%d8%ac%d8%a9-%d8%ad%d8%a7%d8%b1%d8%b3-%d8%b3%d8%a7%d9%86%d8%aa%d9%88%d8%b3-%d9%81%d8%a7%d8%ac%d8%b9%d8%a9-%d9%85%d8%a3%d8%b3%d8%a7%d9%88%d9%8a%d8%a9",
+      "image": "",
+      "publishedAt": "2026-12-31T05:16:01.000Z",
+      "publishedMs": 1798694161000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
     },
     {
       "id": "bb1375f9483a71",
@@ -663,6 +917,24 @@
       "rawCategory": ""
     },
     {
+      "id": "85ffc17dbe9ff0",
+      "title": "مسنة غزية كفيفة تحفظ القرآن كاملا وتواصل تلاوته في خيام النزوح",
+      "summary": "رغم فقدانها البصر وقسوة النزوح، تواصل المسنة الفلسطينية كريمة أبو شحمة تلاوة القرآن الكريم الذي تحفظه كاملا، داخل خيمتها بقطاع غزة، في قصة تجسد الصبر وقوة التمسك بكتاب الله وسط الحرب.",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d8%b3%d9%86%d8%a9-%d8%ba%d8%b2%d9%8a%d8%a9-%d9%83%d9%81%d9%8a%d9%81%d8%a9-%d8%aa%d8%ad%d9%81%d8%b8-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d9%83%d8%a7%d9%85%d9%84%d8%a7",
+      "image": "",
+      "publishedAt": "2026-12-31T04:47:56.000Z",
+      "publishedMs": 1798692476000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
       "id": "6e81e40a01cfe4",
       "title": "حريق يلتهم مساحة تعادل 900 ملعب كرة قدم.. مروحيات عسكرية تتدخل في هاواي",
       "summary": "شاركت مروحيات تابعة للحرس الوطني في هاواي في مكافحة حريق بالأعشاب والشجيرات قرب منطقة كايلوا كونا في الجزيرة الكبرى، الثلاثاء، حيث ألقت المياه من الجو للسيطرة على النيران.",
@@ -681,6 +953,24 @@
       "rawCategory": "العالم"
     },
     {
+      "id": "12081f4be5a471",
+      "title": "5 علاجات مرتقبة في 2027 تغير ملامح الطب",
+      "summary": "من لقاحات تُصمَّم خصيصى لمرضى السرطان إلى علاجات جينية وتقنيات لاستعادة البصر، يحمل عام 2027 آمالا جديدة لملايين المرضى.. فما أبرز 5 علاجات مرتقبة؟ وما فرص نجاحها؟",
+      "link": "https://www.aljazeera.net/health/2026/12/31/5-%d8%b9%d9%84%d8%a7%d8%ac%d8%a7%d8%aa-%d9%85%d8%b1%d8%aa%d9%82%d8%a8%d8%a9-%d9%81%d9%8a-2027-%d8%aa%d8%ba%d9%8a%d8%b1-%d9%85%d9%84%d8%a7%d9%85%d8%ad-%d8%a7%d9%84%d8%b7%d8%a8",
+      "image": "",
+      "publishedAt": "2026-12-31T04:42:00.000Z",
+      "publishedMs": 1798692120000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "صحة"
+    },
+    {
       "id": "0150c7256d540b",
       "title": "مصادر لـCNN: ترامب يدرس بجدية شن ضربات جديدة على إيران لكنه لم يعطِ الضوء الأخضر بعد",
       "summary": "عقد الرئيس الأمريكي دونالد ترامب اجتماعًا مع كبار المسؤولين في إدارته، بمن فيهم مسؤولون في الحكومة والأمن القومي، لمناقشة الخطوات المقبلة في الحرب مع إيران، وفقًا لما أفاد به مسؤولان في الإدارة الأمريكية لشبكة CNN.",
@@ -697,6 +987,25 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "9e19173c9963bc",
+      "title": "54 ثانية لتنفيذ ركلة جزاء.. لاعب كيني يحول التسديدة إلى عرض كوميدي (فيديو)",
+      "summary": "لقطة غير مألوفة من نهائي بطولة كروية في شرق أفريقيا تشعل مواقع التواصل، بعدما قدم أحد اللاعبين مشهدا استثنائيا قبل تسديد ركلة حاسمة، في واقعة أعادت إلى الواجهة أغرب أساليب تنفيذ ركلات الجزاء.",
+      "link": "https://www.aljazeera.net/sport/2026/12/31/%d8%a3%d8%b7%d9%88%d9%84-%d8%b6%d8%b1%d8%a8%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a1-54-%d8%ab%d8%a7%d9%86%d9%8a%d8%a9-%d9%81%d9%8a%d8%af%d9%8a%d9%88",
+      "image": "",
+      "publishedAt": "2026-12-31T04:33:54.000Z",
+      "publishedMs": 1798691634000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
     },
     {
       "id": "b07d3a3af91721",
@@ -980,13 +1289,12 @@
       "image": "",
       "publishedAt": "2026-12-31T03:27:46.000Z",
       "publishedMs": 1798687666000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-tech",
+      "sourceName": "سكاي نيوز — تكنولوجيا",
+      "sourceShort": "سكاي تقنية",
+      "sourceColor": "#334155",
+      "category": "tech",
       "categories": [
-        "world",
         "tech"
       ],
       "rawCategory": ""
@@ -1084,24 +1392,6 @@
       "rawCategory": "سياحة وسفر"
     },
     {
-      "id": "89b527e543f1d0",
-      "title": "مسؤولون: ترامب لم يحسم قراره بشأن ضرب إيران",
-      "summary": "أفاد مسؤولون أميركيون لصحيفة وول ستريت جورنال بأن الرئيس الأميركي دونالد ترامب، لم يتخذ قرارا نهائيا بشأن استئناف العمليات العسكرية ضد إيران لكنه يدرس شن ضربات جديدة.",
-      "link": "https://www.skynewsarabia.com/world/1914744-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%88%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AD%D8%B3%D9%85-%D9%82%D8%B1%D8%A7%D8%B1%D9%87-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-      "image": "",
-      "publishedAt": "2026-12-31T02:45:51.000Z",
-      "publishedMs": 1798685151000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "9ae5c03b9b6cfd",
       "title": "وكالة إيرانية تنشر صورة تزعم أنها جديدة للمرشد الأعلى مجتبى خامنئي \"للمرة الأولى\"",
       "summary": "نشرت وكالة أنباء تسنيم الإيرانية شبه الرسمية، صورة زعمت أنها لقطة حديثة للمرشد الأعلى، مجتبى خامنئي، وأنها \"تنشر للمرة الأولى\".",
@@ -1118,25 +1408,6 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "2b1e1b1fa9ad1e",
-      "title": "أسطورة الكرة النيجيرية أوكوتشا ينجو بأعجوبة من حادث تحطم طائرة مميت",
-      "summary": "ارتبط اسم أسطورة الكرة النيجيرية جاي جاي أوكوتشا بحادث تحطم طائرة مأساوي في بلاده، خلّف خمسة قتلى، في واقعة كشفت عنها وسائل الإعلام.",
-      "link": "https://www.aljazeera.net/sport/2026/12/31/%d8%a3%d9%88%d9%83%d9%88%d8%b4%d8%a7-%d9%86%d9%8a%d8%ac%d9%8a%d8%b1%d9%8a%d8%a7-%d8%ad%d8%a7%d8%af%d8%ab-%d8%aa%d8%ad%d8%b7%d9%85-%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9",
-      "image": "",
-      "publishedAt": "2026-12-31T02:40:49.000Z",
-      "publishedMs": 1798684849000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
     },
     {
       "id": "4eebea6592791a",
@@ -1158,61 +1429,6 @@
       "rawCategory": ""
     },
     {
-      "id": "afd7c953e3d6b6",
-      "title": "الأردن يطارد \"الشموسة\".. لماذا تواصل مدفأة محظورة حصد الأرواح؟",
-      "summary": "لا يبدو الإقبال على مدافئ \"الشموسة\" منفصلا عن الظروف الاقتصادية والمعيشية للأردنيين، إذ يشكل انخفاض أسعارها عامل جذب للأسر محدودة الدخل، خصوصا في المناطق النائية التي تشتد فيها برودة الشتاء.",
-      "link": "https://www.aljazeera.net/politics/2026/12/31/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%8a%d8%b7%d8%a7%d8%b1%d8%af-%d8%a7%d9%84%d8%b4%d9%85%d9%88%d8%b3%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%88%d8%a7%d8%b5%d9%84",
-      "image": "",
-      "publishedAt": "2026-12-31T01:51:08.000Z",
-      "publishedMs": 1798681868000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "b46e7468f37f60",
-      "title": "أم كلثوم.. امرأة غاب تاريخ ميلادها فلم يتجرأ عليها الزمن",
-      "summary": "مرت 128 عاما على ميلاد أم كلثوم إن صدقت الرواية الأشهر، أو 112 عاما إن صدق الدفتر الحكومي. وبين الرقمين 6 سنوات من عمر سيدة غنت للعمر وللزمن وللمواعيد التي فاتت، ست سنوات ضاعت بين الورق أو خبئت فيه.",
-      "link": "https://www.aljazeera.net/arts/2026/12/31/%d8%a3%d9%85-%d9%83%d9%84%d8%ab%d9%88%d9%85-%d8%a3%d8%b3%d8%b7%d9%88%d8%b1%d8%a9-%d8%ba%d8%a7%d8%a8-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d9%85%d9%8a%d9%84%d8%a7%d8%af%d9%87%d8%a7-%d9%81%d9%84%d9%85",
-      "image": "",
-      "publishedAt": "2026-12-31T01:48:00.000Z",
-      "publishedMs": 1798681680000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "فن"
-    },
-    {
-      "id": "150be0fbe84ed6",
-      "title": "بالفيديو.. الجزائري جوان حجام يوجه رسالة لجماهير برايتون‬ الإنجليزي",
-      "summary": "وجّه الدولي الجزائري جوان حجام رسالة إلى جماهير برايتون، عقب ظهوره أساسيا للمرة الأولى في الدوري الإنجليزي الممتاز أمام توتنهام، في مباراة خطف خلالها الأضواء بأرقام دفاعية لافتة.",
-      "link": "https://www.aljazeera.net/sport/2026/12/31/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d8%af%d8%a7%d9%81%d8%b9-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%ac%d9%88%d8%a7%d9%86-%d8%ad%d8%ac%d8%a7%d9%85",
-      "image": "",
-      "publishedAt": "2026-12-31T01:37:14.000Z",
-      "publishedMs": 1798681034000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
-    },
-    {
       "id": "d64851ae73fa1b",
       "title": "بعد ضربة ترامب.. ما تقييم الاستخبارات الأمريكية لقدرة النظام الكوبي على \"الصمود\"؟",
       "summary": "كشفت 5 مصادر لشبكة CNN أن الاستخبارات الأمريكية تُقدّر أن النظام الكوبي لا يزال راسخاً بقوة، ولا تظهر عليه أي مؤشرات توحي بأنه مهدد بالانهيار، وذلك رغم مرور أكثر من عام على تكثيف الضغوط من قِبل إدارة الرئيس الأمريكي دونالد ترامب.",
@@ -1231,27 +1447,9 @@
       "rawCategory": "العالم"
     },
     {
-      "id": "ca1dc9f55a1eab",
-      "title": "4400 قتيل ومفقود في رحلات الهجرة البحرية خلال عام",
-      "summary": "أظهرت بيانات مفوضية الأمم المتحدة لشؤون اللاجئين أن نحو 90 شخصا كانوا يلقون حتفهم أو يصبحون في عداد المفقودين كل أسبوع، أثناء محاولات محفوفة بالأخطار لعبور البحر في عام 2026.",
-      "link": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-4400-%d9%82%d8%aa%d9%8a%d9%84-%d8%a3%d9%88-%d9%85%d9%81%d9%82%d9%88%d8%af-%d9%81%d9%8a",
-      "image": "",
-      "publishedAt": "2026-12-31T00:50:12.000Z",
-      "publishedMs": 1798678212000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
       "id": "09339568dd29ed",
       "title": "الرئيس الكوبي يتعهّد بعدم \"الخضوع لإمبراطورية\" الولايات المتحدة، ويقول: \"لسنا مستعدين لأن نوصَم بالجبن\"",
-      "summary": "الرئيس الكوبي يقول إن بلاده لن \"تخضع أبدا لإمبراطورية\" الولايات المتحدة، في وقت تلوح فيه واشنطن بإنهاء الحكم الشيوعي عقب قصف جوي استهدف هافانا.",
+      "summary": "الرئيس الكوبي يقول إن بلاده لن \"تخضع أبدا لإمبراطورية\" الولايات المتحدة، في وقت تلوّح واشنطن بإنهاء الحكم الشيوعي عقب قصف جوي استهدف هافانا.",
       "link": "https://www.bbc.com/arabic/articles/ck9qqw4gg3xno",
       "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/a786/live/f4cf7150-04a4-11f2-9322-abe92da59890.jpg",
       "publishedAt": "2026-12-31T00:48:37.000Z",
@@ -1324,24 +1522,6 @@
       "rawCategory": ""
     },
     {
-      "id": "a1d3a3134544af",
-      "title": "حصرياً لـCNN.. تقييم لـCIA عن مسيّرات كوبا يثير تساؤلات حول مبررات ترامب لشن الضربات",
-      "summary": "كشفت 3 مصادر مطلعة على تقييم حديث لوكالة الاستخبارات المركزية الأمريكية (CIA) لشبكة CNNأن التقييم خلص إلى أن الطائرات المسيّرة التي تصنعها كوبا محلياً لا يمكنها الوصول إلى البر الرئيسي للولايات المتحدة",
-      "link": "https://arabic.cnn.com/world/article/2026/12/31/exclusive-recent-cia-assessment-about-cuban-drone-capability",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_629,w_5997,h_3373,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354065.jpg",
-      "publishedAt": "2026-12-30T23:45:09.000Z",
-      "publishedMs": 1798674309000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
-    },
-    {
       "id": "0d1477d2d10fa0",
       "title": "الرئيس الكوبي يتعهد بعدم الخضوع لواشنطن وسط تواصل الإدانات الدولية للضربات الأمريكية على هافانا",
       "summary": "تواصلت، الأربعاء، ردود الفعل الدولية على الضربات الأمريكية التي استهدفت كوبا، فيما بحث الرئيس الروسي فلاديمير بوتين مع نظيره الأمريكي دونالد ترامب الوضع في الجزيرة. وتراوحت المواقف الدولية بين إدانة الهجوم والدعوة إلى الحوار، بينما أثارت الضربات جدلا…",
@@ -1378,60 +1558,6 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "85a5d0090cae08",
-      "title": "اجتماع \"رفيع المستوى\" لإدارة ترامب بشأن إيران.. ومصدران يوضحان لـCNN التفاصيل",
-      "summary": "ذكر مسؤولان في الإدارة الأمريكية، لشبكة CNN، أن الرئيس دونالد ترامب عقد اجتماعاً، الأربعاء، مع كبار مسؤولي إدارته وفريق الأمن القومي لمناقشة الخطوات القادمة تجاه إيران.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/trump-and-cabinet-officials-meet-wednesday-to-discuss-next-steps-on-iran",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_314,w_2996,h_1685,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354064.jpg",
-      "publishedAt": "2026-12-30T21:41:38.000Z",
-      "publishedMs": 1798666898000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "60d128f76c8ff1",
-      "title": "مصر للطيران تصدر بياناً بشأن \"بلاغ كاذب عن عبوة ناسفة على متن رحلة نيويورك\"",
-      "summary": "أعلنت شركة مصر للطيران، الأربعاء، عن ورود بلاغ كاذب للسلطات الأمريكية بمطار كينيدي يفيد بوجود عبوة ناسفة على متن طائرتها المتجهة إلى نيويورك وهي من طراز 900 A350 وعلى متنها 245 راكباً.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/egyptair-statement-regarding-a-false-report-explosive-device-new-york-flight",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354063.jpg",
-      "publishedAt": "2026-12-30T21:09:12.000Z",
-      "publishedMs": 1798664952000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "ee4b80f093638a",
-      "title": "مصادر لـCNN: نتنياهو يرفض إخلاء المسكن الرسمي.. وآيزنكوت يقيم في فندق",
-      "summary": "بعد نحو 3 أسابيع من توليه منصبه، لم ينتقل رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، بعدُ إلى الشقة الواقعة في القدس والتي تُستخدم كمسكن رسمي لرئيس الوزراء؛ وذلك لأن سلفه، بنيامين نتنياهو، يرفض إخلاءها.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/israels-new-prime-minister-is-living-in-a-hotel-because-netanyahu-wont-vacate",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_4494,h_2528,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354062.jpg",
-      "publishedAt": "2026-12-30T20:41:24.000Z",
-      "publishedMs": 1798663284000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
       "id": "25f6c2747bc8b1",
       "title": "ناشط بصري يحتج بطريقة صامتة على تعثر المستشفى التركي في الزبير منذ 14 عاماً",
       "summary": "بغداد اليوم – البصرة عبر الناشط إبراهيم البو حية، اليوم الاربعاء (30 كانون الأول 2026)، عن استيائه من استمرار تعثر مشروع المستشفى التركي في قضاء الزبير بمحافظة البصرة، منذ 14 عاما، مطالبا الجهات المعنية باتخاذ خطوات جدية لإنجاز المشروع ووضع حد لمعاناته…",
@@ -1448,24 +1574,6 @@
         "iraq"
       ],
       "rawCategory": "محليات"
-    },
-    {
-      "id": "c21cd9e7b1a1d8",
-      "title": "أرقام قياسية وجدل وحضور دولي: حصاد السينما العربية في 2026",
-      "summary": "تجاوز شباك التذاكر السعودي مليار ريال (نحو 266.67 مليون دولار) للمرة الأولى، وسجّلت مصر نحو 2.532 مليار جنيه (نحو 47.12 مليون دولار)، وأثارت أعمال عدة جدلًا نقديًا، وشاركت أفلام عربية في تظاهرات كان وفينيسيا.",
-      "link": "https://arabic.cnn.com/entertainment/article/2026/12/30/arab-cinema-2026-records-controversy-global-presence",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354061.jpg",
-      "publishedAt": "2026-12-30T19:41:02.000Z",
-      "publishedMs": 1798659662000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "منوعات"
     },
     {
       "id": "dfab7a24dc59be",
@@ -1577,24 +1685,6 @@
       "rawCategory": ""
     },
     {
-      "id": "b95bef9d6c3858",
-      "title": "تحذير جوي من عواصف رعدية قد تؤثر على سلامة الطيران في الأجواء العراقية",
-      "summary": "بغداد اليوم – بغداد أصدرت الهيئة العامة للأنواء الجوية والرصد الزلزالي، اليوم الأربعاء (30 كانون الأول 2026)، تحذيرا جويا خاصا بالطيران المدني في المجال الجوي العراقي، بسبب وجود سحب رعدية وعواصف جوية قد تؤثر على حركة وسلامة الطيران. وذكرت الهيئة، في…",
-      "link": "https://baghdadtoday.news/308483-.html",
-      "image": "",
-      "publishedAt": "2026-12-30T17:28:15.000Z",
-      "publishedMs": 1798651695000,
-      "sourceId": "baghdad-today",
-      "sourceName": "بغداد اليوم",
-      "sourceShort": "بغداد اليوم",
-      "sourceColor": "#1d4ed8",
-      "category": "iraq",
-      "categories": [
-        "iraq"
-      ],
-      "rawCategory": "محليات"
-    },
-    {
       "id": "3f4ae35b6fb599",
       "title": "مع ارتفاع نشاط الإنفلونزا وكورونا، هل تبدو أعراض الأمراض التنفسية أشدّ هذا الشتاء؟",
       "summary": "بحسب تقرير منظمة الصحة العالمية الصادر في 22 ديسمبر/كانون الأول 2026، ارتفعت نسبة العينات الإيجابية للإنفلونزا عالمياً إلى نحو 20 في المئة، خلال الأسبوع المنتهي في 13 ديسمبر/كانون الأول، فيما ارتفعت نسبة العينات الإيجابية لفيروس كورونا إلى نحو 10 في المئة.",
@@ -1667,24 +1757,6 @@
         "economy"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "68bea3fe664187",
-      "title": "النزاهة تكشف هدر أكثر من ترليون دينار في شركة نفط الشمال وتطيح بـ 11 مسؤولاً في الشركة",
-      "summary": "بغداد اليوم – بغداد أعلنت هيئة النزاهة الاتحادية، اليوم الأربعاء (30 كانون الأول 2026)، إلقاء القبض على 12 متهماً، بينهم ثلاثة مديرين عامين سابقين في شركة نفط الشمال ومسؤولون حاليون وسابقون، على خلفية شبهات فساد وهدر للمال العام في عقد تأهيل حقل القيارة…",
-      "link": "https://baghdadtoday.news/308482-11.html",
-      "image": "",
-      "publishedAt": "2026-12-30T16:25:39.000Z",
-      "publishedMs": 1798647939000,
-      "sourceId": "baghdad-today",
-      "sourceName": "بغداد اليوم",
-      "sourceShort": "بغداد اليوم",
-      "sourceColor": "#1d4ed8",
-      "category": "iraq",
-      "categories": [
-        "iraq"
-      ],
-      "rawCategory": "محليات"
     },
     {
       "id": "f899928a834b93",
@@ -1832,24 +1904,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "b5637fc32aa121",
-      "title": "حصاد 2026... ما أبرز الإنجازات الطبية التي شهدها العام؟",
-      "summary": "مع اقتراب نهاية عام 2026، نتوقف اليوم في أخبار الصحة عند أبرز الإنجازات التي شهدها عالم الطب خلال هذا العام. من علاجات جديدة للسرطان إلى تطورات واعدة في العلاج الجيني وتقنيات استعادة البصر، حمل هذا العام تقدماً علمياً مهماً، وفتح آفاقاً جديدة أمام المرضى.…",
-      "link": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9/20261230-%D8%AD%D8%B5%D8%A7%D8%AF-2026-%D9%85%D8%A7-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%B4%D9%87%D8%AF%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
-      "image": "https://s.france24.com/media/display/09252202-0456-11f2-9d69-dda51d11c6f2/w:1024/p:16x9/AR-20261230-141000-141614-CS.jpg",
-      "publishedAt": "2026-12-30T13:57:21.000Z",
-      "publishedMs": 1798639041000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار الصحة"
-    },
-    {
       "id": "a0249284dcb3b7",
       "title": "حادث بحري مأساوي يخطف حياة حارس سانتوس وأفراد أسرته",
       "summary": "أعلن نادي سانتوس البرازيلي، الأربعاء، وفاة حارس مرماه ديوجينيس فينيسيوس، البالغ من العمر 25 عاما، ونجله الرضيع ووالدته ومربية طفله، إثر حادث زورق سريع قبالة سواحل ولاية ريو دي جانيرو.",
@@ -1884,24 +1938,6 @@
         "sport"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "d78ab3aa950eb8",
-      "title": "الفاتيكان يعلن استقالة رئيس أساقفة الرباط على خلفية اتهامات بالاعتداء الجنسي",
-      "summary": "عيّن البابا ليون الرابع عشر، الأربعاء، الأب ماريو ليون دورادو أسقفا في الكنيسة الكاثوليكية في الرباط عقب استقالة سلفه الكاردينال كريستوبال روميرو على خلفية اتهامات بالاعتداء الجنسي. وكانت وسائل إعلام قد كشفت في تموز/يوليو أن خمس نساء على الأقل اتهمن لوبيز…",
-      "link": "https://www.france24.com/ar/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/20261230-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D9%8A%D9%83%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%84%D8%A9-%D8%A3%D8%B3%D9%82%D9%81-%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7-%D8%A7%D8%AA%D9%87%D8%A7%D9%85-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AC%D9%86%D8%B3-%D9%83%D8%A7%D8%AB%D9%88%D9%84%D9%8A%D9%83%D9%8A%D8%A9",
-      "image": "https://s.france24.com/media/display/7d2e53ca-ef21-11f1-aa3e-3d6b480227b1/w:1024/p:16x9/875bdda75601af76f4ee08ff863e553e6fcea46d.jpg",
-      "publishedAt": "2026-12-30T13:40:32.000Z",
-      "publishedMs": 1798638032000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "مجتمع"
     },
     {
       "id": "ca210f6c1d25a6",
@@ -2411,24 +2447,6 @@
       "category": "tech",
       "categories": [
         "tech"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "b834da90b5fed5",
-      "title": "عام من الاختراقات الرقمية، فهل يحمل 2027 تهديدات أكبر؟",
-      "summary": "من تسريب البيانات الشخصية، واستهداف العمليات البنكية، إلى تعطيل الخدمات الحيوية، شهد عام 2026 سلسلة من الهجمات السيبرانية التي طالت مؤسسات حكومية وشركات مالية وبنى تحتية في أنحاء مختلفة من العالم. ومع التطور المتسارع للذكاء الاصطناعي، تتزايد المخاوف من أن…",
-      "link": "https://www.bbc.com/arabic/articles/c8vg22vxepr4o",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/dc02/live/60e1b390-fa09-11f1-9bd3-41cc38a77406.jpg",
-      "publishedAt": "2026-12-30T04:22:20.000Z",
-      "publishedMs": 1798604540000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -3542,12 +3560,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 194,
+    "all": 195,
     "iraq": 19,
     "world": 97,
     "economy": 34,
     "sport": 54,
-    "tech": 38
+    "tech": 39
   },
   "sources": [
     {
@@ -3562,8 +3580,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 694,
-        "checkedAt": "2026-12-31T07:55:13.986Z",
+        "latencyMs": 657,
+        "checkedAt": "2026-12-31T08:50:07.218Z",
         "error": null
       }
     },
@@ -3579,8 +3597,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 235,
-        "checkedAt": "2026-12-31T07:55:13.700Z",
+        "latencyMs": 200,
+        "checkedAt": "2026-12-31T08:50:06.801Z",
         "error": null
       }
     },
@@ -3596,8 +3614,8 @@
       "status": {
         "ok": true,
         "count": 17,
-        "latencyMs": 354,
-        "checkedAt": "2026-12-31T07:55:13.820Z",
+        "latencyMs": 275,
+        "checkedAt": "2026-12-31T08:50:06.877Z",
         "error": null
       }
     },
@@ -3613,8 +3631,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 281,
-        "checkedAt": "2026-12-31T07:55:13.748Z",
+        "latencyMs": 363,
+        "checkedAt": "2026-12-31T08:50:06.967Z",
         "error": null
       }
     },
@@ -3630,8 +3648,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 399,
-        "checkedAt": "2026-12-31T07:55:13.867Z",
+        "latencyMs": 474,
+        "checkedAt": "2026-12-31T08:50:07.079Z",
         "error": null
       }
     },
@@ -3647,8 +3665,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 282,
-        "checkedAt": "2026-12-31T07:55:13.751Z",
+        "latencyMs": 390,
+        "checkedAt": "2026-12-31T08:50:06.996Z",
         "error": null
       }
     },
@@ -3664,8 +3682,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 401,
-        "checkedAt": "2026-12-31T07:55:13.870Z",
+        "latencyMs": 496,
+        "checkedAt": "2026-12-31T08:50:07.103Z",
         "error": null
       }
     },
@@ -3681,8 +3699,8 @@
       "status": {
         "ok": true,
         "count": 3,
-        "latencyMs": 447,
-        "checkedAt": "2026-12-31T07:55:13.917Z",
+        "latencyMs": 492,
+        "checkedAt": "2026-12-31T08:50:07.099Z",
         "error": null
       }
     },
@@ -3698,8 +3716,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 483,
-        "checkedAt": "2026-12-31T07:55:13.954Z",
+        "latencyMs": 664,
+        "checkedAt": "2026-12-31T08:50:07.272Z",
         "error": null
       }
     },
@@ -3715,8 +3733,8 @@
       "status": {
         "ok": true,
         "count": 11,
-        "latencyMs": 409,
-        "checkedAt": "2026-12-31T07:55:13.881Z",
+        "latencyMs": 516,
+        "checkedAt": "2026-12-31T08:50:07.126Z",
         "error": null
       }
     },
@@ -3732,8 +3750,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 402,
-        "checkedAt": "2026-12-31T07:55:13.874Z",
+        "latencyMs": 442,
+        "checkedAt": "2026-12-31T08:50:07.053Z",
         "error": null
       }
     },
@@ -3749,14 +3767,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 576,
-        "checkedAt": "2026-12-31T07:55:14.049Z",
+        "latencyMs": 542,
+        "checkedAt": "2026-12-31T08:50:07.153Z",
         "error": null
       }
     }
   ],
-  "totalAll": 194,
-  "lastUpdated": "2026-12-31T07:55:14.049Z",
+  "totalAll": 195,
+  "lastUpdated": "2026-12-31T08:50:07.273Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
