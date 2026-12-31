@@ -1,6 +1,335 @@
 {
   "items": [
     {
+      "id": "4825fb4d6ef00e",
+      "title": "عراقجي: إيران مستعدة للعودة إلى الحرب",
+      "summary": "السلطات الإيرانية تنشر أسماء وصور تسعة قادة في البحرية الأمريكية تتهمهم بالهجوم على مدرسة ميناب مع بداية الحرب الأمريكية الإسرائيلية على إيران، وطهران تؤكد اشتعال النيران في سبع ناقلات بعد اصطدامها ​بألغام بحرية في مضيق هرمز.",
+      "link": "https://www.bbc.com/arabic/articles/cmvggnvde7lpo",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/969f/live/7ffc83d0-0504-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-31T13:25:30.000Z",
+      "publishedMs": 1798723530000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "8afbbd4d52b1b7",
+      "title": "بصورة مع الأميرة رجوة وابنتهما.. ولي عهد الأردن يهنئ بالعام الميلادي الجديد",
+      "summary": "نشر ولي العهد الأردني الأمير الحسين بن عبدالله الثاني، الخميس، رسالة تهنئة بالعام الميلادي الجديد عبر حسابه الرسمي على \"إنستغرام\".",
+      "link": "https://arabic.cnn.com/entertainment/article/2026/12/31/jordans-crown-prince-princess-rajwa-iman-new-year",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_8245,h_4638,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354152.jpg",
+      "publishedAt": "2026-12-31T13:14:13.000Z",
+      "publishedMs": 1798722853000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "منوعات"
+    },
+    {
+      "id": "5a986963b8c34b",
+      "title": "حتى أشجار سيؤول ترتدي الصوف شتاءً.. ما السبب؟",
+      "summary": "حلّ موسم ارتداء السترات الصوفية في عاصمة كوريا الجنوبية، سيؤول، وحتى الأشجار تشارك في هذا التقليد. إذ تُحوّل قطع الحياكة الملونة جذوع الأشجار العادية إلى أعمال فنية لافتة للنظر في الشوارع. غيج غولدينغ من CNN ينقل لكم التفاصيل.",
+      "link": "https://arabic.cnn.com/travel/article/2026/12/31/seouls-trees-are-bundling-up-for-winter-literally-digvid-vrtc",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354122.jpg",
+      "publishedAt": "2026-12-31T13:13:10.000Z",
+      "publishedMs": 1798722790000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "cfb5f2109d9c10",
+      "title": "حلوى عربية شتوية محبوبة.. إضافات تجعل المهلبية أكثر صحة",
+      "summary": "المهلبية ليست محبوبة بسبب طعمها اللذيذ فحسب، بل لأنها ترتبط بالذاكرة الشعبية للدول العربية. لكن ما هي الفوائد الغذائية التي تقدمها؟ وكيف يمكننا جعلها أكثر صحة؟ تجيب عن ذلك أخصائية التغذية العلاجية براءة الفراهيد في خطوات سهلة.",
+      "link": "https://arabic.cnn.com/science-and-health/article/2026/12/31/easy-steps-healthier-mahalabia-winter-dessert",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_256,y_1173,w_3982,h_2240,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354131.jpg",
+      "publishedAt": "2026-12-31T13:07:59.000Z",
+      "publishedMs": 1798722479000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "tech",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "علوم وصحة"
+    },
+    {
+      "id": "e161db0ae325f6",
+      "title": "الرئيس الصيني يتوقع نمو اقتصاد بلاده 4.6 بالمئة في 2026",
+      "summary": "أعلن الرئيس الصيني شي جين بينغ، الخميس، أن بلاده نجحت في تحقيق الأهداف والمهام الرئيسية للتنمية الاقتصادية والاجتماعية لعام 2026، متوقعا أن يسجل الاقتصاد الصيني نموا بنحو 4.6 بالمئة خلال العام، مدعوما بقوة الصادرات والتوسع في الصناعات التكنولوجية المتقدمة.",
+      "link": "https://www.skynewsarabia.com/business/1914902-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D9%86%D9%85%D9%88-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A8%D9%84%D8%A7%D8%AF%D9%87-4-6-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-2026",
+      "image": "",
+      "publishedAt": "2026-12-31T13:06:33.000Z",
+      "publishedMs": 1798722393000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "3046208f26a2de",
+      "title": "عراقجي يؤكد استعداد إيران للتصدي لأي هجوم أمريكي عقب تقارير عن بحث ترامب شن ضربات جديدة",
+      "summary": "شدد وزير الخارجية الإيراني عباس عراقجي، الخميس، على أن بلاده مستعدة \"أكثر من أي وقت مضى\" للتصدي لأي هجوم أمريكي جديد، محذرا من تداعياته على المنطقة بأسرها ومتهما واشنطن بعدم الجدية في محادثات إنهاء الحرب. وجاءت تصريحات عراقجي غداة تقارير إعلامية أمريكية…",
+      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A3%D9%8A-%D9%88%D9%82%D8%AA-%D9%85%D8%B6%D9%89",
+      "image": "https://s.france24.com/media/display/dac8733e-2a1b-11f0-86f6-005056a97e36/w:1024/p:16x9/000_42QZ3ZQ.jpg",
+      "publishedAt": "2026-12-31T13:02:10.000Z",
+      "publishedMs": 1798722130000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "449e71f5544410",
+      "title": "ناجيات من سجون الأسد.. معاناة نساء لم تنته بسقوط النظام",
+      "summary": "رغم خروجهن من سجون نظام بشار الأسد، لا تزال سوريات يواجهن معاناة تتجاوز آثار الاعتقال والتعذيب، في ظل وصمة اجتماعية تلاحقهن وتعرقل مساعيهن لإعادة بناء حياتهن واستعادة مكانتهن في المجتمع.",
+      "link": "https://www.skynewsarabia.com/middle-east/1914887-%D9%86%D8%A7%D8%AC%D9%8A%D8%A7%D8%AA-%D8%B3%D8%AC%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D9%86%D8%B3%D8%A7%D8%A1-%D8%AA%D9%86%D8%AA%D9%87-%D8%A8%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85",
+      "image": "",
+      "publishedAt": "2026-12-31T13:01:37.000Z",
+      "publishedMs": 1798722097000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "f14b14da571412",
+      "title": "قنبلة داخل مرطبان زبدة الفول السوداني.. إليك أغرب ما صادرته مطارات أمريكا عام 2026",
+      "summary": "ضبطت إدارة أمن النقل الأمريكية (TSA) هذا العام أشياء متنوعة شملت ثعابين، ومخالب تشبه تلك التي تمتلكها شخصية فريدي كروجر السينمائية، بل وحتى قذائف مدفعية. إليكم قائمة بأغرب 10 أشياء تم ضبطها في عام 2026.",
+      "link": "https://arabic.cnn.com/travel/article/2026/12/31/tsa-top-finds-2026",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354093.jpg",
+      "publishedAt": "2026-12-31T13:01:08.000Z",
+      "publishedMs": 1798722068000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "0158da7987d535",
+      "title": "الجيش اللبناني يؤكد \"احترام استقلال القضاء\" وأنصار حزب الله يقطعون طريق البنوك",
+      "summary": "قيادة الجيش اللبناني أكدت احترامها الكامل لاستقلال القضاء وثقتها بالمجلس العدلي الذي بات المرجع المختص للفصل في قضية تفجير مرفأ بيروت",
+      "link": "https://www.bbc.com/arabic/articles/cq8jjewzmzk9o",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/7ea4/live/ef443990-0513-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-31T12:59:52.000Z",
+      "publishedMs": 1798721992000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "976e0e6e12315b",
+      "title": "هدنة الـ48 ساعة مع روسيا تصمد.. وأوكرانيون يستقبلون 2027 في الظلام",
+      "summary": "بدا، الخميس، أن الهدنة بين روسيا وأوكرانيا، التي جرى التوصل إليها بوساطة أمريكية لمدة يومين، لا تزال صامدة، رغم أن كثيرًا من الأوكرانيين يستقبلون العام الجديد من دون كهرباء، إثر ضربات روسية عنيفة سبقت دخول الهدنة حيز التنفيذ.",
+      "link": "https://arabic.cnn.com/world/article/2026/12/31/two-day-truce-russia-holds-ukrainians-face-new-year-power",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_316,w_4993,h_2808,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354151.jpg",
+      "publishedAt": "2026-12-31T12:59:34.000Z",
+      "publishedMs": 1798721974000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
+      "id": "7e33fcac4f750f",
+      "title": "إيمانويل ماكرون يوجّه تهنئته الأخيرة للفرنسيين بصفته رئيساً للجمهورية",
+      "summary": "سيوجه إيمانويل ماكرون تهانيه الأخيرة للفرنسيين في تمام الساعة الثامنة مساء اليوم. ورغم أن هذا الخطاب بمناسبة ليلة رأس السنة يُعد تقليداً ثابتاً في الولاية الرئاسية، إلا أنه سيتم هذه المرة بطابع استثنائي؛ فهو الخطاب الاخير لرئيس دولة بعد عشر سنوات. يمنعه…",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A5%D9%8A%D9%85%D8%A7%D9%86%D9%88%D9%8A%D9%84-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%8A%D9%88%D8%AC%D9%91%D9%87-%D8%AA%D9%87%D9%86%D8%A6%D8%AA%D9%87-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D9%8A%D9%86-%D8%A8%D8%B5%D9%81%D8%AA%D9%87-%D8%B1%D8%A6%D9%8A%D8%B3%D8%A7%D9%8B-%D9%84%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9",
+      "image": "https://s.france24.com/media/display/1473dda8-0512-11f2-9007-59ec80bf33d0/w:1024/p:16x9/AR-20261231-121009-121124-CS.jpg",
+      "publishedAt": "2026-12-31T12:58:24.000Z",
+      "publishedMs": 1798721904000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "f050250f1097bf",
+      "title": "إثيوبيا تصدر بيانا جديدا حول حرب السودان بعد انتقادات بريطانية",
+      "summary": "ردت وزارة الشؤون الخارجية الإثيوبية، الخميس، على بيان وزير الخارجية البريطاني إد ميليباند، حول الحرب في السودان وهجمات الدعم السريع انطلاقا من الأراضي الإثيوبية، ووصفته بأنه \"أحادي الجانب ويفتقر إلى الموضوعية والإنصاف\".",
+      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/ethiopia-issues-statement-on-sudan-war-british-criticism",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_350,w_4000,h_2250,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354150.jpg",
+      "publishedAt": "2026-12-31T12:47:27.000Z",
+      "publishedMs": 1798721247000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "6ada034bf2c105",
+      "title": "رحلة من أوروبا إلى آسيا بأقل من سعر كوب قهوة.. ما المدينة التي تقدم هذه التجربة؟",
+      "summary": "تُعد عبّارات إسطنبول رمزاً للمدينة التركية، فهي تربط بين قارتي أوروبا وآسيا. وساهمت هذه المركبات في تشكيل نمط حياة جديد على طول مضيق البوسفور، ومنحتنا إسطنبول كما نعرفها اليوم من خلال مساراتها ومحطاتها المتعددة.",
+      "link": "https://arabic.cnn.com/travel/article/2026/12/31/istanbul-passenger-ferries-vapur-history",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/29/images/353882.jpg",
+      "publishedAt": "2026-12-31T12:44:09.000Z",
+      "publishedMs": 1798721049000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "2ed68b6e764602",
+      "title": "مانشستر يونايتد يستهدف \"بديل صلاح\" في بشكتاش",
+      "summary": "دخل المهاجم الصربي لنادي بشكتاش التركي، دوسان فلاهوفيتش، دائرة اهتمام نادي مانشستر يونايتد الإنجليزي، وذلك في إطار سعي الفريق لدعم صفوفه خلال فترة الانتقالات الشتوية.",
+      "link": "https://www.skynewsarabia.com/sport/1914867-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A8%D8%AF%D9%8A%D9%84-%D8%B5%D9%84%D8%A7%D8%AD-%D8%A8%D8%B4%D9%83%D8%AA%D8%A7%D8%B4",
+      "image": "",
+      "publishedAt": "2026-12-31T12:42:34.000Z",
+      "publishedMs": 1798720954000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "ed3e8daa16296e",
+      "title": "من العراق لإيران.. مساعد سابق لترامب يواجهه بسلاحه القديم",
+      "summary": "قبل عقد، استخدم دونالد ترامب انتقاد الحرب على العراق لمهاجمة المؤسسة السياسية الأميركية. واليوم، يستعير مساعد سابق له اللغة نفسها لانتقاد الحرب على إيران، مستقطبا اهتمام محافظين شباب يبحثون عن صوت مختلف داخل معسكر الرئيس.",
+      "link": "https://www.skynewsarabia.com/world/1914787-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF-%D8%B3%D8%A7%D8%A8%D9%82-%D9%84%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%87-%D8%A8%D8%B3%D9%84%D8%A7%D8%AD%D9%87-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85",
+      "image": "",
+      "publishedAt": "2026-12-31T12:40:16.000Z",
+      "publishedMs": 1798720816000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "iraq",
+      "categories": [
+        "world",
+        "iraq"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "05e641e386b89b",
+      "title": "روسيا تتهم أوكرانيا بخرق هدنة رأس السنة",
+      "summary": "قالت روسيا اليوم الخميس إنها ​تلتزم بصرامة بهدنة العام الجديد في أوكرانيا واتهمت كييف بانتهاكها، بينما أتم الطرفان المتحاربان اليوم النهائي من عملية لتبادل الأسرى. واتهمت وزارة الدفاع الروسية ‌اليوم الخميس كييف بارتكاب 420 انتهاكا للهدنة منذ سريانها،…",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AA%D9%87%D9%85-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%AE%D8%B1%D9%82-%D9%87%D8%AF%D9%86%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9",
+      "image": "https://s.france24.com/media/display/61aa0b0c-0511-11f2-a0de-59ec80bf33d0/w:1024/p:16x9/AR-20261231-120805-120944-CS.jpg",
+      "publishedAt": "2026-12-31T12:37:39.000Z",
+      "publishedMs": 1798720659000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "c4ea796aa2b6d6",
+      "title": "قانون الدفاع المدني على طاولة التعديل.. غرامات مشددة وإغلاق حتى تصحيح المخالفات",
+      "summary": "بغداد اليوم - بغداد أعلنت مديرية الدفاع المدني العامة، اليوم الخميس، عن أبرز المقترحات لتعديل قانونها، فيما أشارت الى أنها تتضمن رفع الغرامة لـ 10 ملايين دينار ومنح صلاحية واسعة لإغلاق المشاريع المخالفة أكثر من 15 يوماً. وقال مدير قسم العلاقات والإعلام في…",
+      "link": "https://baghdadtoday.news/308501-10.html",
+      "image": "",
+      "publishedAt": "2026-12-31T12:34:36.000Z",
+      "publishedMs": 1798720476000,
+      "sourceId": "baghdad-today",
+      "sourceName": "بغداد اليوم",
+      "sourceShort": "بغداد اليوم",
+      "sourceColor": "#1d4ed8",
+      "category": "iraq",
+      "categories": [
+        "iraq"
+      ],
+      "rawCategory": "محليات"
+    },
+    {
+      "id": "34180fa6cac3c3",
+      "title": "إثيوبيا تتهم الجيش السوداني بقتل عشرات المدنيين في قصف على بلدة حدودية",
+      "summary": "أفادت إثيوبيا بمقتل \"عشرات المدنيين\" في قصف نسبته إلى الجيش السوداني على بلدة المتمة الحدودية، فيما نفت الخرطوم الاتهامات، متهمة بدورها أديس أبابا بالسماح لقوات الدعم السريع بشن هجمات انطلاقا من أراضيها. ويأتي تبادل الاتهامات وسط مخاوف متزايدة من امتداد…",
+      "link": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261231-%D8%A3%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D9%8A-%D9%82%D8%B5%D9%81-%D8%A8%D9%84%D8%AF%D8%A9-%D8%AD%D8%AF%D9%88%D8%AF%D9%8A%D8%A9",
+      "image": "https://s.france24.com/media/display/6d010580-c3eb-11f1-bc45-53993c5f1f18/w:1024/p:16x9/000-D2QU7ZZ.jpg",
+      "publishedAt": "2026-12-31T12:32:20.000Z",
+      "publishedMs": 1798720340000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أفريقيا"
+    },
+    {
       "id": "420b0faff8735c",
       "title": "رحيل هالة عجم.. من خبرة هوليوود إلى مكياج أشهر نجمات العالم العربي",
       "summary": "رحلت خبيرة المكياج اللبنانية هالة عجم، التي جمعت في مسيرتها بين الدراسة والتخصّص في هوليوود والعمل مع نجمات عالميات وعربيات، من بينهنّ كلوديا شيفر وشيرين عبد الوهاب ومايا دياب. ويروي أشخاص تعاونوا معها محطات من تجربتها المهنية.",
@@ -53,6 +382,24 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "7506cb9c734522",
+      "title": "هل تنفذ أمريكا ضربات جديدة على إيران؟",
+      "summary": "بعد يوم من لقاء جمع من مسؤولين أمريكيين على رأسهم نائب الرئيس جاي دي فانس بوفد إسرائيلي في ولاية أوهايو. ووفقا لصحيفة نيويورك تايمز، فقد تزايد استياء مسؤولي الإدارة الأمريكية في الأسابيع الأخيرة جراء الهجمات الإيرانية في مضيق هرمز وغياب أي رد من طهران بشأن…",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D8%AF%D9%81%D8%B9%D9%87%D8%A7-%D9%86%D8%AD%D9%88-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA",
+      "image": "https://s.france24.com/media/display/76d2b2e6-0510-11f2-842b-dda51d11c6f2/w:1024/p:16x9/AR-20261231-120232-120417-CS.jpg",
+      "publishedAt": "2026-12-31T12:21:47.000Z",
+      "publishedMs": 1798719707000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
     },
     {
       "id": "3554390af5c5f9",
@@ -549,24 +896,6 @@
       "rawCategory": ""
     },
     {
-      "id": "4825fb4d6ef00e",
-      "title": "عراقجي: إيران مستعدة للعودة إلى الحرب",
-      "summary": "السلطات الإيرانية تنشر أسماء وصور تسعة قادة في البحرية الأمريكية تتهمهم بالهجوم على مدرسة ميناب مع بداية الحرب الأمريكية الإسرائيلية على إيران، وطهران تؤكد اشتعال النيران في سبع ناقلات بعد اصطدامها ​بألغام بحرية في مضيق هرمز.",
-      "link": "https://www.bbc.com/arabic/articles/cmvggnvde7lpo",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/969f/live/7ffc83d0-0504-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-31T10:53:21.000Z",
-      "publishedMs": 1798714401000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "4cb943e1a7ad82",
       "title": "قطر وسلطنة عُمان تبحثان خفض التصعيد.. ماذا قالت الدوحة عن حرية الملاحة؟",
       "summary": "أكد رئيس مجلس الوزراء ووزير الخارجية القطري، الشيخ محمد بن عبدالرحمن بن جاسم آل ثاني، الخميس، دعم بلاده للجهود الدبلوماسية الرامية إلى التوصل إلى حل يضمن حرية الملاحة البحرية ويمهد الطريق لاتفاق شامل يحقق السلام المستدام في المنطقة.",
@@ -658,6 +987,43 @@
       "rawCategory": ""
     },
     {
+      "id": "7a009244b5d3d5",
+      "title": "اليوم تنتهي المهلة.. تهجير صامت لعرب المحاميد بالنيجر ومتحدثهم يروي المأساة للجزيرة نت",
+      "summary": "مع انتهاء مهلة الترحيل اليوم، يروي المتحدث باسم عرب المحاميد للجزيرة نت تفاصيل التهجير الصامت بشمال ديفا بالنيجر، حيث تحترق القرى ويحاصر البرد آلاف العالقين على الحدود وسط تعتيم إعلامي وغياب للإغاثة.",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%aa%d9%86%d8%aa%d9%87%d9%8a-%d8%a7%d9%84%d9%85%d9%87%d9%84%d8%a9-%d8%aa%d9%87%d8%ac%d9%8a%d8%b1-%d8%b5%d8%a7%d9%85%d8%aa-%d9%84%d8%b9%d8%b1%d8%a8",
+      "image": "",
+      "publishedAt": "2026-12-31T10:35:09.000Z",
+      "publishedMs": 1798713309000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "6f2a41565e4d2b",
+      "title": "السرطان والإصابات والمجد.. حكايات مؤثرة لنجوم اعتزلوا في 2026",
+      "summary": "حكايات نجوم كبار أنهوا مسيرتهم الكروية في عام 2026، بعد سنوات من الإنجازات والألقاب، وتجارب قاسية مع الإصابات والمرض وتحديات الحياة داخل الملاعب وخارجها.",
+      "link": "https://www.aljazeera.net/sport/2026/12/31/%d9%84%d8%a7%d8%b9%d8%a8%d9%88%d9%86-%d8%a7%d8%b9%d8%aa%d8%b2%d9%84%d9%88%d8%a7-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-2026",
+      "image": "",
+      "publishedAt": "2026-12-31T10:30:00.000Z",
+      "publishedMs": 1798713000000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
+    },
+    {
       "id": "0498dd371ce86b",
       "title": "\"ترامب بات بحاجة إلى حرب قصيرة يخرج منها منتصراً\" - مقال في جولة الصحف",
       "summary": "هل يسعى ترامب إلى صرف الأنظار عن أزماته الداخلية عبر الحروب؟ وإلى أين يتجه جيل زد سياسياً؟ وهل بدأ البشر يكتبون بأسلوب الذكاء الاصطناعي؟",
@@ -732,6 +1098,24 @@
       "rawCategory": ""
     },
     {
+      "id": "341c35157cc9a6",
+      "title": "الطيب حسن.. عدسة الجزيرة التي أوقفتها مسيّرة في القضارف",
+      "summary": "استُشهد مصور قناة الجزيرة السوداني الطيب حسن الطيب، فجر الخميس 31 ديسمبر/كانون الأول 2026، إثر قصف بمسيّرة استهدفت الفندق الذي كان يقيم فيه مع فريق القناة بمدينة القضارف شرقي البلاد.",
+      "link": "https://www.aljazeera.net/video/2026/12/31/%d8%a7%d9%84%d8%b7%d9%8a%d8%a8-%d8%ad%d8%b3%d9%86-%d8%b9%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%a3%d9%88%d9%82%d9%81%d8%aa%d9%87%d8%a7",
+      "image": "",
+      "publishedAt": "2026-12-31T10:18:54.000Z",
+      "publishedMs": 1798712334000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
       "id": "a22116da93cab7",
       "title": "تركيا تُخرج منظومات \"إس-400\" الروسية من أراضيها وتقترب من العودة لبرنامج المقاتلات الأمريكي \"إف-35\"",
       "summary": "أعلنت تركيا الأربعاء إخراج منظومات الدفاع الجوي الروسية الصنع إس-400 من أراضيها، في تطور مهم نحو تسوية خلاف مستمر منذ سنوات مع واشنطن على خلفية شرائها هذه المنظومة. ومن شأن هذه الخطوة أن تزيل عقبة رئيسية أمام عودة تركيا إلى برنامج المقاتلات الأمريكية…",
@@ -748,6 +1132,42 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "dd0d68e770c26b",
+      "title": "وادي النصارى في سوريا.. حكاية تقاليد واحتفالات صنعت وجهته السياحية",
+      "summary": "يستقطب وادي النصارى الزوار خلال أعياد الميلاد ورأس السنة، مستفيدا من تقاليده الاحتفالية المتوارثة ومقوماته الطبيعية والسياحية، التي جعلت منه وجهة سياحية بارزة في سوريا.",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d9%88%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d9%86%d8%b5%d8%a7%d8%b1%d9%89-%d9%81%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d8%aa%d9%82%d8%a7%d9%84%d9%8a%d8%af",
+      "image": "",
+      "publishedAt": "2026-12-31T10:16:35.000Z",
+      "publishedMs": 1798712195000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "9f8838b3dbc89b",
+      "title": "أمنيات اللبنانيين لعام 2027.. سلام ومصالحة وفرص تعيد الأمل",
+      "summary": "مع اقتراب عام 2027، تتقاطع أمنيات اللبنانيين حول السلام والأمان والمصالحة الاجتماعية وتحسين الأوضاع الاقتصادية، بعد عام ثقيل بالحروب والأزمات والنزوح وتراجع فرص العمل والقدرة الشرائية.",
+      "link": "https://www.aljazeera.net/politics/2026/12/31/%d8%a3%d9%85%d9%86%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%84%d8%a8%d9%86%d8%a7%d9%86%d9%8a%d9%8a%d9%86-%d9%84%d8%b9%d8%a7%d9%85-2027-%d8%b3%d9%84%d8%a7%d9%85-%d9%88%d9%85%d8%b5%d8%a7%d9%84%d8%ad%d8%a9",
+      "image": "",
+      "publishedAt": "2026-12-31T10:11:51.000Z",
+      "publishedMs": 1798711911000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياسة"
     },
     {
       "id": "f133acba7bf5d4",
@@ -841,6 +1261,43 @@
       "rawCategory": ""
     },
     {
+      "id": "5bb7c622dec1a5",
+      "title": "الأمم المتحدة ترصد عاما من القتل والتهجير والإفلات من العقاب في فلسطين",
+      "summary": "حذّر مكتب الأمم المتحدة لحقوق الإنسان من أن إسرائيل تفرض على الفلسطينيين في غزة ظروفا تهدد بقاءهم، إلى جانب استمرار سياسات الضم والتهجير والفصل العنصري في الضفة الغربية",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d8%b9%d8%a7%d9%85%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%aa%d9%84",
+      "image": "",
+      "publishedAt": "2026-12-31T09:59:24.000Z",
+      "publishedMs": 1798711164000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "859be1a579ef5c",
+      "title": "عام المعجزات والكوارث.. توقعات مثيرة لمسؤول الذكاء الاصطناعي في مايكروسوفت",
+      "summary": "يأتي عام 2027 حاملا معه مجموعة من المفاجآت لتقنيات الذكاء الاصطناعي وفق تنبؤات الرئيس التنفيذي لمايكروسوفت للذكاء الاصطناعي. ورغم أنه سيقدم تطورات عدة في المجال الطبي، فإنه يهدد بحدوث كوارث.",
+      "link": "https://www.aljazeera.net/tech/2026/12/31/%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%b9%d8%ac%d8%b2%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%83%d9%88%d8%a7%d8%b1%d8%ab-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d9%85%d8%ab%d9%8a%d8%b1%d8%a9",
+      "image": "",
+      "publishedAt": "2026-12-31T09:54:26.000Z",
+      "publishedMs": 1798710866000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "tech",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "تكنولوجيا"
+    },
+    {
       "id": "d0c3cfd6324f95",
       "title": "رئيس كوبا: الهجوم الأمريكي خلّف “ندوبًا نفسية عميقة” لدى السكان",
       "summary": "قال الرئيس الكوبي، ميغيل دياز كانيل، إن الهجوم الأمريكي على بلاده، مطلع الأسبوع، خلّف “ندوبًا نفسية عميقة” لدى سكان المنطقة المحيطة بموقع الهجوم، وبدّد شعورهم بالسكينة والسلام الذي اعتادوه في حياتهم اليومية. وأوضح دياز كانيل أن مؤسسات الحزب والحكومة…",
@@ -859,24 +1316,6 @@
       "rawCategory": "العالم"
     },
     {
-      "id": "23ed3140dab714",
-      "title": "إسرائيل تهدم منزلين.. وتشرد 24 فلسطينيا جنوبي الضفة",
-      "summary": "هدمت القوات الإسرائيلية، الخميس، منزلين مأهولين وبئرين للمياه في منطقة الديرات شرقي يطا، جنوبي الخليل في الضفة الغربية، مما أدى إلى تشريد 24 فلسطينيا.",
-      "link": "https://www.skynewsarabia.com/middle-east/1914856-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%87%D8%AF%D9%85-%D9%85%D9%86%D8%B2%D9%84%D9%8A%D9%86-%D9%88%D8%AA%D8%B4%D8%B1%D8%AF-24-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%A7%D9%84%D8%B6%D9%81%D8%A9",
-      "image": "",
-      "publishedAt": "2026-12-31T09:53:05.000Z",
-      "publishedMs": 1798710785000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "0b098eb6415ab1",
       "title": "حصاد الموضة الملكية.. أبرز إطلالات الملكات والأميرات في العام 2026",
       "summary": "شهد عام 2026 إطلالات لافتة للملكات والأميرات، جمعت بين الأناقة الملكية والتوجهات المعاصرة في عالم الموضة. وبين التصاميم المستوحاة من التراث المحلي واختيارات دور الأزياء العالمية، برزت أزياء عكست أساليبهنّ الشخصية واهتمامهنّ بالتفاصيل.",
@@ -893,6 +1332,63 @@
         "world"
       ],
       "rawCategory": "ستايل"
+    },
+    {
+      "id": "ee6478a9247bac",
+      "title": "أسهم أوروبا تتجه لتحقيق مكاسب سنوية للعام الرابع متفوقة على وول ستريت",
+      "summary": "تتجه الأسهم الأوروبية لتحقيق مكاسب بنحو 12% خلال 2026، متفوقة على نظيرتها الأمريكية للعام الثاني على التوالي، رغم تصاعد التوترات الجيوسياسية وارتفاع أسعار الطاقة ومخاوف التضخم.",
+      "link": "https://www.aljazeera.net/ebusiness/2026/12/31/%d8%a3%d8%b3%d9%87%d9%85-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7-%d8%aa%d8%aa%d8%ac%d9%87-%d9%84%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d8%b3%d9%86%d9%88%d9%8a%d8%a9",
+      "image": "",
+      "publishedAt": "2026-12-31T09:46:42.000Z",
+      "publishedMs": 1798710402000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "economy",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": "اقتصاد"
+    },
+    {
+      "id": "f5df950be73824",
+      "title": "سباق الصفقات ينطلق.. خريطة ميركاتو شتاء 2027 بأوروبا والعالم العربي",
+      "summary": "تستعد أسواق الانتقالات الشتوية لفتح أبوابها في أوروبا والعالم العربي، وسط اختلاف مواعيد البداية والإغلاق، وقواعد تنظيمية تحكم تعاقدات الأندية.",
+      "link": "https://www.aljazeera.net/sport/2026/12/31/%d9%85%d9%88%d8%a7%d8%b9%d9%8a%d8%af-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%aa%d9%88%d9%8a%d8%a9-2027",
+      "image": "",
+      "publishedAt": "2026-12-31T09:41:00.000Z",
+      "publishedMs": 1798710060000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
+    },
+    {
+      "id": "5454a2edce9bc4",
+      "title": "حل الألوية وفك الارتباط القيادي.. هكذا تعيد بغداد هندسة ملف الفصائل المسلحة",
+      "summary": "بدأت الحكومة العراقية تنفيذ خطة لحصر السلاح بيد الدولة، عبر حل ألوية تابعة لكتائب حزب الله وحركة النجباء، ودمج نحو 15 ألف مقاتل في هيئة الحشد الشعبي.",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%ad%d9%84-%d8%a7%d9%84%d8%a3%d9%84%d9%88%d9%8a%d8%a9-%d9%88%d9%81%d9%83-%d8%a7%d9%84%d8%a7%d8%b1%d8%aa%d8%a8%d8%a7%d8%b7-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d8%af%d9%8a-%d9%87%d9%83%d8%b0%d8%a7",
+      "image": "",
+      "publishedAt": "2026-12-31T09:38:37.000Z",
+      "publishedMs": 1798709917000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "iraq",
+      "categories": [
+        "world",
+        "iraq"
+      ],
+      "rawCategory": "سياسة"
     },
     {
       "id": "b7b61d84b14ae5",
@@ -939,13 +1435,12 @@
       "image": "",
       "publishedAt": "2026-12-31T09:32:33.000Z",
       "publishedMs": 1798709553000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-sport",
+      "sourceName": "سكاي نيوز — رياضة",
+      "sourceShort": "سكاي رياضة",
+      "sourceColor": "#15803d",
+      "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": ""
@@ -971,7 +1466,7 @@
     {
       "id": "c0ed8c32dee519",
       "title": "\"شمعة أضاءت ظلام الحرب\".. الطيب حسن كما يودّعه رفاق الميدان",
-      "summary": "تاركا طفلين وذاكرة عدسة وثقت دمار الحرب ودموع الأمهات، ارتقى مصور الجزيرة الطيب حسن الطيب شهيدا إثر استهداف طائرة مسيّرة فندقا تقيم فيه فرق القناة في القضارف شرق السودان، وسط استهداف متجدد للصحفيين.",
+      "summary": "تاركا طفلين وذاكرة عدسة وثقت دمار الحرب ودموع الأمهات، استُشهد مصور الجزيرة الطيب حسن الطيب إثر استهداف طائرة مسيّرة فندقا تقيم فيه فرق القناة في القضارف شرقي السودان، وسط استهداف متجدد للصحفيين.",
       "link": "https://www.aljazeera.net/politics/2026/12/31/%d8%b4%d9%85%d8%b9%d8%a9-%d8%a3%d8%b6%d8%a7%d8%a1%d8%aa-%d8%b8%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b7%d9%8a%d8%a8-%d8%ad%d8%b3%d9%86-%d9%83%d9%85%d8%a7",
       "image": "",
       "publishedAt": "2026-12-31T09:27:38.000Z",
@@ -1061,7 +1556,7 @@
     {
       "id": "3f852ba0a3e0a4",
       "title": "وحدة تشونغهاي.. قوة بحرية كورية جنوبية لمكافحة القرصنة",
-      "summary": "وحدة عسكرية تابعة للقوات البحرية الكورية الجنوبية، تأسست عام 2009 تحت اسم \"سرب المرافقة البحرية في المياه الصومالية\"، بهدف حماية السفن الكورية الجنوبية من القرصنة في مياه خليج عدن قبالة سواحل الصومال.",
+      "summary": "وحدة عسكرية تابعة للقوات البحرية الكورية الجنوبية، أُسست عام 2009 تحت اسم \"سرب المرافقة البحرية في المياه الصومالية\"، بهدف حماية السفن الكورية الجنوبية من القرصنة في مياه خليج عدن قبالة سواحل الصومال.",
       "link": "https://www.aljazeera.net/encyclopedia/2026/12/31/%d9%88%d8%ad%d8%af%d8%a9-%d8%aa%d8%b4%d9%88%d9%86%d8%ba%d9%87%d8%a7%d9%8a-%d9%82%d9%88%d8%a9-%d8%a8%d8%ad%d8%b1%d9%8a%d8%a9-%d9%83%d9%88%d8%b1%d9%8a%d8%a9-%d8%ac%d9%86%d9%88%d8%a8%d9%8a%d8%a9",
       "image": "",
       "publishedAt": "2026-12-31T09:22:10.000Z",
@@ -1075,24 +1570,6 @@
         "world"
       ],
       "rawCategory": "موسوعة"
-    },
-    {
-      "id": "fe3c72218a8b09",
-      "title": "إيران تعلن اصطدام 13 ناقلة نفط بألغام قرب مضيق هرمز",
-      "summary": "أعلنت إيران، الخميس، اصطدام 13 ناقلة نفط بألغام بحرية قرب مضيق هرمز خلال الليلتين الماضيتين، في منطقة تعتبرها طهران محظورة على الملاحة.",
-      "link": "https://www.skynewsarabia.com/world/1914825-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-13-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A8%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D9%82%D8%B1%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
-      "image": "",
-      "publishedAt": "2026-12-31T09:19:23.000Z",
-      "publishedMs": 1798708763000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "2e58fae508ee64",
@@ -1111,60 +1588,6 @@
         "world"
       ],
       "rawCategory": "سياسة"
-    },
-    {
-      "id": "9c14f6aff780cc",
-      "title": "محادثات إنهاء الحرب.. طهران تشكك في جدية واشنطن",
-      "summary": "قال وزير الخارجية الإيراني عباس عراقجي، الخميس، إن طهران لا تلمس جدية من الجانب الأميركي بشأن المحادثات الرامية إلى إنهاء الحرب، محذرا من أن أي هجوم أميركي جديد على إيران سيهدد المنطقة بأسرها.",
-      "link": "https://www.skynewsarabia.com/world/1914833-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B4%D9%83%D9%83-%D8%AC%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
-      "image": "",
-      "publishedAt": "2026-12-31T09:10:43.000Z",
-      "publishedMs": 1798708243000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "7a1b6fe9a67d79",
-      "title": "السفارة الأمريكية في كوبا تصدر تحذيراً أمنياً ثالثاً وأمريكيون لا يزالون عالقين",
-      "summary": "أصدرت السفارة الأمريكية في كوبا، تحذيراً أمنياً هو الثالث من نوعه منذ أن تعرضت الجزيرة لضربات من جانب واشنطن في وقت سابق من هذا الأسبوع، في ظل بقاء آلاف الأمريكيين عالقين دون رؤية واضحة لما سيحدث تالياً",
-      "link": "https://arabic.cnn.com/world/article/2026/12/31/americans-remain-stranded-as-us-embassy-in-cuba-issues-third-security-alert",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_717,w_6837,h_3846,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354095.jpg",
-      "publishedAt": "2026-12-31T09:07:16.000Z",
-      "publishedMs": 1798708036000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
-    },
-    {
-      "id": "17811197e891c2",
-      "title": "كرة تايمز سكوير الأشهر في ليلة رأس السنة.. كيف يتم التجهيز لها؟",
-      "summary": "هل سبق أن تساءلتم عن الجهود اللازمة لصناعة كرة احتفالات رأس السنة الأيقونية في ميدان \"تايمز سكوير\" بمدينة نيويورك الأمريكية؟ ليندا كينكيد من CNN تأخذكم في جولة للتعرّف على تفاصيل تجهيزها.",
-      "link": "https://arabic.cnn.com/travel/video/2026/12/31/v207940-new-years-eve-ball-vrtc",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354099.jpg",
-      "publishedAt": "2026-12-31T09:03:57.000Z",
-      "publishedMs": 1798707837000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياحة"
     },
     {
       "id": "b3f6f93a85068c",
@@ -1223,7 +1646,7 @@
     {
       "id": "4bd95b5d18d933",
       "title": "الخطة 110.. أسرار استعداد إيران لما بعد خامنئي وشبهات تجسس تلاحق شمخاني",
-      "summary": "يكشف تقرير لنيويورك تايمز عن خطط سرية أقرتها القيادة الإيرانية لضمان استمرار النظام في حال مقتل المرشد الإيراني السابق علي خامنئي، بينما تحقق طهران في الإخفاقات الأمنية التي تسببت في مقتله.",
+      "summary": "يكشف تقرير لنيويورك تايمز عن خطط سرية أقرتها القيادة الإيرانية لضمان استمرار النظام في حال مقتل المرشد السابق علي خامنئي، بينما تحقق طهران في الإخفاقات الأمنية التي تسببت في مقتله.",
       "link": "https://www.aljazeera.net/politics/2026/12/31/%d8%a7%d9%84%d8%ae%d8%b7%d8%a9-110-%d8%a3%d8%b3%d8%b1%d8%a7%d8%b1-%d8%a7%d8%b3%d8%aa%d8%b9%d8%af%d8%a7%d8%af-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%84%d9%85%d8%a7-%d8%a8%d8%b9%d8%af",
       "image": "",
       "publishedAt": "2026-12-31T08:52:08.000Z",
@@ -1259,79 +1682,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "0abd483bb19023",
-      "title": "أحداث لا تُنسى من عام 2026.. يرويها مراسلو CNN",
-      "summary": "من حادث إطلاق النار خلال حفل عشاء مراسلي البيت الأبيض، إلى عملية الإنقاذ داخل كهف في لاوس، ومحاكمة ليندسي كلانسي، وكأس العالم لكرة القدم، يستعيد مذيعو ومراسلو CNN القصص التي بقيت عالقة في أذهانهم خلال عام 2026، ويشرحون أسباب ذلك.",
-      "link": "https://arabic.cnn.com/world/video/2026/12/31/v207941-cnn-reporters-unforgettable-stories-2026",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_201,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354101.jpg",
-      "publishedAt": "2026-12-31T08:45:35.000Z",
-      "publishedMs": 1798706735000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
-    },
-    {
-      "id": "167d77ddc038b9",
-      "title": "الجيش الإيراني يعلن احتراق 7 ناقلات نفط شرق هرمز ويحذّر من \"وعود ترامب\"",
-      "summary": "أعلنت القوات البحرية للجيش الإيراني، الخميس، اشتعال النيران في 7 ناقلات نفط جراء اصطدامها بألغام بحرية شرق مضيق هرمز، ليرتفع إجمالي عدد الناقلات التي اشتعلت فيها النيران في المنطقة خلال الليلتين الماضيتين إلى 13 ناقلة.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/the-iranian-military-7-oil-tankers-fire-strait-of-hormuz-trump",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354110.jpg",
-      "publishedAt": "2026-12-31T08:45:30.000Z",
-      "publishedMs": 1798706730000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "f71a74135da6e8",
-      "title": "من الغذاء إلى الصناعة.. 10 منتجات تتحكم فيها اختناقات سلاسل التبريد",
-      "summary": "يتسبب ضعف التبريد في فقدان 526 مليون طن من الأغذية سنويا، مما يبرز أهمية الاستثمار في سلاسل التبريد لتعزيز الأمن الغذائي والدوائي وتنافسية الصادرات العربية وتقليص الهدر.",
-      "link": "https://www.aljazeera.net/ebusiness/2026/12/31/%d9%85%d9%86-%d8%a7%d9%84%d8%ba%d8%b0%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-10-%d9%85%d9%86%d8%aa%d8%ac%d8%a7%d8%aa-%d8%aa%d8%aa%d8%ad%d9%83%d9%85",
-      "image": "",
-      "publishedAt": "2026-12-31T08:44:30.000Z",
-      "publishedMs": 1798706670000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
-    },
-    {
-      "id": "4d42e14ee83d0d",
-      "title": "قوات الاحتلال تقتحم مدنا وبلدات بالضفة وتعتقل 42 فلسطينيا",
-      "summary": "اقتحمت قوات الاحتلال الإسرائيلي مدينة نابلس واعتقلت 42 فلسطينيا في الضفة الغربية وهدمت 3 منازل جنوبيها.",
-      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%82%d8%aa%d8%ad%d8%a7%d9%85%d8%a7%d8%aa-%d9%88%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d9%88%d9%87%d8%af%d9%85-%d9%85%d9%86%d8%a7%d8%b2%d9%84-%d8%a8%d8%a7%d9%84%d8%b6%d9%81%d8%a9",
-      "image": "",
-      "publishedAt": "2026-12-31T08:42:07.000Z",
-      "publishedMs": 1798706527000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
       "id": "5c5e3231a3b19c",
       "title": "المياحي في أول بيان بعد إطلاق سراحه: سألتقي أهالي واسط بعد الزيارة الرجبية",
       "summary": "بغداد اليوم -بغداد علّق النائب محمد جميل المياحي، في أول بيان له عقب إطلاق سراحه، على ما جرى، معرباً عن شكره للقضاء العراقي، ومؤكداً التزامه بسيادة القانون، فيما أعلن عزمه لقاء أهالي محافظة واسط بعد انتهاء مراسم الزيارة الرجبية. وقال المياحي في بيان نشره…",
@@ -1348,25 +1698,6 @@
         "iraq"
       ],
       "rawCategory": "محليات"
-    },
-    {
-      "id": "ae87f67926e1ea",
-      "title": "السماء تضبط ساعاتنا.. كيف أصبحت غرينتش نقطة الصفر في العالم؟",
-      "summary": "لم يكن اختيار غرينتش مرجعا عالميا للزمن وخطوط الطول مصادفة، بل جاء نتيجة تراكم المعرفة الفلكية وتطور الملاحة البحرية، قبل أن يحسمه مؤتمر دولي عام 1884.",
-      "link": "https://www.aljazeera.net/science/2026/12/31/%d8%a7%d9%84%d8%b3%d9%85%d8%a7%d8%a1-%d8%aa%d8%b6%d8%a8%d8%b7-%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa%d9%86%d8%a7-%d9%83%d9%8a%d9%81-%d8%a3%d8%b5%d8%a8%d8%ad%d8%aa-%d8%ba%d8%b1%d9%8a%d9%86%d8%aa%d8%b4",
-      "image": "",
-      "publishedAt": "2026-12-31T08:26:49.000Z",
-      "publishedMs": 1798705609000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "tech",
-      "categories": [
-        "world",
-        "tech"
-      ],
-      "rawCategory": "علوم"
     },
     {
       "id": "5da940fc5f8f90",
@@ -1387,97 +1718,6 @@
       "rawCategory": "أمن"
     },
     {
-      "id": "a80654d4e77efb",
-      "title": "الصين تتفوق واليابان تتكتل.. متى يستفيد المستهلك العربي؟",
-      "summary": "بعد أن تجاوزت الصين اليابان في الحصة العالمية من مبيعات سيارات الركاب، يبحث عملاقان يابانيان سبل تقاسم التكنولوجيا. فهل تصبح السيارات اليابانية أرخص وأكثر تطورا؟ ومتى يستفيد المشتري العربي؟",
-      "link": "https://www.aljazeera.net/motors/2026/12/31/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%aa%d9%81%d9%88%d9%82-%d9%88%d8%a7%d9%84%d9%8a%d8%a7%d8%a8%d8%a7%d9%86-%d8%aa%d8%aa%d9%83%d8%aa%d9%84-%d9%85%d8%aa%d9%89-%d9%8a%d8%b3%d8%aa%d9%81%d9%8a%d8%af",
-      "image": "",
-      "publishedAt": "2026-12-31T08:25:00.000Z",
-      "publishedMs": 1798705500000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سيارات"
-    },
-    {
-      "id": "21fdfb8099cf07",
-      "title": "السفر وسط التوترات الإقليمية بالشرق الأوسط.. 5 نصائح قد تجنبك المفاجآت",
-      "summary": "تسبّبت حرب أمريكا وإسرائيل على إيران بفوضى عارمة في حركة الطيران في الشرق الأوسط وخارجه. وإذا أردت البقاء مستعدًا لأي أزمات محتملة أثناء السفر في موسم العطلات هذا، إليك خطوات ينصح بها الخبراء وأخرى يجب عليك تجنّبها.",
-      "link": "https://arabic.cnn.com/travel/article/2026/12/31/travel-advice-middle-east-tension",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/28/images/353839.jpg",
-      "publishedAt": "2026-12-31T08:22:23.000Z",
-      "publishedMs": 1798705343000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياحة"
-    },
-    {
-      "id": "40bd2aebc7218b",
-      "title": "ضربة هافانا بين ظل إيران والشرق ومبدأ \"دونرو\"",
-      "summary": "يستحضر المقال أزمة الصواريخ الكوبية عام 1962 لتفسير الضربة الأمريكية على هافانا، ويحلل أبعادها الإيرانية والروسية والصينية في سياق مساعي واشنطن لإعادة تشكيل موازين القوى في نصف الكرة الغربي.",
-      "link": "https://www.aljazeera.net/opinions/2026/12/31/%d8%b6%d8%b1%d8%a8%d8%a9-%d9%87%d8%a7%d9%81%d8%a7%d9%86%d8%a7-%d8%a8%d9%8a%d9%86-%d8%b8%d9%84-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%88%d8%a7%d9%84%d8%b4%d8%b1%d9%82-%d9%88%d9%85%d8%a8%d8%af%d8%a3",
-      "image": "",
-      "publishedAt": "2026-12-31T08:22:22.000Z",
-      "publishedMs": 1798705342000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "045a1f5c842251",
-      "title": "ثلوج الهيمالايا تبتلع قرية كشميرية والسلطات تؤكد مقتل العشرات",
-      "summary": "في قلب الهيمالايا، انقلب بياض الشتاء إلى فاجعة إذ ابتلع انهيار ثلجي قرية نائية في الجزء الخاضع لسيطرة الهند من إقليم كشمير، مخلفا عشرات القتلى والمفقودين، وسط عاصفة تحاصر المنطقة وتقطع أوصالها.",
-      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%ab%d9%84%d9%88%d8%ac-%d8%a7%d9%84%d9%87%d9%8a%d9%85%d8%a7%d9%84%d8%a7%d9%8a%d8%a7-%d8%aa%d8%a8%d8%aa%d9%84%d8%b9-%d9%82%d8%b1%d9%8a%d8%a9-%d9%83%d8%b4%d9%85%d9%8a%d8%b1%d9%8a%d8%a9",
-      "image": "",
-      "publishedAt": "2026-12-31T08:18:44.000Z",
-      "publishedMs": 1798705124000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "07283bce7e1e98",
-      "title": "في الـ48.. بوفون يعود إلى مقاعد الدراسة لتصحيح خطأ من الماضي",
-      "summary": "قرر أسطورة حراسة المرمى الإيطالية جيانلويجي بوفون استكمال دراسته الثانوية بعد سنوات طويلة من انقطاعه عنها، تحقيقا لوعد وحادثة قديمة.",
-      "link": "https://www.aljazeera.net/sport/2026/12/31/%d8%a8%d9%88%d9%81%d9%88%d9%86-%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a%d8%a7-%d9%85%d9%82%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%88%d8%b9%d8%af",
-      "image": "",
-      "publishedAt": "2026-12-31T08:16:06.000Z",
-      "publishedMs": 1798704966000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
-    },
-    {
       "id": "bf64de087f9c3e",
       "title": "ترامب يدرس استئناف الضربات على إيران وسط تعثر المفاوضات وتصاعد التوتر في مضيق هرمز",
       "summary": "كشفت تقارير إعلامية أمريكية، الأربعاء، أن الرئيس دونالد ترامب بحث مع فريقه للأمن القومي إمكانية شن ضربات عسكرية جديدة على إيران، في ظل تزايد استياء واشنطن من الهجمات الإيرانية في مضيق هرمز وتعثر المفاوضات. ويأتي بحث خيار التصعيد العسكري، الذي يهدف وفق موقع…",
@@ -1494,79 +1734,6 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "f8849ff7b6fc6a",
-      "title": "آخر المستجدات.. من اجتماع ترامب لدراسة ضربات جديدة ضد إيران إلى رفض كوبا إجراء محادثات مع أمريكا",
-      "summary": "صرح كارلوس فرنانديز دي كوسيو، نائب وزير الخارجية الكوبي، بأنه لا توجد حالياً أي مفاوضات بين هافانا وواشنطن، وذلك في أعقاب الضربات التي شهدتها الدولة الكوبية، الاثنين",
-      "link": "https://arabic.cnn.com/world/article/2026/12/31/cuba-says-no-talks-with-the-us-while-trump-weighs-in-new-iran-strikes-the-latest",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_625,w_7842,h_4411,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354085.jpg",
-      "publishedAt": "2026-12-31T08:08:14.000Z",
-      "publishedMs": 1798704494000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
-    },
-    {
-      "id": "89b2881241d73c",
-      "title": "ماذا جنت تونس اقتصاديا من انفراد قيس سعيد بالسلطة؟",
-      "summary": "تكشف موازنة تونس لعام 2027 عن كلفة الانفراد بالقرار الاقتصادي، في ظل اتساع العجز وتفاقم المديونية وتعثر الاستثمار، وتحول التمويل الاستثنائي للخزينة إلى قاعدة، دون إنجاز الإصلاحات الاقتصادية الكبرى",
-      "link": "https://www.aljazeera.net/politics/2026/12/31/%d9%85%d8%a7%d8%b0%d8%a7-%d8%ac%d9%86%d8%aa-%d8%aa%d9%88%d9%86%d8%b3-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a%d8%a7-%d9%85%d9%86-%d8%a7%d9%86%d9%81%d8%b1%d8%a7%d8%af-%d9%82%d9%8a%d8%b3",
-      "image": "",
-      "publishedAt": "2026-12-31T08:06:06.000Z",
-      "publishedMs": 1798704366000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "8fff119cba50fb",
-      "title": "حكم يلزم عائلة فلسطينية بدفع إيجار منزلها لجمعية استيطانية.. ما القصة؟",
-      "summary": "يواجه الفلسطيني جمال غيث قرارا إسرائيليا بإخلاء منزله في القدس لصالح جمعية استيطانية، وإلزامه بدفع مبالغ طائلة، رغم امتلاكه المنزل منذ عقود، وسط تهديدات مماثلة لعائلات مقدسية، وإرغامه على دفع أجرة منزله.",
-      "link": "https://www.aljazeera.net/politics/2026/12/31/%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%aa%d9%87%d8%ac%d9%8a%d8%b1-%d8%a8%d8%b7%d9%86-%d8%a7%d9%84%d9%87%d9%88%d9%89-%d8%b3%d9%84%d9%88%d8%a7%d9%86-%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%8a%d9%86",
-      "image": "",
-      "publishedAt": "2026-12-31T08:04:59.000Z",
-      "publishedMs": 1798704299000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "0adfc2b7fd6a70",
-      "title": "المركزي السوري يوقف موظفين لمخالفات استبدال العملة ويوضح ضوابط التصريف",
-      "summary": "كشف مصرف سوريا المركزي عن توقيف موظفين للاشتباه في تورطهم في مخالفات استبدال العملة مقابل عمولات غير قانونية، وأوضح ضوابط إبراز الهوية عند التصريف ضمن جهود ضبط سوق الصرف وتحديث القطاع المصرفي.",
-      "link": "https://www.aljazeera.net/ebusiness/2026/12/31/%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%b1%d9%8a-%d9%8a%d9%88%d9%82%d9%81-%d9%85%d9%88%d8%b8%d9%81%d9%8a%d9%86-%d9%84%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a7%d8%aa",
-      "image": "",
-      "publishedAt": "2026-12-31T08:04:47.000Z",
-      "publishedMs": 1798704287000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
     },
     {
       "id": "f761d8e63cfaa3",
@@ -1587,24 +1754,6 @@
       "rawCategory": ""
     },
     {
-      "id": "f23dcc073607ad",
-      "title": "اخترقت الأبواب وقطعت مسافة طويلة.. سيارة تقتحم متجرًا في أمريكا",
-      "summary": "اقتحمت سيارة متجرًا تابعًا لسلسلة “هوبي لوبي” في ولاية كولورادو الأمريكية، بعدما اخترقت أبوابه الأمامية وواصلت سيرها داخل المتجر لمسافة طويلة، قبل أن تتوقف على بُعد نحو 6 أمتار فقط من جداره الخلفي.",
-      "link": "https://arabic.cnn.com/miscellaneous/video/2026/12/31/v207937-car-crashes-colorado-hobby-lobby",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354094.jpg",
-      "publishedAt": "2026-12-31T07:55:48.000Z",
-      "publishedMs": 1798703748000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "متفرقات"
-    },
-    {
       "id": "da53890d615e27",
       "title": "أين تتجه ثروات كبار المستثمرين في 2027؟",
       "summary": "يعيد أثرى مستثمري العالم رسم خريطة محافظهم الاستثمارية لعام 2027 وسط مشهد اقتصادي تحكمه معادلة دقيقة، قوامها الحفاظ على حضور فاعل في طفرة الذكاء الاصطناعي، دون السماح لقطاع التكنولوجيا بالهيمنة الكاملة على الثروات أو تعريضها لهزات التقييمات المبالغ فيها.",
@@ -1622,24 +1771,6 @@
         "tech"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "65155984534e23",
-      "title": "النزاهة: رؤساء السلطات الثلاث أول المفصحين عن ذممهم المالية لعام 2027",
-      "summary": "بغداد اليوم - بغداد أعلنت هيئة النزاهة الاتحادية، اليوم الخميس، تسلّم استمارات كشف الذمة المالية لرؤساء السلطات التنفيذية والتشريعية والقضائية للعام 2027. وذكرت الهيئة في بيان تلقته \"بغداد اليوم\" ، أن دائرة الوقاية تسلمت استمارات الإفصاح الخاصة برئيس مجلس…",
-      "link": "https://baghdadtoday.news/308491-2027.html",
-      "image": "",
-      "publishedAt": "2026-12-31T07:49:08.000Z",
-      "publishedMs": 1798703348000,
-      "sourceId": "baghdad-today",
-      "sourceName": "بغداد اليوم",
-      "sourceShort": "بغداد اليوم",
-      "sourceColor": "#1d4ed8",
-      "category": "iraq",
-      "categories": [
-        "iraq"
-      ],
-      "rawCategory": "محليات"
     },
     {
       "id": "4306fb6907791f",
@@ -1694,42 +1825,6 @@
         "world"
       ],
       "rawCategory": "أمريكا"
-    },
-    {
-      "id": "47447f370ff40d",
-      "title": "لانا والمنصوري وخليف وبوفدش... من هن النساء العربيات اللواتي برزت أسماؤهن إقليميا ودوليا خلال 2026؟",
-      "summary": "خلال 2026، برزت أسماء عدد من الوجوه النسائية العربية في مجالات مختلفة، شملت السياسة والدبلوماسية والعلوم والصحة والعمل الإنساني وغيرها. وجاءت هذه الأسماء لتكرس تألق المرأة في العالم العربي في الميادين التي تتخصص فيها. وتفتح بدورها آفاقا جديدة أمام الأجيال…",
-      "link": "https://www.france24.com/ar/%D9%85%D8%AC%D8%AA%D9%85%D8%B9/20261231-%D9%85%D9%86-%D9%87%D9%86-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A7%D8%AA-2026-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D9%8A-%D9%84%D8%A7%D9%86%D8%A7-%D9%86%D8%B3%D9%8A%D8%A8%D8%A9-%D8%A8%D9%88%D9%81%D8%AF%D8%B4-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%83",
-      "image": "https://s.france24.com/media/display/56034440-fae8-11f1-887e-93f4f5b28d02/w:1024/p:16x9/main-femmes-monde-arabe.png",
-      "publishedAt": "2026-12-31T06:18:08.000Z",
-      "publishedMs": 1798697888000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "مجتمع"
-    },
-    {
-      "id": "f12497ccbc98af",
-      "title": "مباشر: عراقجي يؤكد استعداد إيران للحرب \"أكثر من أي وقت مضى\" عقب تقارير عن ضربات أمريكية محتملة",
-      "summary": "أكد وزير الخارجية الإيراني، عباس ​عراقجي، الخميس، أن إيران مستعدة للحرب أكثر من أي وقت ​مضى، مشيرا إلى أن طهران لا تلمس جدية لدى الجانب الأمريكي بشأن المحادثات الرامية إلى إنهاء الحرب. وتأتي تصريحات عراقجي في أعقاب تقارير إعلامية أمريكية أفادت بأن الرئيس…",
-      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%AF%D9%88%D9%86%D8%A7%D9%84%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7",
-      "image": "https://s.france24.com/media/display/d08afd0a-04f9-11f2-afa9-59ec80bf33d0/w:1024/p:16x9/AP26347421976882.jpg",
-      "publishedAt": "2026-12-31T05:34:15.000Z",
-      "publishedMs": 1798695255000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "e6f62415f46c7e",
@@ -1787,24 +1882,6 @@
       "rawCategory": ""
     },
     {
-      "id": "ff28f6fcb9f8cb",
-      "title": "سوريا تدين توغلات إسرائيلية في جنوب البلاد وتطالب بتحرك دولي",
-      "summary": "أدانت دمشق بشدة توغلات القوات الإسرائيلية في ريفي درعا والقنيطرة، داعية مجلس الأمن إلى التحرك، بعدما أفاد الإعلام الرسمي السوري بإصابة أشخاص واعتقال مدنيين اثنين في قرية عابدين. من جهته، قال الجيش الإسرائيلي إن قواته تعرضت لإطلاق نار في جنوب سوريا، من دون…",
-      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%88%D8%BA%D9%84-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86",
-      "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg",
-      "publishedAt": "2026-12-31T02:53:18.000Z",
-      "publishedMs": 1798685598000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
       "id": "4eebea6592791a",
       "title": "كيف يدفع العراق نحو سيطرة الدولة على جميع المعابر الحدودية؟",
       "summary": "حملة رئيس الوزراء العراقي علي الزيدي تواجه تحديات كثيرة بين نفوذ المنظمات المسلحة وصعوبة السيطرة على معابر غير رسمية",
@@ -1849,13 +1926,12 @@
       "image": "https://s.france24.com/media/display/048be338-04b1-11f2-9dad-dda51d11c6f2/w:1024/p:16x9/AP26364781425788-1.jpg",
       "publishedAt": "2026-12-31T00:31:49.000Z",
       "publishedMs": 1798677109000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
+      "sourceId": "france24-sport",
+      "sourceName": "فرانس 24 — رياضة",
+      "sourceShort": "فرانس 24 رياضة",
+      "sourceColor": "#166534",
       "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": "رياضة"
@@ -1912,24 +1988,6 @@
       "category": "tech",
       "categories": [
         "tech"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "231d06cf697b59",
-      "title": "من رئاسة فنزويلا إلى السجن: كيف تبدو حياة نيكولاس مادورو خلف القضبان، بعد عام من اعتقاله؟",
-      "summary": "في عملية نُفذت ليلاً في 3 يناير/كانون الثاني 2026، اعتقلت القوات الأمريكية مادورو وزوجته سيليا فلوريس في العاصمة الفنزويلية كاراكاس، ونقلتهما جواً إلى الولايات المتحدة. ويواجه كلاهما اتهامات جنائية ينفيانها.",
-      "link": "https://www.bbc.com/arabic/articles/c94ggegelx1zo",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/360d/live/31730e80-0452-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-30T17:58:47.000Z",
-      "publishedMs": 1798653527000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -2843,24 +2901,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "41ce43defc11a6",
-      "title": "المغرب يقلص عجز الميزانية 18.3 بالمئة في 11 شهرا",
-      "summary": "تراجع عجز ميزانية المغرب بنسبة 18.3 بالمئة على أساس سنوي خلال الأشهر الـ11 الأولى من عام 2026، بالتزامن مع نمو الإيرادات الضريبية وتحسن رصيد الحسابات الخصوصية للخزينة، فيما انخفضت احتياجات التمويل بأكثر من الثلث.",
-      "link": "https://www.skynewsarabia.com/business/1914398-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D9%82%D9%84%D8%B5-%D8%B9%D8%AC%D8%B2-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-18-3-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-11-%D8%B4%D9%87%D8%B1%D8%A7",
-      "image": "",
-      "publishedAt": "2026-12-29T11:32:58.000Z",
-      "publishedMs": 1798543978000,
-      "sourceId": "skynews-business",
-      "sourceName": "سكاي نيوز — اقتصاد",
-      "sourceShort": "سكاي اقتصاد",
-      "sourceColor": "#0f766e",
-      "category": "economy",
-      "categories": [
-        "economy"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "4070e3dc85c47d",
       "title": "من هم اللاعبون السعوديون الذين ساندوا جوليان كينونيس بعد وفاة زوجته؟",
       "summary": "أعلن نادي القادسية السعودي عبر حسابه في منصة \"إكس\"، تويتر سابقًا، ليلة الثلاثاء، وفاة زوجة مهاجمه المكسيكي جوليان كينونيس، آنا غابرييلا.",
@@ -3149,24 +3189,6 @@
         "tech"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "735eee4b0874e8",
-      "title": "ألوكو.. كيف دخل مدرب نيجيري تاريخ \"البريميرليغ\"؟",
-      "summary": "أبدى النيجيري سوني ألوكو المدير الفني المؤقت لإيبسويتش تاون، سعادته بأداء لاعبيه خلال التعادل السلبي مع برينتفورد في الدوري الإنجليزي الممتاز، السبت، مشيدا بجهودهم التي قادت الفريق للحفاظ على نظافة شباكه للمرة الأولى هذا الموسم.",
-      "link": "https://www.skynewsarabia.com/sport/1914047-%D8%A3%D9%84%D9%88%D9%83%D9%88-%D8%AF%D8%AE%D9%84-%D9%85%D8%AF%D8%B1%D8%A8-%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%BA",
-      "image": "",
-      "publishedAt": "2026-12-28T02:55:33.000Z",
-      "publishedMs": 1798426533000,
-      "sourceId": "skynews-sport",
-      "sourceName": "سكاي نيوز — رياضة",
-      "sourceShort": "سكاي رياضة",
-      "sourceColor": "#15803d",
-      "category": "sport",
-      "categories": [
-        "sport"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "ac00cd6694b1f0",
@@ -3480,12 +3502,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 191,
-    "iraq": 15,
-    "world": 95,
-    "economy": 31,
-    "sport": 54,
-    "tech": 36
+    "all": 192,
+    "iraq": 17,
+    "world": 96,
+    "economy": 30,
+    "sport": 55,
+    "tech": 38
   },
   "sources": [
     {
@@ -3500,8 +3522,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 238,
-        "checkedAt": "2026-12-31T12:29:42.466Z",
+        "latencyMs": 530,
+        "checkedAt": "2026-12-31T13:38:10.827Z",
         "error": null
       }
     },
@@ -3517,8 +3539,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 186,
-        "checkedAt": "2026-12-31T12:29:42.458Z",
+        "latencyMs": 63,
+        "checkedAt": "2026-12-31T13:38:10.452Z",
         "error": null
       }
     },
@@ -3534,8 +3556,8 @@
       "status": {
         "ok": true,
         "count": 16,
-        "latencyMs": 492,
-        "checkedAt": "2026-12-31T12:29:42.765Z",
+        "latencyMs": 128,
+        "checkedAt": "2026-12-31T13:38:10.518Z",
         "error": null
       }
     },
@@ -3551,8 +3573,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 234,
-        "checkedAt": "2026-12-31T12:29:42.508Z",
+        "latencyMs": 93,
+        "checkedAt": "2026-12-31T13:38:10.484Z",
         "error": null
       }
     },
@@ -3568,8 +3590,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 418,
-        "checkedAt": "2026-12-31T12:29:42.693Z",
+        "latencyMs": 77,
+        "checkedAt": "2026-12-31T13:38:10.468Z",
         "error": null
       }
     },
@@ -3585,8 +3607,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 422,
-        "checkedAt": "2026-12-31T12:29:42.699Z",
+        "latencyMs": 96,
+        "checkedAt": "2026-12-31T13:38:10.488Z",
         "error": null
       }
     },
@@ -3602,8 +3624,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 452,
-        "checkedAt": "2026-12-31T12:29:42.730Z",
+        "latencyMs": 85,
+        "checkedAt": "2026-12-31T13:38:10.478Z",
         "error": null
       }
     },
@@ -3619,8 +3641,8 @@
       "status": {
         "ok": true,
         "count": 3,
-        "latencyMs": 460,
-        "checkedAt": "2026-12-31T12:29:42.739Z",
+        "latencyMs": 100,
+        "checkedAt": "2026-12-31T13:38:10.494Z",
         "error": null
       }
     },
@@ -3636,8 +3658,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 462,
-        "checkedAt": "2026-12-31T12:29:42.742Z",
+        "latencyMs": 78,
+        "checkedAt": "2026-12-31T13:38:10.472Z",
         "error": null
       }
     },
@@ -3653,8 +3675,8 @@
       "status": {
         "ok": true,
         "count": 11,
-        "latencyMs": 478,
-        "checkedAt": "2026-12-31T12:29:42.760Z",
+        "latencyMs": 178,
+        "checkedAt": "2026-12-31T13:38:10.573Z",
         "error": null
       }
     },
@@ -3670,8 +3692,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 452,
-        "checkedAt": "2026-12-31T12:29:42.734Z",
+        "latencyMs": 94,
+        "checkedAt": "2026-12-31T13:38:10.490Z",
         "error": null
       }
     },
@@ -3687,14 +3709,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 525,
-        "checkedAt": "2026-12-31T12:29:42.808Z",
+        "latencyMs": 77,
+        "checkedAt": "2026-12-31T13:38:10.474Z",
         "error": null
       }
     }
   ],
-  "totalAll": 191,
-  "lastUpdated": "2026-12-31T12:29:42.809Z",
+  "totalAll": 192,
+  "lastUpdated": "2026-12-31T13:38:10.828Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
