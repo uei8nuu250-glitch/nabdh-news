@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "0150c7256d540b",
+      "title": "مصادر لـCNN: ترامب يدرس بجدية شن ضربات جديدة على إيران لكنه لم يعطِ الضوء الأخضر بعد",
+      "summary": "عقد الرئيس الأمريكي دونالد ترامب اجتماعًا مع كبار المسؤولين في إدارته، بمن فيهم مسؤولون في الحكومة والأمن القومي، لمناقشة الخطوات المقبلة في الحرب مع إيران، وفقًا لما أفاد به مسؤولان في الإدارة الأمريكية لشبكة CNN.",
+      "link": "https://arabic.cnn.com/middle-east/video/2026/12/31/v207930-trump-iran-strikes-meeting",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354074.jpg",
+      "publishedAt": "2026-12-31T04:34:57.000Z",
+      "publishedMs": 1798691697000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "8615eef626bdf7",
+      "title": "توم باراك يعلق على إعلان الدفاع التركية مغادرة منظومة صواريخ S400 الروسية للبلاد",
+      "summary": "أعلنت وزارة الدفاع التركية، الأربعاء، مغادرة منظومة الصواريخ الدفاعية روسية الصنع \"S-400\" بعد أيام على إعلانها الشروع بهذه الخطوة وفقا لما نقلته وكالة أنباء الأناضول التركية الرسمية",
+      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/turkey-s400-missile-departure-f35-us-case",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354071.jpg",
+      "publishedAt": "2026-12-31T03:56:05.000Z",
+      "publishedMs": 1798689365000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "9e0399f9e10fe0",
+      "title": "العراق.. رئيس الوزراء يعقّب على إعلان 4 جماعات مسلحة التزامها بتنظيم السلاح بيد الدولة",
+      "summary": "عقّب رئيس الوزراء العراقي، فالح الزيدي، مساء الخميس، على إعلان 4 جماعات مسلحة، متمثلة بكل من \"كتائب حزب الله وحركة النجباء وحركة أنصار الله الأوفياء، وكتائب سيد الشهداء\" التزامها بتنظيم السلاح بيد الدولة.",
+      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/iraq-pm-reaction-4-millitias-weapons-in-hands-of-state-post-x",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354070.jpg",
+      "publishedAt": "2026-12-31T03:53:15.000Z",
+      "publishedMs": 1798689195000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "iraq",
+      "categories": [
+        "world",
+        "iraq"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "1502a974087cde",
+      "title": "سماع دوي انفجار في العاصمة السعودية بعد تحذير السلطات من تهديد جوي",
+      "summary": "تلقى قاطنون بجوار برج مجدول في الرياض رسالة تحذيرية تفيد بأن \"المنطقة تتعرض لتهديد جوي معاد. يرجى التزام الهدوء واتباع التعليمات الرسمية والتوجه إلى أقرب مكان آمن داخل مبنى أو غرفة داخلية بعيدا عن النوافذ\".",
+      "link": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/d56c/live/ea303ea0-04c7-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-31T03:33:34.000Z",
+      "publishedMs": 1798688014000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
       "id": "0ad24e91fc7866",
       "title": "تحذير أميركي من اختراق أنظمة تشفير عبر الذكاء الاصطناعي",
       "summary": "حددت وكالة الأمن القومي الأميركية، الأربعاء، مجموعة من خوارزميات التشفير التي قد تكون عرضة لهجمات مدعومة بالذكاء الاصطناعي، ودعت المؤسسات إلى التخلي عنها سريعا واستبدالها بأنظمة أكثر تطورا وأمانا.",
@@ -57,8 +130,8 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "a287848f6471f4",
-      "title": "سوريا تدين توغلاً إسرائيلياً في جنوب البلاد أسفر عن إصابات واعتقال مدنيين",
+      "id": "32ae1ffbd378af",
+      "title": "سوريا تدين توغلا إسرائيليا في جنوب البلاد أسفر عن إصابات واعتقال مدنيين",
       "summary": "أدانت دمشق بشدة توغلات القوات الإسرائيلية في ريفي درعا والقنيطرة، داعية مجلس الأمن إلى التحرك، بعدما أفاد الإعلام الرسمي السوري بإصابة أشخاص واعتقال مدنيين اثنين في قرية عابدين. من جهته، قال الجيش الإسرائيلي إن قواته تعرضت لإطلاق نار في جنوب سوريا، من دون…",
       "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261231-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D9%88%D8%BA%D9%84-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86",
       "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg",
@@ -164,6 +237,24 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "ca1dc9f55a1eab",
+      "title": "4400 قتيل ومفقود في رحلات الهجرة البحرية خلال عام",
+      "summary": "أظهرت بيانات مفوضية الأمم المتحدة لشؤون اللاجئين أن نحو 90 شخصا كانوا يلقون حتفهم أو يصبحون في عداد المفقودين كل أسبوع، أثناء محاولات محفوفة بالأخطار لعبور البحر في عام 2026.",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d9%81%d9%88%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-4400-%d9%82%d8%aa%d9%8a%d9%84-%d8%a3%d9%88-%d9%85%d9%81%d9%82%d9%88%d8%af-%d9%81%d9%8a",
+      "image": "",
+      "publishedAt": "2026-12-31T00:50:12.000Z",
+      "publishedMs": 1798678212000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
     },
     {
       "id": "4adeeb03e8e627",
@@ -749,8 +840,8 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "24dd53d69255ca",
-      "title": "سريان هدنة رأس السنة بين أوكرانيا وروسيا",
+      "id": "6392a4f2bd594f",
+      "title": "سريان هدنة رأس السنة بعد تبادل أسرى بين أوكرانيا وروسيا",
       "summary": "بدأت عند منتصف ليل الأربعاء/الخميس هدنة مدتها 48 ساعة بين أوكرانيا وروسيا، توسطت الولايات المتحدة لإقرارها بمناسبة رأس السنة.",
       "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a8%d8%af%d8%a1-%d8%b3%d8%b1%d9%8a%d8%a7%d9%86-%d9%87%d8%af%d9%86%d8%a9-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7",
       "image": "",
@@ -977,24 +1068,6 @@
       "image": "",
       "publishedAt": "2026-12-30T18:10:16.000Z",
       "publishedMs": 1798654216000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "834e4bdf009181",
-      "title": "الناتو: روسيا بصدد نشر آلاف إضافية من الجنود في كالينينغراد",
-      "summary": "كشف مسؤول في حلف الناتو أن روسيا بصدد نشر آلاف إضافية من الجنود في كالينينغراد، في خطوة نقلت تقارير سابقة عن الكرملين أنها تهدف لحماية المنطقة من هجوم غربي محتمل.",
-      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d9%86%d8%a7%d8%aa%d9%88-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d8%a8%d8%b5%d8%af%d8%af-%d9%86%d8%b4%d8%b1-%d8%a2%d9%84%d8%a7%d9%81-%d8%a5%d8%b6%d8%a7%d9%81%d9%8a%d8%a9-%d9%85%d9%86",
-      "image": "",
-      "publishedAt": "2026-12-30T18:07:52.000Z",
-      "publishedMs": 1798654072000,
       "sourceId": "aljazeera",
       "sourceName": "الجزيرة نت",
       "sourceShort": "الجزيرة",
@@ -1597,13 +1670,12 @@
       "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_93,w_5859,h_3295,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354050.jpg",
       "publishedAt": "2026-12-30T13:42:25.000Z",
       "publishedMs": 1798638145000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
+      "sourceId": "cnn-sport",
+      "sourceName": "CNN — رياضة",
+      "sourceShort": "CNN رياضة",
+      "sourceColor": "#4d7c0f",
       "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": "رياضة"
@@ -1625,42 +1697,6 @@
         "world"
       ],
       "rawCategory": "مجتمع"
-    },
-    {
-      "id": "61d6942bdc9ea4",
-      "title": "بعد ضربات أمريكا.. ما هي أكثر البلاد التي يعيش فيها مهاجرو كوبا؟",
-      "summary": "في عام 2024، استقر معظم المهاجرين الكوبيين في الولايات المتحدة، لا سيما في ولاية فلوريدا، وفقاً لبيانات شبكة CNN. كما تحتضن إسبانيا وإيطاليا والمكسيك وكندا مجتمعات كوبية كبيرة.",
-      "link": "https://arabic.cnn.com/world/article/2026/12/30/cuban-migrants-2024-infographic",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_429,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354045.jpg",
-      "publishedAt": "2026-12-30T13:37:59.000Z",
-      "publishedMs": 1798637879000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
-    },
-    {
-      "id": "126caa156261be",
-      "title": "إثيوبيا توجه انتقادات إلى مصر والسودان.. وتحذر من شن هجمات على أراضيها",
-      "summary": "قالت الحكومة الإثيوبية إنها ليست طرفاً الحرب الجارية في السودان، ووصفت اتهامات القاهرة والخرطوم \"ذريعة\" و\"رواية مشبوهة\"، محذّرة من أنها سترد حال تعرض أراضيها لهجمات من البلدين.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/30/ethiopia-criticizes-egypt-and-sudan-rsf-attacks",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_4934,h_2775,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354049.jpg",
-      "publishedAt": "2026-12-30T13:35:13.000Z",
-      "publishedMs": 1798637713000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "043a5fa6ac31c1",
@@ -2737,24 +2773,6 @@
       "rawCategory": ""
     },
     {
-      "id": "a2e2f254b9fa8c",
-      "title": "اليمنيون في السعودية: غضب من هجمات الحوثيين وخوف على مصير الوطن الأم",
-      "summary": "تشير تقديرات إلى أن نحو مليونَي يمني يقيمون في السعودية، وقد تتجاوز الأعداد الفعلية هذا الرقم. فكيف تبدو أحوالهم في ظل تصاعد المواجهات بين السعودية والحوثيين؟",
-      "link": "https://www.bbc.com/arabic/articles/c63ee3x3ypdqo",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/a0f4/live/49e73470-0351-11f2-8c1c-01b222fc9154.jpg",
-      "publishedAt": "2026-12-29T06:29:54.000Z",
-      "publishedMs": 1798525794000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "41c9cce024e5a4",
       "title": "شاشة فوق جلدك.. هل تقترب نهاية الساعات الذكية؟",
       "summary": "طور باحثون في جامعة طوكيو شاشة إلكترونية فائقة الرقة يمكن تثبيتها مباشرة على جلد الإنسان. وتتمدد الشاشة وتنكمش مع حركة الجسم، ويتغير لونها استجابة للإشارات الكهربائية، في خطوة قد تمهد لظهور جيل جديد من الأجهزة الإلكترونية القابلة للارتداء.",
@@ -3499,8 +3517,8 @@
     }
   ],
   "categoryCounts": {
-    "all": 192,
-    "iraq": 17,
+    "all": 193,
+    "iraq": 18,
     "world": 97,
     "economy": 29,
     "sport": 56,
@@ -3519,8 +3537,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 453,
-        "checkedAt": "2026-12-31T03:34:27.285Z",
+        "latencyMs": 593,
+        "checkedAt": "2026-12-31T04:38:54.898Z",
         "error": null
       }
     },
@@ -3536,8 +3554,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 207,
-        "checkedAt": "2026-12-31T03:34:27.072Z",
+        "latencyMs": 220,
+        "checkedAt": "2026-12-31T04:38:54.578Z",
         "error": null
       }
     },
@@ -3553,8 +3571,8 @@
       "status": {
         "ok": true,
         "count": 17,
-        "latencyMs": 252,
-        "checkedAt": "2026-12-31T03:34:27.118Z",
+        "latencyMs": 367,
+        "checkedAt": "2026-12-31T04:38:54.726Z",
         "error": null
       }
     },
@@ -3570,8 +3588,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 540,
-        "checkedAt": "2026-12-31T03:34:27.407Z",
+        "latencyMs": 317,
+        "checkedAt": "2026-12-31T04:38:54.677Z",
         "error": null
       }
     },
@@ -3587,8 +3605,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 394,
-        "checkedAt": "2026-12-31T03:34:27.261Z",
+        "latencyMs": 480,
+        "checkedAt": "2026-12-31T04:38:54.841Z",
         "error": null
       }
     },
@@ -3604,8 +3622,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 248,
-        "checkedAt": "2026-12-31T03:34:27.116Z",
+        "latencyMs": 341,
+        "checkedAt": "2026-12-31T04:38:54.704Z",
         "error": null
       }
     },
@@ -3621,8 +3639,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 389,
-        "checkedAt": "2026-12-31T03:34:27.258Z",
+        "latencyMs": 486,
+        "checkedAt": "2026-12-31T04:38:54.849Z",
         "error": null
       }
     },
@@ -3638,8 +3656,8 @@
       "status": {
         "ok": true,
         "count": 3,
-        "latencyMs": 980,
-        "checkedAt": "2026-12-31T03:34:27.849Z",
+        "latencyMs": 515,
+        "checkedAt": "2026-12-31T04:38:54.879Z",
         "error": null
       }
     },
@@ -3655,8 +3673,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 484,
-        "checkedAt": "2026-12-31T03:34:27.354Z",
+        "latencyMs": 520,
+        "checkedAt": "2026-12-31T04:38:54.885Z",
         "error": null
       }
     },
@@ -3672,8 +3690,8 @@
       "status": {
         "ok": true,
         "count": 11,
-        "latencyMs": 462,
-        "checkedAt": "2026-12-31T03:34:27.333Z",
+        "latencyMs": 527,
+        "checkedAt": "2026-12-31T04:38:54.894Z",
         "error": null
       }
     },
@@ -3689,8 +3707,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 381,
-        "checkedAt": "2026-12-31T03:34:27.253Z",
+        "latencyMs": 490,
+        "checkedAt": "2026-12-31T04:38:54.858Z",
         "error": null
       }
     },
@@ -3706,14 +3724,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 478,
-        "checkedAt": "2026-12-31T03:34:27.350Z",
+        "latencyMs": 506,
+        "checkedAt": "2026-12-31T04:38:54.874Z",
         "error": null
       }
     }
   ],
-  "totalAll": 192,
-  "lastUpdated": "2026-12-31T03:34:27.849Z",
+  "totalAll": 193,
+  "lastUpdated": "2026-12-31T04:38:54.900Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
