@@ -1,6 +1,263 @@
 {
   "items": [
     {
+      "id": "7d94756a1b3ee2",
+      "title": "ما بعد محمود عباس.. مرسومان وخلاف على موعد الانتخابات",
+      "summary": "كشف مصدر فلسطيني خاص لـ\"سكاي نيوز عربية\" أن الرئيس محمود عباس يعتزم إصدار مرسومين، أحدهما لتقديم موعد الانتخابات التشريعية، والآخر لتنظيم انتقال السلطة في حال شغور منصب الرئيس.",
+      "link": "https://www.skynewsarabia.com/middle-east/1914773-%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B9%D8%A8%D8%A7%D8%B3-%D9%85%D8%B1%D8%B3%D9%88%D9%85%D8%A7%D9%86-%D9%88%D8%AE%D9%84%D8%A7%D9%81-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA",
+      "image": "",
+      "publishedAt": "2026-12-31T05:35:30.000Z",
+      "publishedMs": 1798695330000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "b2e2b828c9b505",
+      "title": "وقف إطلاق النار برأس السنة يدخل حيّز التنفيذ بين روسيا وأوكرانيا بعد ساعات من ضربات دامية",
+      "summary": "تبادلت روسيا وأوكرانيا ضربات دامية في الساعات التي سبقت بدء سريان وقف إطلاق نار لمدة يومين -بوساطة أمريكية- بمناسبة العام الجديد",
+      "link": "https://arabic.cnn.com/world/article/2026/12/31/new-year-ceasefire-takes-effect-hours-after-deadly-russia-ukraine-strikes",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354073.jpg",
+      "publishedAt": "2026-12-31T05:33:24.000Z",
+      "publishedMs": 1798695204000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
+      "id": "f0aa69101c4bc1",
+      "title": "\"إس 400\" تغادر تركيا.. وجهة غامضة وحسابات تتجاوز \"إف 35\"",
+      "summary": "غادرت منظومة الدفاع الجوي الروسية \"إس 400\" الأراضي التركية، فيما بقيت وجهتها طي الكتمان. ويرى مدير مركز إسطنبول للفكر، الدكتور بكير أتاجان، أن قرار إخراجها يتجاوز مساعي أنقرة للعودة إلى برنامج مقاتلات \"إف 35\"، ويرتبط باستقلال قرارها الدفاعي وحماية مصالحها.",
+      "link": "https://www.skynewsarabia.com/world/1914770-%D8%A5%D8%B3-400-%D8%AA%D8%BA%D8%A7%D8%AF%D8%B1-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%AC%D9%87%D8%A9-%D8%BA%D8%A7%D9%85%D8%B6%D8%A9-%D9%88%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A5%D9%81-35",
+      "image": "",
+      "publishedAt": "2026-12-31T05:33:17.000Z",
+      "publishedMs": 1798695197000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "f3853b3e4f332c",
+      "title": "توت السعادة.. ماذا تفعل هذه الحبات الحمراء الصغيرة بجسمك؟",
+      "summary": "هل سبق أن سمعت بـ\"توت الغوجي\"؟ تأتي هذه الفاكهة على شكل حبّات حمراء صغيرة، وتتميّز بمذاقها الحلو المائل إلى الحموضة، فضلًا عن غناها بالعديد من العناصر الغذائية.",
+      "link": "https://arabic.cnn.com/science-and-health/article/2026/12/31/goji-berries-health-benefits",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/28/images/353861.jpg",
+      "publishedAt": "2026-12-31T05:28:33.000Z",
+      "publishedMs": 1798694913000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "tech",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "علوم وصحة"
+    },
+    {
+      "id": "5d7844c08510aa",
+      "title": "\"أنت لست يهوديا\".. حملة عنصرية تلاحق آيزنكوت في إسرائيل",
+      "summary": "تحولت الأصول المغربية لرئيس الوزراء الإسرائيلي غادي آيزنكوت إلى مادة للسخرية والتحريض العنصري في مظاهرات مناهضة لحكومته وعلى منصات التواصل الاجتماعي، وسط تداول لافتات وصور مسيئة تستهدف خلفيته العائلية، وفق ما كشف موقع \"واينت\" الإسرائيلي.",
+      "link": "https://www.skynewsarabia.com/world/1914754-%D8%A3%D9%86%D8%AA-%D9%84%D8%B3%D8%AA-%D9%8A%D9%87%D9%88%D8%AF%D9%8A%D8%A7-%D8%AD%D9%85%D9%84%D8%A9-%D8%B9%D9%86%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%84%D8%A7%D8%AD%D9%82-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+      "image": "",
+      "publishedAt": "2026-12-31T05:28:30.000Z",
+      "publishedMs": 1798694910000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "5f842a56fea0a8",
+      "title": "\"لن نخضع للإمبراطورية\".. رسالة تحد من هافانا لواشنطن",
+      "summary": "تعهد الرئيس الكوبي ميغيل دياز كانيل، الأربعاء، بأن بلاده لن تخضع أبدا للولايات المتحدة، في وقت تلوح فيه واشنطن بإنهاء الحكم الشيوعي في الجزيرة، عقب ضربات جوية استهدفت العاصمة هافانا.تعهد الرئيس الكوبي ميغيل دياز كانيل، الأربعاء، بأن بلاده لن تخضع أبدا…",
+      "link": "https://www.skynewsarabia.com/world/1914762-%D9%84%D9%86-%D9%86%D8%AE%D8%B6%D8%B9-%D9%84%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%AA%D8%AD%D8%AF-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D9%84%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
+      "image": "",
+      "publishedAt": "2026-12-31T05:27:27.000Z",
+      "publishedMs": 1798694847000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "e6f62415f46c7e",
+      "title": "حصاد الرياضة 2026.. أبطال جدد ووداع ميسي ورونالدو",
+      "summary": "في سن التاسعة عشرة، رفع لامين يامال كأس العالم مع إسبانيا. وعلى الجانب الآخر من النهائي، بلغ ليونيل ميسي المباراة الأخيرة في المونديال مع الأرجنتين قبل أن يودع اللعب الدولي، في العام نفسه الذي أنهى فيه كريستيانو رونالدو مشواره مع البرتغال. وبين صعود نجم…",
+      "link": "https://www.skynewsarabia.com/sport/1914606-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-2026-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%AC%D8%AF%D8%AF-%D9%88%D9%88%D8%AF%D8%A7%D8%B9-%D9%85%D9%8A%D8%B3%D9%8A-%D9%88%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88",
+      "image": "",
+      "publishedAt": "2026-12-31T05:26:01.000Z",
+      "publishedMs": 1798694761000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "c636507d42622b",
+      "title": "معركة السلاح في العراق ولبنان.. أين تقف إيران؟",
+      "summary": "تضع مساعي تنظيم سلاح الفصائل في العراق وتجدد الجدل حول سلاح حزب الله في لبنان نفوذ إيران الإقليمي أمام اختبار. وفي أحاديث إلى \"سكاي نيوز عربية\"، تباينت قراءات ثلاثة متحدثين بشأن ما إذا كانت طهران تخسر نفوذها أم تعيد ترتيب أولوياتها تحت الضغط.",
+      "link": "https://www.skynewsarabia.com/middle-east/1914765-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AA%D9%82%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "image": "",
+      "publishedAt": "2026-12-31T05:24:08.000Z",
+      "publishedMs": 1798694648000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "iraq",
+      "categories": [
+        "world",
+        "iraq"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "a88ef69c60b8db",
+      "title": "إغلاق الجبهات أولا.. كيف يفكر آيزنكوت في ضرب إيران؟",
+      "summary": "مع عودة الحديث عن احتمال مهاجمة إيران، يرى المحاضر في أكاديمية الجليل الغربي، موشي إلعاد، أن رئيس الوزراء الإسرائيلي غادي آيزنكوت يعطي الأولوية لإغلاق الجبهات، ويربط أي تحرك عسكري ضد طهران بموقف واشنطن.",
+      "link": "https://www.skynewsarabia.com/world/1914767-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D8%A3%D9%88%D9%84%D8%A7-%D9%8A%D9%81%D9%83%D8%B1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "image": "",
+      "publishedAt": "2026-12-31T05:21:48.000Z",
+      "publishedMs": 1798694508000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "e32940066e834f",
+      "title": "أبعد من الالتهاب.. اكتشاف مقلق في حلق الأطفال",
+      "summary": "عندما يفتح الطفل فمه لفحص حلقه، يبحث الطبيب عادة عن التهاب أو تضخم في اللوزتين. لكن خلف هذا المشهد المألوف، وجد باحثون آثارا لشيء آخر يصل إلى الجسم من البيئة المحيطة: البلاستيك.",
+      "link": "https://www.skynewsarabia.com/technology/1914196-%D8%A3%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D9%85%D9%82%D9%84%D9%82-%D8%AD%D9%84%D9%82-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84",
+      "image": "",
+      "publishedAt": "2026-12-31T05:17:16.000Z",
+      "publishedMs": 1798694236000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy",
+        "tech"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "32c0fac7a269d5",
+      "title": "\"مبدأ مونرو\" يعود للواجهة.. ماذا وراء ضربة ترامب لكوبا؟",
+      "summary": "وسط اتساع الاعتراضات الدولية على الضربة الأميركية، تعهد الرئيس دونالد ترامب بـ\"تحرير كوبا\" وإنهاء الشيوعية في نصف الكرة الغربي.",
+      "link": "https://www.skynewsarabia.com/world/1914763-%D9%85%D8%A8%D8%AF%D8%A3-%D9%85%D9%88%D9%86%D8%B1%D9%88-%D9%8A%D8%B9%D9%88%D8%AF-%D9%84%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%88%D8%B1%D8%A7%D8%A1-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D9%83%D9%88%D8%A8%D8%A7",
+      "image": "",
+      "publishedAt": "2026-12-31T05:09:21.000Z",
+      "publishedMs": 1798693761000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "fa73e200d7da05",
+      "title": "شاهد لحظة تحطم طائرة عسكرية واصطدامها بمبانٍ في الإكوادور",
+      "summary": "تحطمت طائرة تابعة للقوات المسلحة الإكوادورية أثناء هبوطها قرب مطار ماريسكال لا مار في مدينة كوينكا جنوبي الإكوادور، ما أسفر عن سقوط قتلى وجرحى لم تحدد السلطات المحلية أعدادهم.",
+      "link": "https://arabic.cnn.com/world/video/2026/12/31/v207932-ecuadorian-military-plane-crashes-into-building",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354076.jpg",
+      "publishedAt": "2026-12-31T05:06:58.000Z",
+      "publishedMs": 1798693618000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
+      "id": "a69c9914c7bd6a",
+      "title": "ترامب يدرس بجدية ضرب إيران.. هدف نووي على الطاولة",
+      "summary": "كشفت شبكة \"سي إن إن\" الأميركية أن الرئيس دونالد ترامب يدرس بجدية شن ضربات جديدة على إيران، قد تشمل موقعا نوويا تحت الأرض، في وقت تترقب فيه إسرائيل قراره وسط حالة تأهب أمني.",
+      "link": "https://www.skynewsarabia.com/world/1914748-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%87%D8%AF%D9%81-%D9%86%D9%88%D9%88%D9%8A-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9",
+      "image": "",
+      "publishedAt": "2026-12-31T05:05:07.000Z",
+      "publishedMs": 1798693507000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "6e81e40a01cfe4",
+      "title": "حريق يلتهم مساحة تعادل 900 ملعب كرة قدم.. مروحيات عسكرية تتدخل في هاواي",
+      "summary": "شاركت مروحيات تابعة للحرس الوطني في هاواي في مكافحة حريق بالأعشاب والشجيرات قرب منطقة كايلوا كونا في الجزيرة الكبرى، الثلاثاء، حيث ألقت المياه من الجو للسيطرة على النيران.",
+      "link": "https://arabic.cnn.com/world/video/2026/12/31/v207931-hawaii-national-guard-waterbombs-wildfires-from-helicopters",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354075.jpg",
+      "publishedAt": "2026-12-31T04:45:16.000Z",
+      "publishedMs": 1798692316000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
       "id": "0150c7256d540b",
       "title": "مصادر لـCNN: ترامب يدرس بجدية شن ضربات جديدة على إيران لكنه لم يعطِ الضوء الأخضر بعد",
       "summary": "عقد الرئيس الأمريكي دونالد ترامب اجتماعًا مع كبار المسؤولين في إدارته، بمن فيهم مسؤولون في الحكومة والأمن القومي، لمناقشة الخطوات المقبلة في الحرب مع إيران، وفقًا لما أفاد به مسؤولان في الإدارة الأمريكية لشبكة CNN.",
@@ -39,7 +296,7 @@
     {
       "id": "9e0399f9e10fe0",
       "title": "العراق.. رئيس الوزراء يعقّب على إعلان 4 جماعات مسلحة التزامها بتنظيم السلاح بيد الدولة",
-      "summary": "عقّب رئيس الوزراء العراقي، فالح الزيدي، مساء الخميس، على إعلان 4 جماعات مسلحة، متمثلة بكل من \"كتائب حزب الله وحركة النجباء وحركة أنصار الله الأوفياء، وكتائب سيد الشهداء\" التزامها بتنظيم السلاح بيد الدولة.",
+      "summary": "عقّب رئيس الوزراء العراقي، فالح الزيدي، مساء الخميس، على إعلان 4 جماعات مسلحة، وهي \"كتائب حزب الله وحركة النجباء وحركة أنصار الله الأوفياء، وكتائب سيد الشهداء\" التزامها بتنظيم السلاح بيد الدولة.",
       "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/iraq-pm-reaction-4-millitias-weapons-in-hands-of-state-post-x",
       "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354070.jpg",
       "publishedAt": "2026-12-31T03:53:15.000Z",
@@ -201,6 +458,61 @@
         "iraq"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "afd7c953e3d6b6",
+      "title": "الأردن يطارد \"الشموسة\".. لماذا تواصل مدفأة محظورة حصد الأرواح؟",
+      "summary": "لا يبدو الإقبال على مدافئ \"الشموسة\" منفصلا عن الظروف الاقتصادية والمعيشية للأردنيين، إذ يشكل انخفاض أسعارها عامل جذب للأسر محدودة الدخل، خصوصا في المناطق النائية التي تشتد فيها برودة الشتاء.",
+      "link": "https://www.aljazeera.net/politics/2026/12/31/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%8a%d8%b7%d8%a7%d8%b1%d8%af-%d8%a7%d9%84%d8%b4%d9%85%d9%88%d8%b3%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%88%d8%a7%d8%b5%d9%84",
+      "image": "",
+      "publishedAt": "2026-12-31T01:51:08.000Z",
+      "publishedMs": 1798681868000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
+      "id": "b46e7468f37f60",
+      "title": "أم كلثوم.. امرأة غاب تاريخ ميلادها فلم يتجرأ عليها الزمن",
+      "summary": "مرت 128 عاما على ميلاد أم كلثوم إن صدقت الرواية الأشهر، أو 112 عاما إن صدق الدفتر الحكومي. وبين الرقمين 6 سنوات من عمر سيدة غنت للعمر وللزمن وللمواعيد التي فاتت، ست سنوات ضاعت بين الورق أو خبئت فيه.",
+      "link": "https://www.aljazeera.net/arts/2026/12/31/%d8%a3%d9%85-%d9%83%d9%84%d8%ab%d9%88%d9%85-%d8%a3%d8%b3%d8%b7%d9%88%d8%b1%d8%a9-%d8%ba%d8%a7%d8%a8-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d9%85%d9%8a%d9%84%d8%a7%d8%af%d9%87%d8%a7-%d9%81%d9%84%d9%85",
+      "image": "",
+      "publishedAt": "2026-12-31T01:48:00.000Z",
+      "publishedMs": 1798681680000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "فن"
+    },
+    {
+      "id": "150be0fbe84ed6",
+      "title": "بالفيديو.. الجزائري جوان حجام يوجه رسالة لجماهير برايتون‬ الإنجليزي",
+      "summary": "وجّه الدولي الجزائري جوان حجام رسالة إلى جماهير برايتون، عقب ظهوره أساسيا للمرة الأولى في الدوري الإنجليزي الممتاز أمام توتنهام، في مباراة خطف خلالها الأضواء بأرقام دفاعية لافتة.",
+      "link": "https://www.aljazeera.net/sport/2026/12/31/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d8%af%d8%a7%d9%81%d8%b9-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d8%ac%d9%88%d8%a7%d9%86-%d8%ad%d8%ac%d8%a7%d9%85",
+      "image": "",
+      "publishedAt": "2026-12-31T01:37:14.000Z",
+      "publishedMs": 1798681034000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
     },
     {
       "id": "d64851ae73fa1b",
@@ -641,42 +953,6 @@
       "rawCategory": "سياسة"
     },
     {
-      "id": "e1139a30e41888",
-      "title": "تحذير روسي لماسك.. أقمار \"ستارلينك\" قد تصبح أهدافا",
-      "summary": "حذّر مسؤولون كبار في الكرملين الملياردير الأميركي إيلون ماسك من أن روسيا قد تستهدف أقمار \"ستارلينك\" الاصطناعية، إذا واصلت أوكرانيا استخدام تقنياته في شن هجمات بطائرات مسيّرة ضد القوات الروسية، بحسب تقرير صحافي.",
-      "link": "https://www.skynewsarabia.com/world/1914707-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%B1%D9%88%D8%B3%D9%8A-%D9%84%D9%85%D8%A7%D8%B3%D9%83-%D8%A3%D9%82%D9%85%D8%A7%D8%B1-%D8%B3%D8%AA%D8%A7%D8%B1%D9%84%D9%8A%D9%86%D9%83-%D8%AA%D8%B5%D8%A8%D8%AD-%D8%A3%D9%87%D8%AF%D8%A7%D9%81%D8%A7",
-      "image": "",
-      "publishedAt": "2026-12-30T20:53:21.000Z",
-      "publishedMs": 1798664001000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "2d65e31770e702",
-      "title": "اشتباك جنوب سوريا بعد تعرض دورية إسرائيلية لإطلاق نار",
-      "summary": "شهدت مناطق في جنوب سوريا، الخميس، تصعيدا ميدانيا عقب تعرض دورية عسكرية إسرائيلية لإطلاق نار، فيما ردت القوات الإسرائيلية بالقصف المدفعي.",
-      "link": "https://www.skynewsarabia.com/middle-east/1914727-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1",
-      "image": "",
-      "publishedAt": "2026-12-30T20:48:50.000Z",
-      "publishedMs": 1798663730000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "ee4b80f093638a",
       "title": "مصادر لـCNN: نتنياهو يرفض إخلاء المسكن الرسمي.. وآيزنكوت يقيم في فندق",
       "summary": "بعد نحو 3 أسابيع من توليه منصبه، لم ينتقل رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت، بعدُ إلى الشقة الواقعة في القدس والتي تُستخدم كمسكن رسمي لرئيس الوزراء؛ وذلك لأن سلفه، بنيامين نتنياهو، يرفض إخلاءها.",
@@ -695,8 +971,8 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "f0fbc42f0b33bc",
-      "title": "ترمب يبحث شنّ ضربات جديدة على إيران وإسرائيل تتأهب",
+      "id": "96ca50814e06fe",
+      "title": "ترمب يبحث شن ضربات جديدة على إيران وإسرائيل تتأهب",
       "summary": "قال مسؤول أمريكي للجزيرة إن وزير الدفاع بيت هيغسيث ورئيس الأركان دان كين سيشاركان في اجتماع يعقده الرئيس دونالد ترمب لبحث الخيارات بشأن إيران.",
       "link": "https://www.aljazeera.net/news/2026/12/31/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%a8%d8%ad%d8%ab-%d8%b4%d9%86-%d8%b6%d8%b1%d8%a8%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86",
       "image": "",
@@ -792,32 +1068,13 @@
       "image": "",
       "publishedAt": "2026-12-30T19:09:48.000Z",
       "publishedMs": 1798657788000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-tech",
+      "sourceName": "سكاي نيوز — تكنولوجيا",
+      "sourceShort": "سكاي تقنية",
+      "sourceColor": "#334155",
+      "category": "tech",
       "categories": [
-        "world",
         "tech"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "526d2889040e94",
-      "title": "آيزنكوت: أهداف الحرب المستمرة على جبهات متعددة لم تتحقق بعد",
-      "summary": "تعهد رئيس الوزراء الإسرائيلي غادي آيزنكوت، الأربعاء، بصياغة \"مفهوم جديد للأمن القومي\" لحماية إسرائيل خلال الـ140 يوما المقبلة، مشيرا إلى أن أهداف الحرب المستمرة على جبهات متعددة لم تتحقق بعد.",
-      "link": "https://www.skynewsarabia.com/world/1914719-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9-%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9-%D8%AA%D8%AA%D8%AD%D9%82%D9%82",
-      "image": "",
-      "publishedAt": "2026-12-30T19:08:49.000Z",
-      "publishedMs": 1798657729000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -933,24 +1190,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "1850e4c6cc58f0",
-      "title": "الجيش اللبناني: الكشف الأولي لم يظهر أسلحة في \"حافلة طرابلس\"",
-      "summary": "أعلن الجيش اللبناني، مساء الأربعاء، أن الكشف الميداني الأولي على الحافلة التي استهدفتها غارة إسرائيلية في طرابلس شمالي لبنان، لم يظهر وجود أسلحة أو ذخائر حربية داخلها، مؤكدا توقيف شخصين سوريين كانا قد فرا منها قبيل استهدافها.",
-      "link": "https://www.skynewsarabia.com/middle-east/1914717-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A-%D9%8A%D8%B8%D9%87%D8%B1-%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3",
-      "image": "",
-      "publishedAt": "2026-12-30T18:52:40.000Z",
-      "publishedMs": 1798656760000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "4fe4a2add37f32",
       "title": "بين الركام وأَسرّة المستشفى.. قصف حي أم القرى يضاعف معاناة سكان تعز",
       "summary": "اتهمت السلطات اليمنية جماعة الحوثي بقصف أحياء سكنية في تعز، ما أسفر عن مقتل مدني وإصابة 52 آخرين وتدمير منازل، في حين نفت الجماعة ذلك واتهمت التحالف بشن غارات على مناطق سكنية.",
@@ -990,7 +1229,7 @@
     {
       "id": "77c03ba0ec8593",
       "title": "باعوا زملاءهم وكشفوا أسرار مدربيهم.. كيف تحولت \"الفانتازي\" إلى جاسوس في غرف الملابس؟",
-      "summary": "باع روجرز زميله فكشف غيابه، ثم اشتراه فدل على عودته، واختار لاعب أرسنال نفسه قائدا فأحرج أرتيتا.. كيف تحولت لعبة الفانتازي إلى مصدر لتسريبات الدوري الإنجليزي؟",
+      "summary": "باع روجرز زميله فكشف غيابه، ثم اشتراه فدل على عودته، واختار لاعب أرسنال نفسه قائدا فأحرج أرتيتا.. كيف تحولت لعبة \"الفانتازي\" إلى مصدر لتسريبات الدوري الإنجليزي؟",
       "link": "https://www.aljazeera.net/sport/2026/12/31/%d8%a8%d8%a7%d8%b9%d9%88%d8%a7-%d8%b2%d9%85%d9%84%d8%a7%d8%a1%d9%87%d9%85-%d9%88%d9%83%d8%b4%d9%81%d9%88%d8%a7-%d8%a3%d8%b3%d8%b1%d8%a7%d8%b1-%d9%85%d8%af%d8%b1%d8%a8%d9%8a%d9%87%d9%85",
       "image": "",
       "publishedAt": "2026-12-30T18:33:18.000Z",
@@ -1007,24 +1246,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "78733cb6ceb05c",
-      "title": "جائزة الشيخ حمد للترجمة تفتح الترشح لدورتها الـ13",
-      "summary": "جائزة الشيخ حمد للترجمة والتفاهم الدولي تعلن فتح باب الترشح لدورتها الـ13.",
-      "link": "https://www.aljazeera.net/culture/2026/12/31/%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%ad%d9%85%d8%af-%d9%84%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%aa%d9%81%d8%aa%d8%ad-%d8%a7%d9%84%d8%aa%d8%b1%d8%b4%d8%ad",
-      "image": "",
-      "publishedAt": "2026-12-30T18:29:00.000Z",
-      "publishedMs": 1798655340000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "ثقافة"
-    },
-    {
       "id": "2ceec173484bc4",
       "title": "حزب الله ينفي وجود أسلحة في حافلة استهدفتها إسرائيل شمال لبنان والجيش اللبناني يعلن نتائج الكشف الأولي",
       "summary": "أعلن الجيش الإسرائيلي استهداف شحنة أسلحة قال إنها كانت مخصصة لحزب الله في منطقة طرابلس شمال لبنان، فيما أفادت الوكالة الوطنية للإعلام اللبنانية باستهداف حافلة لنقل الركاب في منطقة البداوي، من دون تسجيل إصابات.",
@@ -1036,78 +1257,6 @@
       "sourceName": "BBC عربي",
       "sourceShort": "BBC عربي",
       "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "5bbe412586f15d",
-      "title": "وزير خارجية السودان للجزيرة: نملك أدلة على العدوان عبر إثيوبيا وكل الخيارات مفتوحة",
-      "summary": "اتهم وزير الخارجية السوداني إثيوبيا بدعم قوات الدعم السريع، مؤكدا امتلاك بلاده أدلة على تنفيذ الهجوم عبر حدودها. وانتقد إغلاق جلسة مجلس الأمن الدولي بشأن الهجوم، وضعف المواقف الأفريقية.",
-      "link": "https://www.aljazeera.net/politics/2026/12/31/%d9%88%d8%b2%d9%8a%d8%b1-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d9%85%d9%84%d9%83-%d8%a3%d8%af%d9%84%d8%a9",
-      "image": "",
-      "publishedAt": "2026-12-30T18:20:35.000Z",
-      "publishedMs": 1798654835000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "c4ade97da5335f",
-      "title": "اليمن مباشر.. قتيل و52 جريحا بقصف حي سكني في تعز وتعطل أكثر من 200 منشأة صحية بها",
-      "summary": "أسفر استهداف حي أم القرى في تعز عن سقوط قتيل و52 جريحا وسط نفي حوثي لاستهداف المدينة بصاروخ باليستي، ومن جهة أخرى أعلن الحوثيون تنفيذ 4 عمليات داخل السعودية، بينما أسقط التحالف مقذوفا بجازان.",
-      "link": "https://www.aljazeera.net/news/liveblog/2026/12/31/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d9%82%d8%aa%d9%8a%d9%84-%d9%8852-%d8%ac%d8%b1%d9%8a%d8%ad%d8%a7-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9",
-      "image": "",
-      "publishedAt": "2026-12-30T18:10:16.000Z",
-      "publishedMs": 1798654216000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "5827cfb9a4e224",
-      "title": "قصة احتيال تهز الهند.. تزوجت 16 رجلا قبل اكتشاف أمرها",
-      "summary": "ألقت الشرطة في دارابورام، بمقاطعة تيروبور الهندية، الأسبوع الماضي، القبض على امرأة ووسيطين للزواج، بتهمة الاحتيال على مزارع والاستيلاء على أكثر من 500 ألف روبية (5340 دولارا تقريبا) ومقتنيات ثمينة، ضمن عملية احتيال قائمة على زيجات وهمية.",
-      "link": "https://www.skynewsarabia.com/varieties/1914711-%D9%82%D8%B5%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D8%AA%D8%B2%D9%88%D8%AC%D8%AA-16-%D8%B1%D8%AC%D9%84%D8%A7-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A3%D9%85%D8%B1%D9%87%D8%A7",
-      "image": "",
-      "publishedAt": "2026-12-30T18:00:53.000Z",
-      "publishedMs": 1798653653000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "a5f21e05b92cb9",
-      "title": "قبل هدنة رأس السنة.. تصعيد دام بين روسيا وأوكرانيا",
-      "summary": "قتل 11 شخصا على الأقل وأصيب العشرات، الأربعاء، جراء هجمات متبادلة بين روسيا وأوكرانيا، قبل ساعات من دخول هدنة مؤقتة لمدة 48 ساعة بمناسبة رأس السنة حيز التنفيذ، وسط تحذيرات أوكرانية من ضربات روسية جديدة.",
-      "link": "https://www.skynewsarabia.com/world/1914712-%D9%87%D8%AF%D9%86%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AF%D8%A7%D9%85-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
-      "image": "",
-      "publishedAt": "2026-12-30T18:00:28.000Z",
-      "publishedMs": 1798653628000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
       "category": "world",
       "categories": [
         "world"
@@ -1177,32 +1326,13 @@
       "image": "",
       "publishedAt": "2026-12-30T17:40:54.000Z",
       "publishedMs": 1798652454000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-sport",
+      "sourceName": "سكاي نيوز — رياضة",
+      "sourceShort": "سكاي رياضة",
+      "sourceColor": "#15803d",
+      "category": "sport",
       "categories": [
-        "world",
         "sport"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "f486e6d09edb8d",
-      "title": "أزمة عرب المحاميد.. هل تؤجج نشاط التطرف بوسط أفريقيا؟",
-      "summary": "لا تقف تداعيات أزمة ترحيل عرب المحاميد من النيجر عند حدود موجات النزوح والتوترات الإنسانية التي خلفها القرار، بل تمتد إلى مخاوف أمنية أوسع في منطقة حوض بحيرة تشاد، التي تواجه منذ سنوات نشاطاً متصاعداً لجماعات مسلحة، في مقدمتها \"بوكو حرام\" وتنظيم \"داعش\" في…",
-      "link": "https://www.skynewsarabia.com/world/1914709-%D8%A3%D8%B2%D9%85%D8%A9-%D8%B9%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%D8%AF-%D8%AA%D8%A4%D8%AC%D8%AC-%D9%86%D8%B4%D8%A7%D8%B7-%D8%A7%D9%84%D8%AA%D8%B7%D8%B1%D9%81-%D8%A8%D9%88%D8%B3%D8%B7-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7",
-      "image": "",
-      "publishedAt": "2026-12-30T17:39:36.000Z",
-      "publishedMs": 1798652376000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -1269,13 +1399,12 @@
       "image": "",
       "publishedAt": "2026-12-30T17:01:56.000Z",
       "publishedMs": 1798650116000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-sport",
+      "sourceName": "سكاي نيوز — رياضة",
+      "sourceShort": "سكاي رياضة",
+      "sourceColor": "#15803d",
+      "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": ""
@@ -1408,24 +1537,6 @@
       "rawCategory": ""
     },
     {
-      "id": "162c3179f95782",
-      "title": "اصطدمت إحداهما بذيل الأخرى.. تصادم مقاتلتين F-16 في مطار أمريكي",
-      "summary": "اصطدمت مقاتلتان من طراز F-16 أثناء تحركهما على أرض مطار توسان الدولي بولاية أريزونا الأمريكية، بعدما اصطدمت إحداهما بذيل المقاتلة التي كانت أمامها.",
-      "link": "https://arabic.cnn.com/world/video/2026/12/30/v207911-two-f-16-jets-collide-at-tucson-airport",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354055.jpg",
-      "publishedAt": "2026-12-30T15:49:01.000Z",
-      "publishedMs": 1798645741000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
-    },
-    {
       "id": "f7bb7b26526703",
       "title": "فرنسا: قرصنة تستهدف موقعي البرلمان والانتخابات التشريعية ولوكورنو يعتبر الهجمات \"غير مسبوقة\"",
       "summary": "استهدف، ليل الثلاثاء، هجوم إلكتروني موقع البرلمان الفرنسي وموقعا آخر مرتبطا به، مخصص للانتخابات التشريعية، ما أدى إلى تعطلهما الأربعاء. وتحدث رئيس الوزراء سيباستيان لوكورنو عن موجة الهجمات الإلكترونية التي اعتبرها \"غير المسبوقة من حيث حجمها وشدتها\"، معبرا…",
@@ -1499,24 +1610,6 @@
       "rawCategory": ""
     },
     {
-      "id": "2a5e0e8ba6cfb9",
-      "title": "طائرة مُسيرة تهاجم حافلة شمالي لبنان.. والجيش الإسرائيلي: استهدفنا \"شحنة أسلحة\"",
-      "summary": "تعرضت حافلة لنقل الركاب لهجوم بطائرة مسيرة على طريق أوتوستراد طرابلس بشمالي لبنان، الأربعاء، بحسب الوكالة الوطنية للإعلام.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/30/lebanon-drone-attacks-a-bus-in-tripoli",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_4,w_5465,h_3074,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354053.jpg",
-      "publishedAt": "2026-12-30T15:22:52.000Z",
-      "publishedMs": 1798644172000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
       "id": "68dae4e2640405",
       "title": "تشلسي يتخذ قرارا ضد لعبة \"فانتازي\".. ويحذر لاعبيه",
       "summary": "طالب نادي تشلسي الإنجليزي جميع العاملين لديه بحذف حساباتهم في لعبة \"فانتازي\" الدوري الإنجليزي الممتاز، في أعقاب تكرار تسريب معلومات بشأن تشكيلات الفريق قبل المباريات.",
@@ -1579,34 +1672,15 @@
       "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_440,w_4197,h_2361,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354051.jpg",
       "publishedAt": "2026-12-30T14:11:30.000Z",
       "publishedMs": 1798639890000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
+      "sourceId": "cnn-sport",
+      "sourceName": "CNN — رياضة",
+      "sourceShort": "CNN رياضة",
+      "sourceColor": "#4d7c0f",
       "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "b21e7cb9e64f3a",
-      "title": "\"هناك حريق داخل المقصورة\".. تسجيل يوثق لحظات طوارئ على متن طائرة أمريكية",
-      "summary": "اضطرت طائرة تابعة لشركة يونايتد إيرلاينز إلى العودة إلى بوابة الصعود في مطار أوهير الدولي بمدينة شيكاغو، الثلاثاء، بعد اندلاع حريق في جهاز شحن إلكتروني داخل مقصورة الركاب.",
-      "link": "https://arabic.cnn.com/world/video/2026/12/30/v207909-united-airlines-chicago-fire-ldn-digvid",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_676,w_8185,h_4604,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354052.jpg",
-      "publishedAt": "2026-12-30T14:04:46.000Z",
-      "publishedMs": 1798639486000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
     },
     {
       "id": "b5637fc32aa121",
@@ -3207,24 +3281,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "2d04e060fffb16",
-      "title": "إمام عاشور إلى الدوري السعودي؟.. الأهلي يوضح",
-      "summary": "ردّ الأهلي المصري ببيان رسمي، الأحد، على الأنباء المتداولة بشأن انتقال لاعب النادي إمام عاشور إلى الدوري السعودي.",
-      "link": "https://www.skynewsarabia.com/sport/1913979-%D8%A5%D9%85%D8%A7%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%88%D8%B6%D8%AD",
-      "image": "",
-      "publishedAt": "2026-12-27T18:01:55.000Z",
-      "publishedMs": 1798394515000,
-      "sourceId": "skynews-sport",
-      "sourceName": "سكاي نيوز — رياضة",
-      "sourceShort": "سكاي رياضة",
-      "sourceColor": "#15803d",
-      "category": "sport",
-      "categories": [
-        "sport"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "da49842b2b24b4",
       "title": "العراق: كيف يمكن احتواء التصعيد الجاري بين الحكومة وكتائب حزب الله؟",
       "summary": "أعلن مكتب القائد العام للقوات المسلحة العراقية، السبت 26 ديسمبر/كانون الأول 2026، رفع درجة الإنذار ومستوى الاستعداد القتالي إلى أقصى مستوياتهما في عموم البلاد، في أعقاب تهديدات أطلقتها كتائب حزب الله العراقية باستهداف السفارة الأمريكية في بغداد ومصالح…",
@@ -3260,24 +3316,6 @@
         "sport"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "8913bd194caf4e",
-      "title": "عرّاب الذكاء الاصطناعي: البشرية أمام مفترق طرق خطير",
-      "summary": "وجه العالم جيفري هينتون، الحائز على جائزة نوبل والمعروف بـ\"عرّاب الذكاء الاصطناعي\"، تحذيرا شديد اللهجة إلى العالم، داعيا إلى السيطرة على الذكاء الاصطناعي، وإلا فإن البشرية قد تسير نحو \"مستقبل قاتم للغاية\".",
-      "link": "https://www.skynewsarabia.com/technology/1913942-%D8%B9%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D9%81%D8%AA%D8%B1%D9%82-%D8%B7%D8%B1%D9%82-%D8%AE%D8%B7%D9%8A%D8%B1",
-      "image": "",
-      "publishedAt": "2026-12-27T13:04:43.000Z",
-      "publishedMs": 1798376683000,
-      "sourceId": "skynews-tech",
-      "sourceName": "سكاي نيوز — تكنولوجيا",
-      "sourceShort": "سكاي تقنية",
-      "sourceColor": "#334155",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "55d74d6f31c659",
@@ -3517,12 +3555,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 193,
-    "iraq": 18,
+    "all": 195,
+    "iraq": 19,
     "world": 97,
-    "economy": 29,
-    "sport": 56,
-    "tech": 34
+    "economy": 30,
+    "sport": 57,
+    "tech": 35
   },
   "sources": [
     {
@@ -3537,8 +3575,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 593,
-        "checkedAt": "2026-12-31T04:38:54.898Z",
+        "latencyMs": 586,
+        "checkedAt": "2026-12-31T05:38:02.992Z",
         "error": null
       }
     },
@@ -3554,8 +3592,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 220,
-        "checkedAt": "2026-12-31T04:38:54.578Z",
+        "latencyMs": 195,
+        "checkedAt": "2026-12-31T05:38:02.630Z",
         "error": null
       }
     },
@@ -3571,8 +3609,8 @@
       "status": {
         "ok": true,
         "count": 17,
-        "latencyMs": 367,
-        "checkedAt": "2026-12-31T04:38:54.726Z",
+        "latencyMs": 284,
+        "checkedAt": "2026-12-31T05:38:02.720Z",
         "error": null
       }
     },
@@ -3588,8 +3626,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 317,
-        "checkedAt": "2026-12-31T04:38:54.677Z",
+        "latencyMs": 268,
+        "checkedAt": "2026-12-31T05:38:02.704Z",
         "error": null
       }
     },
@@ -3605,8 +3643,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 480,
-        "checkedAt": "2026-12-31T04:38:54.841Z",
+        "latencyMs": 414,
+        "checkedAt": "2026-12-31T05:38:02.851Z",
         "error": null
       }
     },
@@ -3622,8 +3660,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 341,
-        "checkedAt": "2026-12-31T04:38:54.704Z",
+        "latencyMs": 306,
+        "checkedAt": "2026-12-31T05:38:02.744Z",
         "error": null
       }
     },
@@ -3639,8 +3677,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 486,
-        "checkedAt": "2026-12-31T04:38:54.849Z",
+        "latencyMs": 537,
+        "checkedAt": "2026-12-31T05:38:02.975Z",
         "error": null
       }
     },
@@ -3656,8 +3694,8 @@
       "status": {
         "ok": true,
         "count": 3,
-        "latencyMs": 515,
-        "checkedAt": "2026-12-31T04:38:54.879Z",
+        "latencyMs": 458,
+        "checkedAt": "2026-12-31T05:38:02.897Z",
         "error": null
       }
     },
@@ -3674,7 +3712,7 @@
         "ok": true,
         "count": 20,
         "latencyMs": 520,
-        "checkedAt": "2026-12-31T04:38:54.885Z",
+        "checkedAt": "2026-12-31T05:38:02.959Z",
         "error": null
       }
     },
@@ -3690,8 +3728,8 @@
       "status": {
         "ok": true,
         "count": 11,
-        "latencyMs": 527,
-        "checkedAt": "2026-12-31T04:38:54.894Z",
+        "latencyMs": 451,
+        "checkedAt": "2026-12-31T05:38:02.891Z",
         "error": null
       }
     },
@@ -3707,8 +3745,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 490,
-        "checkedAt": "2026-12-31T04:38:54.858Z",
+        "latencyMs": 394,
+        "checkedAt": "2026-12-31T05:38:02.835Z",
         "error": null
       }
     },
@@ -3724,14 +3762,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 506,
-        "checkedAt": "2026-12-31T04:38:54.874Z",
+        "latencyMs": 610,
+        "checkedAt": "2026-12-31T05:38:03.051Z",
         "error": null
       }
     }
   ],
-  "totalAll": 193,
-  "lastUpdated": "2026-12-31T04:38:54.900Z",
+  "totalAll": 195,
+  "lastUpdated": "2026-12-31T05:38:03.052Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
