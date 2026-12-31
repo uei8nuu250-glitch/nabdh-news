@@ -1,6 +1,43 @@
 {
   "items": [
     {
+      "id": "457e32824ab3a5",
+      "title": "ليفربول يقلب تأخره بهدفين إلى فوز خماسي على أستون فيلا",
+      "summary": "حقق ليفربول فوزا مثيرا على مضيفه أستون فيلا بنتيجة 5-2، مساء الأربعاء، ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز لكرة القدم.",
+      "link": "https://www.skynewsarabia.com/sport/1914738-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D9%82%D9%84%D8%A8-%D8%AA%D8%A3%D8%AE%D8%B1%D9%87-%D8%A8%D9%87%D8%AF%D9%81%D9%8A%D9%86-%D9%81%D9%88%D8%B2-%D8%AE%D9%85%D8%A7%D8%B3%D9%8A-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7",
+      "image": "",
+      "publishedAt": "2026-12-31T00:00:05.000Z",
+      "publishedMs": 1798675205000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "a1d3a3134544af",
+      "title": "حصرياً لـCNN.. تقييم لـCIA عن مسيّرات كوبا يثير تساؤلات حول مبررات ترامب لشن الضربات",
+      "summary": "كشفت 3 مصادر مطلعة على تقييم حديث لوكالة الاستخبارات المركزية الأمريكية (CIA) لشبكة CNNأن التقييم خلص إلى أن الطائرات المسيّرة التي تصنعها كوبا محلياً لا يمكنها الوصول إلى البر الرئيسي للولايات المتحدة",
+      "link": "https://arabic.cnn.com/world/article/2026/12/31/exclusive-recent-cia-assessment-about-cuban-drone-capability",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_629,w_5997,h_3373,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354065.jpg",
+      "publishedAt": "2026-12-30T23:45:09.000Z",
+      "publishedMs": 1798674309000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
       "id": "7039dcc96603dc",
       "title": "سوريا تدين \"الاعتداءات الإسرائيلية\" في ريفي درعا والقنيطرة",
       "summary": "دانت سوريا، ليل الأربعاء الخميس، التوغل الإسرائيلي في ريفي درعا والقنيطرة، داعية المجتمع الدولي لتحمل مسؤولياتها لمحاسبة المسؤولين عن هذه الانتهاكات.",
@@ -146,6 +183,24 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
+      "id": "078d802be06415",
+      "title": "مقال بنيويورك تايمز: الأمريكيون ينفرون من \"رئيس الكازينوهات\"",
+      "summary": "تتزايد المخاوف في أمريكا من توسع المراهنات وأسواق التنبؤ بسبب الإدمان والديون والانتحار، مما يضع ترمب والجمهوريين أمام اختبار سياسي، ويفتح للديمقراطيين فرصة لمواجهة نفوذ صناعة القمار.",
+      "link": "https://www.aljazeera.net/politics/2026/12/31/%d9%85%d9%82%d8%a7%d9%84-%d8%a8%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-%d8%aa%d8%a7%d9%8a%d9%85%d8%b2-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d9%88%d9%86",
+      "image": "",
+      "publishedAt": "2026-12-30T20:57:43.000Z",
+      "publishedMs": 1798664263000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
       "id": "e1139a30e41888",
       "title": "تحذير روسي لماسك.. أقمار \"ستارلينك\" قد تصبح أهدافا",
       "summary": "حذّر مسؤولون كبار في الكرملين الملياردير الأميركي إيلون ماسك من أن روسيا قد تستهدف أقمار \"ستارلينك\" الاصطناعية، إذا واصلت أوكرانيا استخدام تقنياته في شن هجمات بطائرات مسيّرة ضد القوات الروسية، بحسب تقرير صحافي.",
@@ -198,6 +253,24 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "f0fbc42f0b33bc",
+      "title": "ترمب يبحث شنّ ضربات جديدة على إيران وإسرائيل تتأهب",
+      "summary": "قال مسؤول أمريكي للجزيرة إن وزير الدفاع بيت هيغسيث ورئيس الأركان دان كين سيشاركان في اجتماع يعقده الرئيس دونالد ترمب لبحث الخيارات بشأن إيران.",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%a8%d8%ad%d8%ab-%d8%b4%d9%86-%d8%b6%d8%b1%d8%a8%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86",
+      "image": "",
+      "publishedAt": "2026-12-30T20:38:10.000Z",
+      "publishedMs": 1798663090000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
     },
     {
       "id": "25f6c2747bc8b1",
@@ -783,24 +856,6 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "4631b0a25281fa",
-      "title": "لاجئو السودان في \"أدري\" التشادية.. نزوح متواصل وبطاقات إغاثة متوقفة",
-      "summary": "عند معبر \"أدري\" على حدود تشاد، تتقاطع موجات النزوح من دارفور مع شح التمويل الإغاثي، ليواجه أكثر من مليون لاجئ سوداني والمجتمعات المضيفة أزمة معيشية وخدمية متفاقمة.",
-      "link": "https://www.aljazeera.net/politics/2026/12/30/%d9%84%d8%a7%d8%ac%d8%a6%d9%88-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%81%d9%8a-%d8%a3%d8%af%d8%b1%d9%8a-%d8%a7%d9%84%d8%aa%d8%b4%d8%a7%d8%af%d9%8a%d8%a9-%d9%86%d8%b2%d9%88%d8%ad",
-      "image": "",
-      "publishedAt": "2026-12-30T17:45:42.000Z",
-      "publishedMs": 1798652742000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
       "id": "e8ccda590527b1",
       "title": "بين الدكة والرحيل.. مستقبل فينيسيوس مع ريال مدريد على المحك",
       "summary": "يعيش النجم البرازيلي فينيسيوس جونيور واحدة من أصعب فترات مسيرته مع ريال مدريد، بعدما تحول من لاعب لا غنى عنه في صفوف الفريق الملكي إلى لاعب يكافح لاستعادة مكانه في التشكيلة الأساسية، وسط تساؤلات متزايدة بشأن مستقبله مع النادي.",
@@ -836,25 +891,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "ec1bda3940aee6",
-      "title": "ناشده العودة مساء ونعاه صباحا.. نيمار ونجوم الكرة يودعون حارس سانتوس",
-      "summary": "انتظر نيمار عودة زميله ديوجينيس حيا قبل أن ينعاه صباحا، وشارك رودريغو ورافينيا وفيرمينو وأندية أوروبية في نعي حارس سانتوس الذي توفي برفقة طفله ووالدته ومربية الطفل.",
-      "link": "https://www.aljazeera.net/sport/2026/12/30/%d9%86%d8%a7%d8%b4%d8%af%d9%87-%d8%a7%d9%84%d8%b9%d9%88%d8%af%d8%a9-%d9%85%d8%b3%d8%a7%d8%a1-%d9%88%d9%86%d8%b9%d8%a7%d9%87-%d8%b5%d8%a8%d8%a7%d8%ad%d8%a7-%d9%86%d9%8a%d9%85%d8%a7%d8%b1",
-      "image": "",
-      "publishedAt": "2026-12-30T17:30:00.000Z",
-      "publishedMs": 1798651800000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
     },
     {
       "id": "b95bef9d6c3858",
@@ -1256,24 +1292,6 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "66f8123ed44035",
-      "title": "من القاهرة.. كوبا ترد على مزاعم التهديد العسكري لأميركا",
-      "summary": "قال سفير كوبا في مصر ألكسندر بييسير موراغا، إن بلاده لم تطور أو تحصل على أي أسلحة هجومية تستهدف الأراضي الأميركية، نافياً الاتهامات التي وجهتها واشنطن إلى هافانا بشأن تطوير قدرات عسكرية تهدد الولايات المتحدة.",
-      "link": "https://www.skynewsarabia.com/world/1914690-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B1%D8%AF-%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%A7%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
-      "image": "",
-      "publishedAt": "2026-12-30T15:01:52.000Z",
-      "publishedMs": 1798642912000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "68dae4e2640405",
@@ -1692,25 +1710,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "52a328d4170fe7",
-      "title": "كيف تحافظ على صحة بشرتك وتحميها خلال فصل الشتاء؟",
-      "summary": "يُعدّ الجلد أكبر عضو في جسم الإنسان، إلا أنّ انخفاض درجات الحرارة خلال هذه الفترة من العام قد يُسبب أضرارًا بالغة لبشرتك. تحدثت ماندي غيثر من CNN إلى الدكتورة سوزان ماسيك، اختصاصية في الأمراض الجلدية، حول سبل حماية البشرة خلال فصل الشتاء.",
-      "link": "https://arabic.cnn.com/science-and-health/article/2026/12/30/hm-protecting-your-skin-this-winter",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/30/images/354024.jpg",
-      "publishedAt": "2026-12-30T12:04:38.000Z",
-      "publishedMs": 1798632278000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "tech",
-      "categories": [
-        "world",
-        "tech"
-      ],
-      "rawCategory": "علوم وصحة"
     },
     {
       "id": "d963000bf41f9b",
@@ -3243,24 +3242,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "58ca68c6d86f5c",
-      "title": "وكلاء اللاعبين.. أباطرة المليارات في كرة القدم",
-      "summary": "تجاوزت عمولات وكلاء لاعبي كرة القدم في سوق الانتقالات الدولية للرجال 1.3 مليار دولار خلال عام 2026، في ثاني أعلى حصيلة منذ بدء الاتحاد الدولي لكرة القدم \"فيفا\" جمع البيانات عام 2017، مما يعكس النفوذ الاقتصادي المتزايد للوسطاء في صناعة اللعبة.",
-      "link": "https://www.skynewsarabia.com/sport/1913966-%D9%88%D9%83%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86-%D8%A3%D8%A8%D8%A7%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85",
-      "image": "",
-      "publishedAt": "2026-12-27T14:51:36.000Z",
-      "publishedMs": 1798383096000,
-      "sourceId": "skynews-sport",
-      "sourceName": "سكاي نيوز — رياضة",
-      "sourceShort": "سكاي رياضة",
-      "sourceColor": "#15803d",
-      "category": "sport",
-      "categories": [
-        "sport"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "8913bd194caf4e",
       "title": "عرّاب الذكاء الاصطناعي: البشرية أمام مفترق طرق خطير",
       "summary": "وجه العالم جيفري هينتون، الحائز على جائزة نوبل والمعروف بـ\"عرّاب الذكاء الاصطناعي\"، تحذيرا شديد اللهجة إلى العالم، داعيا إلى السيطرة على الذكاء الاصطناعي، وإلا فإن البشرية قد تسير نحو \"مستقبل قاتم للغاية\".",
@@ -3534,12 +3515,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 194,
+    "all": 193,
     "iraq": 16,
     "world": 97,
     "economy": 29,
-    "sport": 56,
-    "tech": 36
+    "sport": 55,
+    "tech": 35
   },
   "sources": [
     {
@@ -3554,8 +3535,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 546,
-        "checkedAt": "2026-12-30T23:36:28.578Z",
+        "latencyMs": 722,
+        "checkedAt": "2026-12-31T00:18:14.875Z",
         "error": null
       }
     },
@@ -3571,8 +3552,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 208,
-        "checkedAt": "2026-12-30T23:36:28.298Z",
+        "latencyMs": 109,
+        "checkedAt": "2026-12-31T00:18:14.304Z",
         "error": null
       }
     },
@@ -3588,8 +3569,8 @@
       "status": {
         "ok": true,
         "count": 17,
-        "latencyMs": 268,
-        "checkedAt": "2026-12-30T23:36:28.359Z",
+        "latencyMs": 231,
+        "checkedAt": "2026-12-31T00:18:14.427Z",
         "error": null
       }
     },
@@ -3605,8 +3586,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 258,
-        "checkedAt": "2026-12-30T23:36:28.350Z",
+        "latencyMs": 266,
+        "checkedAt": "2026-12-31T00:18:14.463Z",
         "error": null
       }
     },
@@ -3622,8 +3603,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 310,
-        "checkedAt": "2026-12-30T23:36:28.402Z",
+        "latencyMs": 223,
+        "checkedAt": "2026-12-31T00:18:14.421Z",
         "error": null
       }
     },
@@ -3639,8 +3620,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 328,
-        "checkedAt": "2026-12-30T23:36:28.421Z",
+        "latencyMs": 147,
+        "checkedAt": "2026-12-31T00:18:14.346Z",
         "error": null
       }
     },
@@ -3656,8 +3637,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 323,
-        "checkedAt": "2026-12-30T23:36:28.417Z",
+        "latencyMs": 375,
+        "checkedAt": "2026-12-31T00:18:14.575Z",
         "error": null
       }
     },
@@ -3673,8 +3654,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 293,
-        "checkedAt": "2026-12-30T23:36:28.388Z",
+        "latencyMs": 258,
+        "checkedAt": "2026-12-31T00:18:14.458Z",
         "error": null
       }
     },
@@ -3690,8 +3671,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 314,
-        "checkedAt": "2026-12-30T23:36:28.409Z",
+        "latencyMs": 410,
+        "checkedAt": "2026-12-31T00:18:14.611Z",
         "error": null
       }
     },
@@ -3707,8 +3688,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 334,
-        "checkedAt": "2026-12-30T23:36:28.431Z",
+        "latencyMs": 250,
+        "checkedAt": "2026-12-31T00:18:14.453Z",
         "error": null
       }
     },
@@ -3724,8 +3705,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 328,
-        "checkedAt": "2026-12-30T23:36:28.425Z",
+        "latencyMs": 228,
+        "checkedAt": "2026-12-31T00:18:14.432Z",
         "error": null
       }
     },
@@ -3741,14 +3722,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 360,
-        "checkedAt": "2026-12-30T23:36:28.458Z",
+        "latencyMs": 393,
+        "checkedAt": "2026-12-31T00:18:14.597Z",
         "error": null
       }
     }
   ],
-  "totalAll": 194,
-  "lastUpdated": "2026-12-30T23:36:28.579Z",
+  "totalAll": 193,
+  "lastUpdated": "2026-12-31T00:18:14.876Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
