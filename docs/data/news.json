@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "ba95e4eee6bf68",
+      "title": "أول تعليق لترامب عن اجتماع إدارته \"رفيع المستوى\" بشأن إيران",
+      "summary": "أعلن الرئيس الأمريكي دونالد ترامب، الخميس، أنه لم يقرر بعد ما إذا كان سيستأنف العمليات القتالية الكبرى في إيران.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/iran-threatens-painful-middle-east-war-as-trump-mulls-new-strikes",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_8185,h_4604,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354183.jpg",
+      "publishedAt": "2026-12-31T20:49:37.000Z",
+      "publishedMs": 1798750177000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "88a778722ba52e",
+      "title": "بيسنت: إيران تعيد تجربة زيمبابوي وتمول نفسها بطباعة النقود",
+      "summary": "اتهم وزير الخزانة الأميركي سكوت بيسنت، الخميس، الرئيس الإيراني مسعود بزشكيان بتقليد روبرت موغابي، رئيس زيمبابوي السابق، في سياسته الاقتصادية، محذرا من أن تمويل الحكومة عبر الاقتراض من البنك المركزي وطباعة النقود سيقود إلى تفاقم التضخم.",
+      "link": "https://www.skynewsarabia.com/world/1914958-%D8%A8%D9%8A%D8%B3%D9%86%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%B2%D9%8A%D9%85%D8%A8%D8%A7%D8%A8%D9%88%D9%8A-%D9%88%D8%AA%D9%85%D9%88%D9%84-%D9%86%D9%81%D8%B3%D9%87%D8%A7-%D8%A8%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%88%D8%AF",
+      "image": "",
+      "publishedAt": "2026-12-31T20:34:20.000Z",
+      "publishedMs": 1798749260000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "b04b65740ae1d9",
+      "title": "شاهد.. بانكوك تحتفل بالعام الجديد 2027",
+      "summary": "استقبلت شركة \"سنترال باتانا\" - التي تُلقب بـ\"تايمز سكوير آسيا\" - أكثر من 350 ألف شخص للاحتفال بحلول العام الجديد، وذلك من خلال عرض تضمن 10 آلاف لعبة نارية، بالإضافة إلى أول عرض لها باستخدام الطائرات المسيرة (الدرونز).",
+      "link": "https://arabic.cnn.com/world/video/2027/01/01/v207979-bangkok-celebrates-the-new-year",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354182.jpg",
+      "publishedAt": "2026-12-31T20:15:17.000Z",
+      "publishedMs": 1798748117000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
       "id": "947add3158d7c1",
       "title": "ضربة جديدة على إيران.. ترامب يكشف موقفه",
       "summary": "قال الرئيس الأميركي دونالد ترامب، في اتصال هاتفي مقتضب مع موقع \"أكسيوس\"، الخميس، إنه لم يتخذ بعد قرارا بشأن استئناف الضربات العسكرية واسعة النطاق ضد إيران.",
@@ -114,7 +169,7 @@
       "title": "🔴 مباشر: ماكرون يوجه آخر خطاب له بمناسبة رأس السنة كرئيس لفرنسا",
       "summary": "",
       "link": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261231-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D8%A2%D8%AE%D8%B1-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
-      "image": "https://s.france24.com/media/display/35a3b8be-054d-11f2-878a-dda51d11c6f2/w:1024/p:16x9/%D8%AE%D8%B7%D8%A7%D8%A8-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86.jpg",
+      "image": "https://s.france24.com/media/display/7e1feade-0554-11f2-a790-dda51d11c6f2/w:1024/p:16x9/Macron-new-1.jpg",
       "publishedAt": "2026-12-31T19:05:36.000Z",
       "publishedMs": 1798743936000,
       "sourceId": "france24",
@@ -346,6 +401,25 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
+      "id": "18ab1c1ff4b3cc",
+      "title": "\"شات جي بي تي\" يكتب سيرا ذاتية لك ولمنافسيك.. كيف تفوز بالوظيفة؟",
+      "summary": "قد يساعد الذكاء الاصطناعي الباحثين عن عمل على تحسين سيرهم الذاتية وخطابات التقديم، لكنه قد يجعل طلباتهم متشابهة ويقلل فرص تميزهم",
+      "link": "https://www.aljazeera.net/lifestyle/2026/12/31/%d8%b4%d8%a7%d8%aa-%d8%ac%d9%8a-%d8%a8%d9%8a-%d8%aa%d9%8a-%d9%8a%d9%83%d8%aa%d8%a8-%d8%b3%d9%8a%d8%b1%d8%a7-%d8%b0%d8%a7%d8%aa%d9%8a%d8%a9-%d9%84%d9%83",
+      "image": "",
+      "publishedAt": "2026-12-31T17:24:56.000Z",
+      "publishedMs": 1798737896000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "أسلوب حياة"
+    },
+    {
       "id": "37b3959c14c420",
       "title": "محاكمة ضباط بملف المرفأ.. الجيش اللبناني يؤكد ثقته في القضاء",
       "summary": "أعلنت قيادة الجيش اللبناني، الخميس، التزامها الكامل باحترام استقلالية السلطة القضائية وثقتها بالمجلس العدلي، وذلك في أول تعليق رسمي على صدور القرار الاتهامي في قضية انفجار مرفأ بيروت",
@@ -382,6 +456,42 @@
       "rawCategory": ""
     },
     {
+      "id": "3b888884cc0506",
+      "title": "أديس أبابا تهاجم الخرطوم والجامعة العربية ومسؤول أممي يحذر من تمدد الحرب",
+      "summary": "بالتزامن مع تصاعد المعارك على الحدود الشرقية، اتهمت إثيوبيا قيادة الجيش السوداني بأنها \"باتت أداة لقوى خارجية\"، كما هاجمت جامعة الدول العربية واتهمتها بالانحياز.",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d8%a8%d8%a7%d8%aa%d8%aa",
+      "image": "",
+      "publishedAt": "2026-12-31T17:12:15.000Z",
+      "publishedMs": 1798737135000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "ff71ee7ddfcab8",
+      "title": "إجراء البعوضة.. لماذا يخشى جنود وقادة إسرائيل كشف المستور؟",
+      "summary": "يثير \"إجراء البعوضة\" الذي استخدمه جيش الاحتلال ويتمثل باتخاذه فلسطينيين مدنيين دروعا بشرية، أزمة في إسرائيل، لا لفظاعة الإجراء، بل على خلفية بدء تحقيقات مع 3 ضباط بشأنه.. إليك القصة.",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%a8%d8%b9%d9%88%d8%b6%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ae%d8%b4%d9%89-%d8%ac%d9%86%d9%88%d8%af-%d9%88%d9%82%d8%a7%d8%af%d8%a9",
+      "image": "",
+      "publishedAt": "2026-12-31T17:06:50.000Z",
+      "publishedMs": 1798736810000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
       "id": "8c3adea075dd57",
       "title": "انهيار ثلجي يدفن قرية في كشمير ومقتل وفقدان العشرات",
       "summary": "دفن الانهيار الثلجي عدداً من المنازل في قرية جي جي شيخ، الواقعة في وادي غوريز المعروف بجماله، وهو وجهة سياحية شهيرة بالقرب من خط السيطرة الذي يفصل بين كشمير الخاضعة للإدارة الهندية وكشمير الخاضعة للإدارة الباكستانية.",
@@ -398,6 +508,25 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "ddafc80d777133",
+      "title": "كاكا ودروغبا وآخرون.. ماذا يتعلم أساطير كرة القدم في مدرسة اليويفا؟",
+      "summary": "عاد نجوم بحجم كاكا ودروغبا وفيديتش إلى مقاعد الدراسة ضمن برنامج ماجستير تصل تكلفته إلى 50 ألف يورو، يسعى من خلاله يويفا إلى تأهيل جيل جديد من القيادات الرياضية.",
+      "link": "https://www.aljazeera.net/sport/2026/12/31/%d9%83%d8%a7%d9%83%d8%a7-%d9%88%d8%af%d8%b1%d9%88%d8%ba%d8%a8%d8%a7-%d9%88%d8%a2%d8%ae%d8%b1%d9%88%d9%86-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%aa%d8%b9%d9%84%d9%85-%d8%a3%d8%b3%d8%a7%d8%b7%d9%8a%d8%b1",
+      "image": "",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "publishedMs": 1798736400000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
     },
     {
       "id": "289868b9fcdf1f",
@@ -636,8 +765,8 @@
       "rawCategory": ""
     },
     {
-      "id": "55f939e17fbe85",
-      "title": "العالم يبدأ في توديع عام 2026 واستقبال 2027",
+      "id": "729ecb65e57dae",
+      "title": "صور: الاحتفالات بالعام الجديد 2027 عبر العالم",
       "summary": "يبدأ ​سكان العالم الخميس في توديع سنة 2026 واستقبال سنة 2027 وكلهم أمل في أن يجلب العام الجديد معه السلام والازدهار، وشهدت جزيرة كيريتيماتي (جزيرة كريسماس) في كيريباتي والجزر المجاورة لها في المحيط الهادي أول يوم من العام الجديد تبعتها ساموا وتونغا…",
       "link": "https://www.france24.com/ar/%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%85/20261231-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%88%D8%AF%D8%A7%D8%B9-2026-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-2027-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9",
       "image": "https://s.france24.com/media/display/a00f5784-0530-11f2-8375-595a5dbdf734/w:1024/p:16x9/2026-12-31T135953Z-766962432-RC21JPAEW9U2-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg",
@@ -1002,25 +1131,6 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "e60561b63edb37",
-      "title": "زيتون المغرب تحت ضغط فائض المخزون وانهيار الأسعار",
-      "summary": "يواجه مزارعو الزيتون في المغرب صعوبات في تصريف إنتاجهم رغم تراجع المحصول بين 30% و40%، مع تراكم المخزونات وضعف الطلب وهبوط الأسعار دون تكاليف الإنتاج في بعض الحالات.",
-      "link": "https://www.aljazeera.net/ebusiness/2026/12/31/%d8%b2%d9%8a%d8%aa%d9%88%d9%86-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%ad%d8%aa-%d8%b6%d8%ba%d8%b7-%d9%81%d8%a7%d8%a6%d8%b6-%d8%a7%d9%84%d9%85%d8%ae%d8%b2%d9%88%d9%86",
-      "image": "",
-      "publishedAt": "2026-12-31T14:48:44.000Z",
-      "publishedMs": 1798728524000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
-    },
-    {
       "id": "a0add556d51084",
       "title": "فرنسا: توقعات بتعطيل عاصفة إريك لحركة القطارات خلال عطلة العام الجديد",
       "summary": "يتزامن دخول العام الجديد في فرنسا مع اقتراب عاصفة إيرك التي ستضرب أجزاء من البلاد في الأول والثاني من يناير/ كانون الثاني وستكون مرفوقة برياح قوية وأمطار غزيرة من شأنها أن تشل حركة النقل، إذ أعلنت هيئة السكك الحديدية الفرنسية تعليق خدمات القطارات، فيما دعت…",
@@ -1093,24 +1203,6 @@
       "rawCategory": ""
     },
     {
-      "id": "d95c237609bc76",
-      "title": "جيل زد في ألمانيا.. عام ينتهي وآخر يبدأ على إيقاع الاحتجاج",
-      "summary": "تودع حركة \"جيل زد ألمانيا\" عام 2026 بموجة رابعة من الاحتجاجات وتستعد لنقل حراكها في العام الجديد إلى مرحلة أكثر اتساعا وتنظيما وتضع الحكومة الألمانية أمام 5 مطالب محددة.",
-      "link": "https://www.aljazeera.net/politics/2026/12/31/%d8%ac%d9%8a%d9%84-%d8%b2%d8%af-%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d9%86%d9%87%d9%8a-2026-%d8%a8%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%ad%d8%a7%d8%b4%d8%af%d8%a9",
-      "image": "",
-      "publishedAt": "2026-12-31T14:31:34.000Z",
-      "publishedMs": 1798727494000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
       "id": "51ecfffb24af7a",
       "title": "مع عودة خيار ضرب إيران.. إسرائيل تستعد لسيناريو الصواريخ",
       "summary": "يدرس الرئيس الأميركي دونالد ترامب استئناف العمليات العسكرية ضد إيران، فيما تعمل قيادة الجبهة الداخلية الإسرائيلية على تعزيز إجراءاتها استعدادا لهجوم صاروخي محتمل، دون تغيير التعليمات الموجهة إلى الجمهور.",
@@ -1166,43 +1258,6 @@
       "rawCategory": ""
     },
     {
-      "id": "55ac310b450d0c",
-      "title": "من أكاديمية محمد السادس إلى أبواب برشلونة.. من إلياس حيداوي ولماذا تتنافس أندية أوروبا على ضمه؟",
-      "summary": "بعدما تعثرت المفاوضات بسبب خلافات مالية، اقترب برشلونة من التعاقد مع المدافع المغربي إلياس حيداوي. فما كواليس الصفقة وما أبرز مميزات خريج أكاديمية محمد السادس؟",
-      "link": "https://www.aljazeera.net/sport/2026/12/31/%d9%85%d9%86-%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d9%85%d9%8a%d8%a9-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b3%d8%a7%d8%af%d8%b3-%d8%a5%d9%84%d9%89-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8",
-      "image": "",
-      "publishedAt": "2026-12-31T14:30:00.000Z",
-      "publishedMs": 1798727400000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
-    },
-    {
-      "id": "ae3099003757be",
-      "title": "من نشاط كشفي إلى اتهامات بالإرهاب.. ما حقيقة تدريب أطفال داخل مسجد في فيلادلفيا الأمريكية؟",
-      "summary": "فيديو متداول عبر منصات التواصل يظهر أطفالا مسلمين يرتدون ملابس مموهة داخل مسجد في أمريكا، زعمت حسابات أنهم يتدربون على القتال، ولكن التحقق يكشف تفاصيل أخرى توضح السياق الحقيقي.",
-      "link": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d9%86-%d9%86%d8%b4%d8%a7%d8%b7-%d9%83%d8%b4%d9%81%d9%8a-%d8%a5%d9%84%d9%89-%d8%a7%d8%aa%d9%87%d8%a7%d9%85%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%a5%d8%b1%d9%87%d8%a7%d8%a8-%d9%85%d8%a7",
-      "image": "",
-      "publishedAt": "2026-12-31T14:17:40.000Z",
-      "publishedMs": 1798726660000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
       "id": "00a4b75a0e11e6",
       "title": "قرية تحت الثلوج.. عشرات القتلى والمفقودين في كشمير",
       "summary": "تسببت الظروف الجوية السيئة في انهيار جليدي تسبب في دفن قرية نائية في الجزء الخاضع لإدارة الهند من إقليم كشمير، ما أسفر عن عشرات القتلى والمفقودين.",
@@ -1247,13 +1302,12 @@
       "image": "",
       "publishedAt": "2026-12-31T14:12:26.000Z",
       "publishedMs": 1798726346000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-business",
+      "sourceName": "سكاي نيوز — اقتصاد",
+      "sourceShort": "سكاي اقتصاد",
+      "sourceColor": "#0f766e",
+      "category": "economy",
       "categories": [
-        "world",
         "economy"
       ],
       "rawCategory": ""
@@ -1459,24 +1513,6 @@
       "rawCategory": "سياحة"
     },
     {
-      "id": "976e0e6e12315b",
-      "title": "هدنة الـ48 ساعة مع روسيا تصمد.. وأوكرانيون يستقبلون 2027 في الظلام",
-      "summary": "بدا، الخميس، أن الهدنة بين روسيا وأوكرانيا، التي جرى التوصل إليها بوساطة أمريكية لمدة يومين، لا تزال صامدة، رغم أن كثيرًا من الأوكرانيين يستقبلون العام الجديد من دون كهرباء، إثر ضربات روسية عنيفة سبقت دخول الهدنة حيز التنفيذ.",
-      "link": "https://arabic.cnn.com/world/article/2026/12/31/two-day-truce-russia-holds-ukrainians-face-new-year-power",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_316,w_4993,h_2808,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354151.jpg",
-      "publishedAt": "2026-12-31T12:59:34.000Z",
-      "publishedMs": 1798721974000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
-    },
-    {
       "id": "7e33fcac4f750f",
       "title": "إيمانويل ماكرون يوجّه تهنئته الأخيرة للفرنسيين بصفته رئيساً للجمهورية",
       "summary": "سيوجه إيمانويل ماكرون تهانيه الأخيرة للفرنسيين في تمام الساعة الثامنة مساء اليوم. ورغم أن هذا الخطاب بمناسبة ليلة رأس السنة يُعد تقليداً ثابتاً في الولاية الرئاسية، إلا أنه سيتم هذه المرة بطابع استثنائي؛ فهو الخطاب الاخير لرئيس دولة بعد عشر سنوات. يمنعه…",
@@ -1493,24 +1529,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "f050250f1097bf",
-      "title": "إثيوبيا تصدر بيانا جديدا حول حرب السودان بعد انتقادات بريطانية",
-      "summary": "ردت وزارة الشؤون الخارجية الإثيوبية، الخميس، على بيان وزير الخارجية البريطاني إد ميليباند، حول الحرب في السودان وهجمات الدعم السريع انطلاقا من الأراضي الإثيوبية، ووصفته بأنه \"أحادي الجانب ويفتقر إلى الموضوعية والإنصاف\".",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/ethiopia-issues-statement-on-sudan-war-british-criticism",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_350,w_4000,h_2250,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354150.jpg",
-      "publishedAt": "2026-12-31T12:47:27.000Z",
-      "publishedMs": 1798721247000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "2ed68b6e764602",
@@ -3477,12 +3495,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 191,
+    "all": 192,
     "iraq": 14,
     "world": 95,
     "economy": 31,
     "sport": 54,
-    "tech": 34
+    "tech": 35
   },
   "sources": [
     {
@@ -3497,8 +3515,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 363,
-        "checkedAt": "2026-12-31T20:09:44.575Z",
+        "latencyMs": 308,
+        "checkedAt": "2026-12-31T20:53:11.511Z",
         "error": null
       }
     },
@@ -3514,8 +3532,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 199,
-        "checkedAt": "2026-12-31T20:09:44.481Z",
+        "latencyMs": 234,
+        "checkedAt": "2026-12-31T20:53:11.479Z",
         "error": null
       }
     },
@@ -3531,8 +3549,8 @@
       "status": {
         "ok": true,
         "count": 16,
-        "latencyMs": 201,
-        "checkedAt": "2026-12-31T20:09:44.484Z",
+        "latencyMs": 237,
+        "checkedAt": "2026-12-31T20:53:11.484Z",
         "error": null
       }
     },
@@ -3548,8 +3566,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 159,
-        "checkedAt": "2026-12-31T20:09:44.443Z",
+        "latencyMs": 817,
+        "checkedAt": "2026-12-31T20:53:12.065Z",
         "error": null
       }
     },
@@ -3565,8 +3583,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 150,
-        "checkedAt": "2026-12-31T20:09:44.435Z",
+        "latencyMs": 300,
+        "checkedAt": "2026-12-31T20:53:11.549Z",
         "error": null
       }
     },
@@ -3582,8 +3600,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 153,
-        "checkedAt": "2026-12-31T20:09:44.438Z",
+        "latencyMs": 242,
+        "checkedAt": "2026-12-31T20:53:11.492Z",
         "error": null
       }
     },
@@ -3599,8 +3617,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 311,
-        "checkedAt": "2026-12-31T20:09:44.597Z",
+        "latencyMs": 302,
+        "checkedAt": "2026-12-31T20:53:11.553Z",
         "error": null
       }
     },
@@ -3616,8 +3634,8 @@
       "status": {
         "ok": true,
         "count": 3,
-        "latencyMs": 182,
-        "checkedAt": "2026-12-31T20:09:44.469Z",
+        "latencyMs": 293,
+        "checkedAt": "2026-12-31T20:53:11.544Z",
         "error": null
       }
     },
@@ -3633,8 +3651,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 302,
-        "checkedAt": "2026-12-31T20:09:44.590Z",
+        "latencyMs": 355,
+        "checkedAt": "2026-12-31T20:53:11.607Z",
         "error": null
       }
     },
@@ -3650,8 +3668,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 156,
-        "checkedAt": "2026-12-31T20:09:44.445Z",
+        "latencyMs": 656,
+        "checkedAt": "2026-12-31T20:53:11.910Z",
         "error": null
       }
     },
@@ -3667,8 +3685,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 159,
-        "checkedAt": "2026-12-31T20:09:44.448Z",
+        "latencyMs": 273,
+        "checkedAt": "2026-12-31T20:53:11.528Z",
         "error": null
       }
     },
@@ -3684,14 +3702,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 428,
-        "checkedAt": "2026-12-31T20:09:44.718Z",
+        "latencyMs": 498,
+        "checkedAt": "2026-12-31T20:53:11.753Z",
         "error": null
       }
     }
   ],
-  "totalAll": 191,
-  "lastUpdated": "2026-12-31T20:09:44.719Z",
+  "totalAll": 192,
+  "lastUpdated": "2026-12-31T20:53:12.066Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
