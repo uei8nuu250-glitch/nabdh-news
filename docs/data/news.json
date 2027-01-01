@@ -1,6 +1,115 @@
 {
   "items": [
     {
+      "id": "6b4acb6445a442",
+      "title": "كالشلال.. مياه الفيضانات تتدفق على درج فندق تاريخي في كاليفورنيا",
+      "summary": "تسببت أمطار غزيرة، الأربعاء، في غمر أجزاء من فندق ومنتجع “مادونا إن” التاريخي بمدينة سان لويس أوبيسبو في ولاية كاليفورنيا الأمريكية.",
+      "link": "https://arabic.cnn.com/miscellaneous/video/2027/01/01/v207993-floodwater-stairs-madonna-inn",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354198.jpg",
+      "publishedAt": "2027-01-01T04:43:29.000Z",
+      "publishedMs": 1798778609000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "متفرقات"
+    },
+    {
+      "id": "297c1e6d3e7230",
+      "title": "مشاهد مبهرة من احتفالات لندن باستقبال العام الجديد 2027",
+      "summary": "استقبلت العاصمة البريطانية لندن العام الجديد 2027 بعرض للألعاب النارية بالقرب من ساعة بيغ بن وعجلة لندن آي.",
+      "link": "https://arabic.cnn.com/world/video/2027/01/01/v207992-london-welcomes-2027",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354197.jpg",
+      "publishedAt": "2027-01-01T04:38:31.000Z",
+      "publishedMs": 1798778311000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
+      "id": "d7d7e7a3311835",
+      "title": "الألعاب النارية تضيء سماء باريس.. شاهد احتفالات استقبال عام 2027",
+      "summary": "شاهد العاصمة الفرنسية باريس وهي تستقبل العام الجديد 2027 بعرض مذهل للألعاب النارية.",
+      "link": "https://arabic.cnn.com/world/video/2027/01/01/v207991-paris-rings-in-2027-nye",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_471,w_6711,h_3775,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354196.jpg",
+      "publishedAt": "2027-01-01T04:33:55.000Z",
+      "publishedMs": 1798778035000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
+      "id": "1f669c05fadc67",
+      "title": "ترامب يرد على سؤال حول إرسال قوات برية إلى كوبا",
+      "summary": "رفض الرئيس دونالد ترامب، مساء الخميس، استبعاد إرسال قوات برية إلى كوبا، في الوقت الذي يسعى فيه إلى تكثيف الضغوط على القادة السياسيين في البلاد",
+      "link": "https://arabic.cnn.com/world/article/2027/01/01/trump-declines-to-rule-out-sending-troops-into-cuba",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_123,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354195.jpg",
+      "publishedAt": "2027-01-01T04:26:28.000Z",
+      "publishedMs": 1798777588000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "العالم"
+    },
+    {
+      "id": "b3da7da716d6a1",
+      "title": "وزير الخزانة الأمريكي يعلق على توزيع أموال عملات مشفرة مصادرة من إيران على جنود الجيش الأمريكي",
+      "summary": "عقّب وزير الخزانة الأمريكي، سكوت بيسنت، على إعلان القيادة المركزية بالجيش الأمريكي \"سنتكوم\" توزيع أموال عملات مشفرة صودرت من إيران خلال العام 2026 على أفراد في الجيش الأمريكي وآخرين تضرروا من هجمات إرهابية تدعمها إيران",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/iran-crypto-treasury-secretary-scott-bessent-reaction",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354194.jpg",
+      "publishedAt": "2027-01-01T04:23:46.000Z",
+      "publishedMs": 1798777426000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "bc4b07d39a6f93",
+      "title": "خارجية إيران: نأسف بشدة لوقوفنا بمواجهة بعض دول الجوار ولا ينبغي اعتبارها استهدافا",
+      "summary": "عبّر المتحدث باسم وزارة الخارجية الإيرانية، إسماعيل بقائي، عن أسف بلاده لوقوفها في مواجهة بعض دول الجوار، مؤكدا في الوقت ذاته أن إيران كانت تدافع عن نفسها",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/iran-sorry-for-facing-regional-countries-fm-spokesman",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354193.jpg",
+      "publishedAt": "2027-01-01T04:19:30.000Z",
+      "publishedMs": 1798777170000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
       "id": "1f20cbd763fa0e",
       "title": "زيلينسكي يدعو الأوكرانيين \"للفخر\" بإنجازات بلادهم العسكرية",
       "summary": "دعا الرئيس الأوكراني فولوديمير زيلينسكي مواطني بلاده إلى الفخر بالإنجازات التي حققتها أوكرانيا خلال الحرب، بما في ذلك تطوير تقنيات الطائرات المسيرة والصواريخ الباليستية، وتنفيذ ضربات بعيدة المدى استهدفت منشآت للبنية التحتية الروسية.",
@@ -165,6 +274,24 @@
       "rawCategory": ""
     },
     {
+      "id": "108752da8abf12",
+      "title": "شاهد.. ماذا يتمنى أطفال غزة واليمن والسودان وإيران في 2027؟",
+      "summary": "من أم درمان في قلب السودان إلى قطاع غزة المنكوب في فلسطين وتعز المحاصرة جنوبي اليمن، وطهران التي لا يفارقها شبح الحرب، يبث أطفال يسكنهم الخوف كلماتهم الصغيرة وأمنياتهم الكبيرة مع نهاية عام أليم.",
+      "link": "https://www.aljazeera.net/politics/2027/1/1/%d8%b4%d8%a7%d9%87%d8%af-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%aa%d9%85%d9%86%d9%89-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%ba%d8%b2%d8%a9-%d9%88%d8%a7%d9%84%d9%8a%d9%85%d9%86",
+      "image": "",
+      "publishedAt": "2027-01-01T01:39:13.000Z",
+      "publishedMs": 1798767553000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
       "id": "744072d0b1b7f7",
       "title": "أمريكا توزع على جنودها \"أموال عملات مشفرة إيرانية مُصادرة\"",
       "summary": "أعلنت القيادة المركزية الأمريكية (سنتكوم)، الخميس، عن مصادرة أصول من العملات المشفرة تابعة لإيران بقيمة تقارب 475 مليون دولار خلال 2026،",
@@ -182,6 +309,60 @@
         "economy"
       ],
       "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "0b651f371da16b",
+      "title": "ترمب يعيّن لي زيلدين سفيرا بالإنابة لدى الأمم المتحدة",
+      "summary": "كتب الرئيس الأمريكي دونالد ترمب -على منصته \"تروث سوشال\"- أن لي زيلدين \"لن يكتفي بالتزام تحقيق السلام والاستقرار في أنحاء العالم فحسب، بل سيحرص أيضا على أن تُعرف أمريكا بأنها تجلب السلام بالقوة\".",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%b9%d9%8a%d9%86-%d9%85%d8%af%d9%8a%d8%b1-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d8%a9",
+      "image": "",
+      "publishedAt": "2027-01-01T01:12:21.000Z",
+      "publishedMs": 1798765941000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "6217b7df605fb6",
+      "title": "بعد نقله للمستشفى.. حركة النهضة تطالب الحكومة بتوضيح الوضع الصحي للغنوشي",
+      "summary": "طالبت حركة النهضة التونسية الحكومة بالكشف عن تفاصيل الوضع الصحي لرئيسها المعتقل راشد الغنوشي، معربة عن قلقها البالغ على صحته بعد نقله إلى مستشفى الرابطة في العاصمة ليومين.",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%a8%d8%b9%d8%af-%d9%86%d9%82%d9%84%d9%87-%d9%84%d9%84%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%86%d9%87%d8%b6%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8",
+      "image": "",
+      "publishedAt": "2027-01-01T01:05:04.000Z",
+      "publishedMs": 1798765504000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "7ffd454d5992f2",
+      "title": "ماكرون يستعرض إنجازاته وعثراته ويترك للتاريخ الحكم على رئاسته",
+      "summary": "قال الرئيس الفرنسي إيمانويل ماكرون -في خطاب للفرنسيين بمناسبة العام الجديد- إن \"التاريخ سيحكم\" على عهد رئاسته، مضيفا \"حاولت كل يوم الوفاء بالالتزامات التي قطعتها لكم\".",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d9%81%d9%8a-%d8%ae%d8%b7%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%85%d8%a7%d9%83%d8%b1%d9%88%d9%86-%d9%8a%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6",
+      "image": "",
+      "publishedAt": "2027-01-01T00:49:23.000Z",
+      "publishedMs": 1798764563000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
     },
     {
       "id": "5c5326fc97c57d",
@@ -988,44 +1169,6 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "578ecf603f721e",
-      "title": "شاهد.. لحظة سقوط كورتوا مصابا أمام جماهير ريال مدريد",
-      "summary": "تعرض تيبو كورتوا لإصابة في كاحله الأيمن خلال تدريبات ريال مدريد المفتوحة أمام الجماهير، وسط تقديرات بغيابه لأسابيع.",
-      "link": "https://www.aljazeera.net/sport/2027/1/1/%d8%b4%d8%a7%d9%87%d8%af-%d9%84%d8%ad%d8%b8%d8%a9-%d8%b3%d9%82%d9%88%d8%b7-%d9%83%d9%88%d8%b1%d8%aa%d9%88%d8%a7-%d9%85%d8%b5%d8%a7%d8%a8%d8%a7-%d8%a3%d9%85%d8%a7%d9%85",
-      "image": "",
-      "publishedAt": "2026-12-31T18:15:00.000Z",
-      "publishedMs": 1798740900000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
-    },
-    {
-      "id": "2af2f99ff30820",
-      "title": "النفط يختتم 2026 بمكاسب تصل إلى 48% هي الأكبر في 5 سنوات",
-      "summary": "حقق النفط أكبر مكاسب سنوية منذ 2021، إذ صعد خام برنت 48% والخام الأمريكي 41% في 2026، مدفوعين بتداعيات الحرب على إيران واضطرابات الإمدادات وتصاعد التوترات في الشرق الأوسط.",
-      "link": "https://www.aljazeera.net/ebusiness/2027/1/1/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d8%ae%d8%aa%d8%aa%d9%85-2026-%d8%a8%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d8%aa%d8%b5%d9%84-%d8%a5%d9%84%d9%89-48-%d9%87%d9%8a-%d8%a7%d9%84%d8%a3%d9%83%d8%a8%d8%b1",
-      "image": "",
-      "publishedAt": "2026-12-31T18:08:58.000Z",
-      "publishedMs": 1798740538000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
-    },
-    {
       "id": "09949f56daf9fa",
       "title": "الجيش اللبناني يؤكد \"احترام استقلال القضاء\" وأنصار حزب الله يقطعون عدة طرق",
       "summary": "قيادة الجيش اللبناني أكدت احترامها الكامل لاستقلال القضاء وثقتها بالمجلس العدلي الذي بات المرجع المختص للفصل في قضية تفجير مرفأ بيروت",
@@ -1060,42 +1203,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "274eb1ce3e2f55",
-      "title": "بالفيديو.. محاكاة لاستهداف طاقم الجزيرة في القضارف",
-      "summary": "في فجر كان يُفترض أن يكون هادئا داخل فندق الربوة بالقضارف شرقي السودان، تحولت الغرفة 106 إلى مسرح لضربة مباشرة بطائرة مسيّرة أدت إلى استشهاد مصور الجزيرة الطيب حسن.",
-      "link": "https://www.aljazeera.net/video/2027/1/1/%d8%a8%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d9%85%d8%ad%d8%a7%d9%83%d8%a7%d8%a9-%d9%84%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d8%b7%d8%a7%d9%82%d9%85",
-      "image": "",
-      "publishedAt": "2026-12-31T18:03:58.000Z",
-      "publishedMs": 1798740238000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "59cfbcf7cfe6e7",
-      "title": "اليمن مباشر.. دويّ انفجارين بصنعاء واحتدام المعارك في تعز",
-      "summary": "تتواصل المعارك في تعز وسط غارات جوية على جبل صبر ونزوح مدنيين من قرى حدنان المحاصرة، في حين تتصاعد التحذيرات من نفاد وشيك للأدوية والمستلزمات الطبية مع تزايد أعداد الجرحى.",
-      "link": "https://www.aljazeera.net/news/liveblog/2027/1/1/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%af%d9%88%d9%8a-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d9%8a%d9%86-%d8%a8%d8%b5%d9%86%d8%b9%d8%a7%d8%a1",
-      "image": "",
-      "publishedAt": "2026-12-31T18:01:02.000Z",
-      "publishedMs": 1798740062000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
     },
     {
       "id": "aa8d064e3cdce5",
@@ -1206,24 +1313,6 @@
       "rawCategory": ""
     },
     {
-      "id": "289868b9fcdf1f",
-      "title": "بعضهم يمارس التمارين.. \"سنتكوم\": 4500 فرد على متن حاملة الطائرات جورج بوش في بحر العرب",
-      "summary": "أعلنت القيادة المركزية الأمريكية \"سنتكوم\" في منشور، الخميس، تواجد 4500 فرد من أفراد الخدمة العسكرية الأمريكية على متن حاملة الطائرات \"جورج إتش. دبليو. بوش\"، في بحر العرب، وذلك ضمن مهمتهم في المشاركة بفرض الحصار البحري على إيران.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/centcom-4500-personnel-aircraft-carrier-george-hw-bush",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354164.jpg",
-      "publishedAt": "2026-12-31T16:59:50.000Z",
-      "publishedMs": 1798736390000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
       "id": "42ebade175657b",
       "title": "الحرب في اليمن: جماعة الحوثي تنفي زرع ألغام بحرية في البحر الأحمر",
       "summary": "أعلن ​التحالف الذي ​تقوده السعودية الخميس أن جماعة الحوثي ​اليمنية \"بدأت ‌بنشر ألغام بحرية منجرفة\" في ‌جنوب البحر الأحمر، مما يشكل تهديدا لحركة الشحن التجاري وسلاسل ​الإمداد العالمية. ونفى محمد البخيتي عضو المكتب السياسي للجماعة أن يكون الحوثيون قد زرعوا…",
@@ -1240,24 +1329,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "848c43da57fbd8",
-      "title": "\"إلى كل الناس\".. أغنية ورسالة واعتذار من أصالة لعائلة محمد منير",
-      "summary": "أصدرت الفنانة السورية أصالة نصري، الخميس، أغنية بعنوان \"إلى كل الناس\"، وأرفقتها عبر حساباتها الرسمية على مواقع التواصل الاجتماعي، برسالة إلى عائلة الفنان الراحل محمد منير، واعتذار لكل من يطالبها به \"حتى ولو لم أقترف ذنبا\" على حد تعبيرها.",
-      "link": "https://arabic.cnn.com/entertainment/article/2026/12/31/asala-nasri-song-to-all-people-apology-mounir-family",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354166.jpg",
-      "publishedAt": "2026-12-31T16:31:45.000Z",
-      "publishedMs": 1798734705000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "منوعات"
     },
     {
       "id": "45bbf7643e5cdb",
@@ -1297,42 +1368,6 @@
       "rawCategory": "حصاد العام"
     },
     {
-      "id": "d1a03927cabfa3",
-      "title": "فنانون رحلوا في 2026: وجوه عربية وعالمية بقيت في الذاكرة",
-      "summary": "ودّع الوسط الفني العربي والعالمي في 2026 أسماءً تركت أثرًا في وجدان الجمهور، من بينهم هدى شعراوي وهاني شاكر ومحمد منير وحياة الفهد عربيًا، وروبرت دوفال ودوللي بارتون ومايكل كين وكلينت إيستوود عالميًا.",
-      "link": "https://arabic.cnn.com/entertainment/article/2026/12/31/remembering-arab-and-global-artists-lost-in-2026",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354072.jpg",
-      "publishedAt": "2026-12-31T15:56:04.000Z",
-      "publishedMs": 1798732564000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "منوعات"
-    },
-    {
-      "id": "8dddf07b940981",
-      "title": "الجيش اللبناني يعلّق على اتهام عدد من ضباطه بقضية انفجار مرفأ بيروت",
-      "summary": "ردّ الجيش اللبناني في بيان، الخميس، على اتهام عدد من ضباطه وإحالتهم على المجلس العدلي، ضمن القرار الاتهامي الصادر في وقت سابق عن المحقق العدلي في قضية انفجار مرفأ بيروت.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/lebanese-army-beirut-port-explosion-officers-accused",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354162.jpg",
-      "publishedAt": "2026-12-31T15:35:46.000Z",
-      "publishedMs": 1798731346000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
       "id": "3b465f54cadd8d",
       "title": "بورصات الخليج تختتم 2026 بتصدر مسقط ودبي للمكاسب",
       "summary": "اختتمت معظم أسواق الأسهم في الشرق الأوسط آخر جلسات تداول عام 2026 على ارتفاع، رغم استمرار التوترات الجيوسياسية والمخاوف المرتبطة بأمن الملاحة البحرية، فيما أظهرت الحصيلة السنوية تباينا في الأداء، مع تصدر بورصة مسقط المكاسب الإقليمية، تلتها البورصة المصرية…",
@@ -1369,25 +1404,6 @@
       "rawCategory": ""
     },
     {
-      "id": "e8466931d845fc",
-      "title": "غطّى الشواطئ والطيور.. شاهد آثار تسرّب نفطي ضخم في كوريا الجنوبية",
-      "summary": "غطّت طبقة سميكة من النفط الداكن شواطئ جزيرة جيندو في كوريا الجنوبية، وطالت الطيور والكائنات البحرية، جراء تسرب نفطي نجم عن تصادم سفينتين قبالة سواحل الجزيرة يوم عيد الميلاد.",
-      "link": "https://arabic.cnn.com/miscellaneous/video/2026/12/31/v207963-south-korea-oil-spill-sea-animals-vrtc",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354163.jpg",
-      "publishedAt": "2026-12-31T15:13:45.000Z",
-      "publishedMs": 1798730025000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "متفرقات"
-    },
-    {
       "id": "bceff9bc872909",
       "title": "الأسهم الأوروبية تختتم 2026 بمكاسب تقارب 12 بالمئة",
       "summary": "اختتمت الأسهم الأوروبية تداولات عام 2026 بمكاسب سنوية بلغت 11.9 بالمئة، مسجلة ارتفاعها السنوي الرابع على التوالي، رغم التقلبات التي شهدتها الأسواق العالمية نتيجة ارتفاع تكاليف الاقتراض وأسعار الطاقة والتوترات الجيوسياسية والمخاوف المرتبطة باستثمارات الذكاء…",
@@ -1422,24 +1438,6 @@
         "economy"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "a0555ce353646b",
-      "title": "\"إرهاب متعمد\".. \"التحالف\" يتهم الحوثيين بنشر ألغام عشوائيًا جنوب البحر الأحمر",
-      "summary": "أعلن \"تحالف دعم الشرعية في اليمن\" بقيادة السعودية، الخميس، اكتشاف 26 لغمًا بحريًا وإزالتها في جنوب البحر الأحمر، واتهم جماعة الحوثي في اليمن بنشر ألغام بحرية منجرفة عشوائيًا، في ما وصفه بأنه \"إرهاب بحري متعمد\" يهدد الملاحة البحرية.",
-      "link": "https://arabic.cnn.com/middle-east/article/2026/12/31/cjfcspox-houthis-laying-mines-red-sea",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_3975,h_2236,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354161.jpg",
-      "publishedAt": "2026-12-31T14:48:59.000Z",
-      "publishedMs": 1798728539000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "a0add556d51084",
@@ -3571,8 +3569,8 @@
     "all": 196,
     "iraq": 15,
     "world": 95,
-    "economy": 37,
-    "sport": 54,
+    "economy": 36,
+    "sport": 53,
     "tech": 33
   },
   "sources": [
@@ -3588,8 +3586,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 577,
-        "checkedAt": "2027-01-01T03:52:25.403Z",
+        "latencyMs": 371,
+        "checkedAt": "2027-01-01T04:55:46.103Z",
         "error": null
       }
     },
@@ -3605,8 +3603,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 147,
-        "checkedAt": "2027-01-01T03:52:25.130Z",
+        "latencyMs": 151,
+        "checkedAt": "2027-01-01T04:55:45.918Z",
         "error": null
       }
     },
@@ -3622,8 +3620,8 @@
       "status": {
         "ok": true,
         "count": 16,
-        "latencyMs": 163,
-        "checkedAt": "2027-01-01T03:52:25.147Z",
+        "latencyMs": 195,
+        "checkedAt": "2027-01-01T04:55:45.964Z",
         "error": null
       }
     },
@@ -3639,8 +3637,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 234,
-        "checkedAt": "2027-01-01T03:52:25.219Z",
+        "latencyMs": 264,
+        "checkedAt": "2027-01-01T04:55:46.033Z",
         "error": null
       }
     },
@@ -3656,8 +3654,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 202,
-        "checkedAt": "2027-01-01T03:52:25.188Z",
+        "latencyMs": 265,
+        "checkedAt": "2027-01-01T04:55:46.035Z",
         "error": null
       }
     },
@@ -3673,8 +3671,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 266,
-        "checkedAt": "2027-01-01T03:52:25.253Z",
+        "latencyMs": 272,
+        "checkedAt": "2027-01-01T04:55:46.043Z",
         "error": null
       }
     },
@@ -3690,8 +3688,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 322,
-        "checkedAt": "2027-01-01T03:52:25.310Z",
+        "latencyMs": 288,
+        "checkedAt": "2027-01-01T04:55:46.060Z",
         "error": null
       }
     },
@@ -3707,8 +3705,8 @@
       "status": {
         "ok": true,
         "count": 3,
-        "latencyMs": 287,
-        "checkedAt": "2027-01-01T03:52:25.276Z",
+        "latencyMs": 292,
+        "checkedAt": "2027-01-01T04:55:46.065Z",
         "error": null
       }
     },
@@ -3724,8 +3722,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 289,
-        "checkedAt": "2027-01-01T03:52:25.279Z",
+        "latencyMs": 301,
+        "checkedAt": "2027-01-01T04:55:46.074Z",
         "error": null
       }
     },
@@ -3741,8 +3739,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 315,
-        "checkedAt": "2027-01-01T03:52:25.306Z",
+        "latencyMs": 293,
+        "checkedAt": "2027-01-01T04:55:46.068Z",
         "error": null
       }
     },
@@ -3758,8 +3756,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 290,
-        "checkedAt": "2027-01-01T03:52:25.282Z",
+        "latencyMs": 265,
+        "checkedAt": "2027-01-01T04:55:46.040Z",
         "error": null
       }
     },
@@ -3775,14 +3773,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 348,
-        "checkedAt": "2027-01-01T03:52:25.341Z",
+        "latencyMs": 300,
+        "checkedAt": "2027-01-01T04:55:46.076Z",
         "error": null
       }
     }
   ],
   "totalAll": 196,
-  "lastUpdated": "2027-01-01T03:52:25.404Z",
+  "lastUpdated": "2027-01-01T04:55:46.104Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
