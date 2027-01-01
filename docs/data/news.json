@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "5c5326fc97c57d",
+      "title": "أوروبا والشرق الأوسط وإفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم",
+      "summary": "بدأ المحتفلون في أنحاء العالم يوم الخميس توديع عام 2026 واستقبال العام الجديد 2027.",
+      "link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/22aa/live/22b5a350-056d-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2027-01-01T00:45:07.000Z",
+      "publishedMs": 1798764307000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "a262d1da92817f",
+      "title": "هيئة بريطانية: ناقلة أبلغت عن انفجار قبالة صحار بسلطنة عمان",
+      "summary": "ذكرت ​هيئة ⁠عمليات التجارة البحرية البريطانية الجمعة، أن ناقلة أبلغت عن انفجار قبالة صحار في سلطنة عمان.",
+      "link": "https://www.skynewsarabia.com/world/1914972-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A3%D8%A8%D9%84%D8%BA%D8%AA-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B5%D8%AD%D8%A7%D8%B1-%D8%A8%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86",
+      "image": "",
+      "publishedAt": "2027-01-01T00:39:09.000Z",
+      "publishedMs": 1798763949000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "55454936c92581",
+      "title": "لماذا يفكر ترامب في ضرب إيران مجدداً؟",
+      "summary": "بعد مرور أشهر على صراع بدأ بموجات من الضربات الأمريكية على إيران، تتردد أنباءٌ عن أن الرئيس الأمريكي دونالد ترامب يُفكّر في شنّ هجوم جديد.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/why-trump-is-considering-new-strikes-on-iran",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_2996,h_1685,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354189.jpg",
+      "publishedAt": "2027-01-01T00:01:22.000Z",
+      "publishedMs": 1798761682000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
       "id": "2a62e05f5744a0",
       "title": "أصالة: أقدم أعتذاري \"حتى ولو لم أقترف ذنبا\"",
       "summary": "قدمت الفنانة السورية أصالة، الخميس، اعتذارها للجمهور، على خلفية الجدل الذي أثير مؤخرا بشأن مقطع تلفزيوني قديم جمعها بالفنانة جنات، وما صاحبه من تأويلات ارتبطت باسم الفنان المصري محمد منير.",
@@ -161,6 +215,44 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "d4a9ed4df52582",
+      "title": "حصر سلاح الفصائل.. هل تفقد إيران ذراعها العسكرية في العراق؟",
+      "summary": "بين القبول المشروط بدمج الفصائل العراقية والتحفظ على نزع سلاحها، تواجه إيران تحديات إعادة تشكيل نفوذها العسكري والسياسي في العراق.",
+      "link": "https://www.aljazeera.net/politics/2027/1/1/%d8%ad%d8%b5%d8%b1-%d8%b3%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d9%81%d8%b5%d8%a7%d8%a6%d9%84-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d8%a9-%d9%87%d9%84-%d8%aa%d9%81%d9%82%d8%af",
+      "image": "",
+      "publishedAt": "2026-12-31T21:27:21.000Z",
+      "publishedMs": 1798752441000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "iraq",
+      "categories": [
+        "world",
+        "iraq"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
+      "id": "f6537a0544fb94",
+      "title": "أمريكا على صفيح ساخن.. 2027 عام الحسم السياسي وخلافة ترمب",
+      "summary": "تتوقع وسائل إعلام أمريكية أن يشهد عام 2027 صداما بين ترمب والكونغرس حول الصلاحيات والحريات، وتنافسا على خلافته داخل الحزبين، بالتزامن مع تداعيات أزمات إيران وأوكرانيا وتحديات الذكاء الاصطناعي.",
+      "link": "https://www.aljazeera.net/politics/2027/1/1/%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d8%b9%d9%84%d9%89-%d8%b5%d9%81%d9%8a%d8%ad-%d8%b3%d8%a7%d8%ae%d9%86-2027-%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%ad%d8%b3%d9%85",
+      "image": "",
+      "publishedAt": "2026-12-31T21:18:55.000Z",
+      "publishedMs": 1798751935000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "سياسة"
     },
     {
       "id": "44fe899d85d5e4",
@@ -787,8 +879,8 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "76095d5297049a",
-      "title": "إيران مباشر.. انفجار 4 ناقلات نفط في هرمز وترمب يبحث استئناف الحرب",
+      "id": "a3692e9d173417",
+      "title": "إيران مباشر.. ترمب يلوح بالتصعيد وإسرائيل ترفع جاهزيتها",
       "summary": "يبحث الرئيس الأمريكي دونالد ترمب إمكانية استئناف العمليات العسكرية ضد إيران، في حين أكد وزير الخارجية الإيراني عباس عراقجي أن بلاده مستعدة للحرب أكثر من أي وقت مضى.",
       "link": "https://www.aljazeera.net/news/liveblog/2027/1/1/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-4-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d9%86%d9%81%d8%b7-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2",
       "image": "",
@@ -821,42 +913,6 @@
         "world"
       ],
       "rawCategory": "أخبار"
-    },
-    {
-      "id": "a37629076b819e",
-      "title": "بوساطة قطرية.. هدنة إنسانية لمدة شهر في الكونغو الديمقراطية",
-      "summary": "اتفقت حكومة الكونغو الديمقراطية وجبهة إعادة تأسيس الأمة، في إطار الوساطة القطرية والدولية، على هدنة إنسانية لمدة شهر قابلة للتجديد، تشمل وقف القتال وتسهيل إيصال المساعدات إلى المناطق المتضررة.",
-      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a8%d9%88%d8%b3%d8%a7%d8%b7%d8%a9-%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d9%87%d8%af%d9%86%d8%a9-%d8%a5%d9%86%d8%b3%d8%a7%d9%86%d9%8a%d8%a9-%d9%84%d9%85%d8%af%d8%a9-%d8%b4%d9%87%d8%b1-%d9%81%d9%8a",
-      "image": "",
-      "publishedAt": "2026-12-31T17:54:19.000Z",
-      "publishedMs": 1798739659000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "d0d030cec6b46d",
-      "title": "\"أفنجرز: دومزداي\" فوضى بصرية وحشد للنجوم بلا روح.. مارفل تربح شباك التذاكر وتخسر الحكاية",
-      "summary": "تبدو مارفل عاجزة عن استعادة بريق أفلامها السابقة، رغم جمعها عددا كبيرا من الأبطال القدامى والجدد، في عمل يراهن على حنين الجمهور أكثر مما يقدم حكاية سينمائية متماسكة.",
-      "link": "https://www.aljazeera.net/arts/2026/12/31/%d8%a3%d9%81%d9%86%d8%ac%d8%b1%d8%b2-%d8%af%d9%88%d9%85%d8%b2%d8%af%d8%a7%d9%8a-%d9%81%d9%88%d8%b6%d9%89-%d8%a8%d8%b5%d8%b1%d9%8a%d8%a9-%d9%88%d8%ad%d8%b4%d8%af",
-      "image": "",
-      "publishedAt": "2026-12-31T17:54:00.000Z",
-      "publishedMs": 1798739640000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "فن"
     },
     {
       "id": "aa8d064e3cdce5",
@@ -1248,13 +1304,12 @@
       "image": "",
       "publishedAt": "2026-12-31T15:08:39.000Z",
       "publishedMs": 1798729719000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-business",
+      "sourceName": "سكاي نيوز — اقتصاد",
+      "sourceShort": "سكاي اقتصاد",
+      "sourceColor": "#0f766e",
+      "category": "economy",
       "categories": [
-        "world",
         "economy"
       ],
       "rawCategory": ""
@@ -1514,24 +1569,6 @@
       "rawCategory": "منوعات"
     },
     {
-      "id": "5a986963b8c34b",
-      "title": "حتى أشجار سيؤول ترتدي الصوف شتاءً.. ما السبب؟",
-      "summary": "حلّ موسم ارتداء السترات الصوفية في عاصمة كوريا الجنوبية، سيؤول، وحتى الأشجار تشارك في هذا التقليد. إذ تُحوّل قطع الحياكة الملونة جذوع الأشجار العادية إلى أعمال فنية لافتة للنظر في الشوارع. غيج غولدينغ من CNN ينقل لكم التفاصيل.",
-      "link": "https://arabic.cnn.com/travel/article/2026/12/31/seouls-trees-are-bundling-up-for-winter-literally-digvid-vrtc",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354122.jpg",
-      "publishedAt": "2026-12-31T13:13:10.000Z",
-      "publishedMs": 1798722790000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياحة"
-    },
-    {
       "id": "e161db0ae325f6",
       "title": "الرئيس الصيني يتوقع نمو اقتصاد بلاده 4.6 بالمئة في 2026",
       "summary": "أعلن الرئيس الصيني شي جين بينغ، الخميس، أن بلاده نجحت في تحقيق الأهداف والمهام الرئيسية للتنمية الاقتصادية والاجتماعية لعام 2026، متوقعا أن يسجل الاقتصاد الصيني نموا بنحو 4.6 بالمئة خلال العام، مدعوما بقوة الصادرات والتوسع في الصناعات التكنولوجية المتقدمة.",
@@ -1726,24 +1763,6 @@
       "category": "tech",
       "categories": [
         "tech"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "fc43c32cb07442",
-      "title": "مصرع 23 شخصاً وإصابة 25 آخرين في سقوط حافلة سياحية في تركيا",
-      "summary": "ذكرت الحكومة أن الحافلة سقطت من ارتفاع 50 متراً في منطقة جبلية شرقي تركيا.",
-      "link": "https://www.bbc.com/arabic/articles/c6x22w5w40ygo",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
-      "publishedAt": "2026-12-31T12:07:40.000Z",
-      "publishedMs": 1798718860000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -3532,12 +3551,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 194,
-    "iraq": 14,
+    "all": 195,
+    "iraq": 15,
     "world": 95,
     "economy": 36,
     "sport": 54,
-    "tech": 33
+    "tech": 34
   },
   "sources": [
     {
@@ -3552,8 +3571,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 753,
-        "checkedAt": "2026-12-31T23:48:04.692Z",
+        "latencyMs": 668,
+        "checkedAt": "2027-01-01T00:53:26.486Z",
         "error": null
       }
     },
@@ -3569,8 +3588,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 257,
-        "checkedAt": "2026-12-31T23:48:04.354Z",
+        "latencyMs": 206,
+        "checkedAt": "2027-01-01T00:53:26.359Z",
         "error": null
       }
     },
@@ -3586,8 +3605,8 @@
       "status": {
         "ok": true,
         "count": 16,
-        "latencyMs": 426,
-        "checkedAt": "2026-12-31T23:48:04.525Z",
+        "latencyMs": 211,
+        "checkedAt": "2027-01-01T00:53:26.365Z",
         "error": null
       }
     },
@@ -3603,8 +3622,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 271,
-        "checkedAt": "2026-12-31T23:48:04.371Z",
+        "latencyMs": 329,
+        "checkedAt": "2027-01-01T00:53:26.484Z",
         "error": null
       }
     },
@@ -3620,8 +3639,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 409,
-        "checkedAt": "2026-12-31T23:48:04.509Z",
+        "latencyMs": 320,
+        "checkedAt": "2027-01-01T00:53:26.476Z",
         "error": null
       }
     },
@@ -3637,8 +3656,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 335,
-        "checkedAt": "2026-12-31T23:48:04.436Z",
+        "latencyMs": 339,
+        "checkedAt": "2027-01-01T00:53:26.496Z",
         "error": null
       }
     },
@@ -3654,8 +3673,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 529,
-        "checkedAt": "2026-12-31T23:48:04.631Z",
+        "latencyMs": 311,
+        "checkedAt": "2027-01-01T00:53:26.469Z",
         "error": null
       }
     },
@@ -3671,8 +3690,8 @@
       "status": {
         "ok": true,
         "count": 3,
-        "latencyMs": 448,
-        "checkedAt": "2026-12-31T23:48:04.550Z",
+        "latencyMs": 339,
+        "checkedAt": "2027-01-01T00:53:26.498Z",
         "error": null
       }
     },
@@ -3688,8 +3707,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 466,
-        "checkedAt": "2026-12-31T23:48:04.569Z",
+        "latencyMs": 387,
+        "checkedAt": "2027-01-01T00:53:26.547Z",
         "error": null
       }
     },
@@ -3705,8 +3724,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 389,
-        "checkedAt": "2026-12-31T23:48:04.493Z",
+        "latencyMs": 329,
+        "checkedAt": "2027-01-01T00:53:26.491Z",
         "error": null
       }
     },
@@ -3722,8 +3741,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 395,
-        "checkedAt": "2026-12-31T23:48:04.499Z",
+        "latencyMs": 331,
+        "checkedAt": "2027-01-01T00:53:26.493Z",
         "error": null
       }
     },
@@ -3739,14 +3758,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 466,
-        "checkedAt": "2026-12-31T23:48:04.571Z",
+        "latencyMs": 381,
+        "checkedAt": "2027-01-01T00:53:26.544Z",
         "error": null
       }
     }
   ],
-  "totalAll": 194,
-  "lastUpdated": "2026-12-31T23:48:04.693Z",
+  "totalAll": 195,
+  "lastUpdated": "2027-01-01T00:53:26.548Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
