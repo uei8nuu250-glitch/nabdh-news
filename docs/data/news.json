@@ -1,17 +1,71 @@
 {
   "items": [
     {
-      "id": "8d57395540ef5a",
-      "title": "انفجار يهز حي بـ \"أكمله\" في نيويورك يسفر عن 8 إصابات",
+      "id": "a5b51bd21710da",
+      "title": "وكالة إيرانية: سماع دوي انفجارات في مدينة مشهد.. والسبب \"غير معروف\"",
+      "summary": "أفادت وكالة \"فارس\" الإيرانية للأنباء شبه رسمية و\"الحرس الثوري\"، بسماع دوي انفجارات في مدينة مشهد الواقعة شمال شرقي البلاد، وذلك في الساعات الأولى من صباح السبت.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/explosions-heard-in-mashhad-iran-cause-unknown-fars",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354255.jpg",
+      "publishedAt": "2027-01-01T22:42:15.000Z",
+      "publishedMs": 1798843335000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "ef3b532262b524",
+      "title": "انفجار يهز حياً بـ \"أكمله\" في نيويورك ويسفر عن 8 إصابات",
       "summary": "فرضت فرق الإطفاء في نيويورك طوقاً أمنياً حول الشارع الذي وقع فيه الانفجار، ودعوا الناس إلى الابتعاد عن موقع الحادث، فيما واصلوا التحقيق وتفقد الأضرار التي لحقت بمبانٍ مجاورة.",
       "link": "https://www.bbc.com/arabic/articles/cqzjj4km7k4po",
       "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/3e50/live/885f9290-0628-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2027-01-01T22:01:06.000Z",
-      "publishedMs": 1798840866000,
+      "publishedAt": "2027-01-01T22:38:19.000Z",
+      "publishedMs": 1798843099000,
       "sourceId": "bbc-arabic",
       "sourceName": "BBC عربي",
       "sourceShort": "BBC عربي",
       "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "e67103d39eb8cf",
+      "title": "ترامب يجتمع بفريق الأمن القومي لمناقشة ضرب إيران",
+      "summary": "عقد الرئيس الأميركي دونالد ترامب اجتماعات مع فريقه للأمن القومي، الجمعة، لمناقشة خيارات توجيه ضربات لإيران، وذلك وفق صحيفة \"وول ستريت جورنال\"، في أحدث إشارة على أنه يدرس بجدية استئناف الحرب.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915155-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AC%D8%AA%D9%85%D8%B9-%D8%A8%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "image": "",
+      "publishedAt": "2027-01-01T22:36:23.000Z",
+      "publishedMs": 1798842983000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "191229ab0466a1",
+      "title": "انفجارات في طهران ومشهد..وحديث عن محاولة اغتيال قيادي إيراني",
+      "summary": "أعلنت وكالات أنباء إيرانية سماع دوي انفجارات شرقي طهران وفي مدينة مشهد شمال شرقي إيران.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915152-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D9%85%D8%B4%D9%87%D8%AF-%D9%88%D8%AD%D8%AF%D9%8A%D8%AB-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A",
+      "image": "",
+      "publishedAt": "2027-01-01T22:19:20.000Z",
+      "publishedMs": 1798841960000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
       "category": "world",
       "categories": [
         "world"
@@ -222,6 +276,24 @@
       "rawCategory": "رياضة"
     },
     {
+      "id": "7f3c091fe08b64",
+      "title": "سحب وثائق المحاميد في النيجر ينذر بأزمة إنسانية كبيرة",
+      "summary": "قال محللون إن سحب سلطات النيجر هويات عرب المحاميد يمثل خرقا للقانون وينذر بكارثة إنسانية، مؤكدين أن الجزائر لديها أوراق تجعلها قادرة على حل الأزمة.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%b3%d8%ad%d8%a8-%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d9%85%d9%8a%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d9%86%d9%8a%d8%ac%d8%b1-%d9%8a%d9%86%d8%b0%d8%b1",
+      "image": "",
+      "publishedAt": "2027-01-01T19:29:03.000Z",
+      "publishedMs": 1798831743000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
       "id": "7fad177f3cd47b",
       "title": "مأساة جديدة في صن داونز.. وفاة مهاجم بعد إصابة في التدريبات",
       "summary": "أعلن ​نادي ماميلودي صن داونز بطل دوري أبطال أفريقيا ​لكرة القدم الجمعة وفاة ⁠المهاجم البرازيلي آرتور ساليس، ليصبح ثاني لاعب في النادي الجنوب أفريقي يتوفى خلال 6 أشهر.",
@@ -241,6 +313,24 @@
       "rawCategory": ""
     },
     {
+      "id": "3856f22d8280b7",
+      "title": "وفاة أسير فلسطيني في مستشفى إسرائيلي بعد تدهور صحته بسجن عوفر",
+      "summary": "توفي الأسير الفلسطيني شادي علي محمد حساسنة في مستشفى إسرائيلي، بعد تدهور خطير طرأ على وضعه الصحي خلال احتجازه في سجن عوفر، بحسب بيان لهيئة شؤون الأسرى والمحررين ونادي الأسير الفلسطيني.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d9%88%d9%81%d8%a7%d8%a9-%d8%a3%d8%b3%d9%8a%d8%b1-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a-%d9%81%d9%8a-%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a",
+      "image": "",
+      "publishedAt": "2027-01-01T19:21:35.000Z",
+      "publishedMs": 1798831295000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
       "id": "e05e098070249d",
       "title": "فرنسا تستقبل 2027 بعاصفة وإنذارات حمراء",
       "summary": "تبدأ فرنسا عام 2027 بأحوال جوية قاسية مع عاصفة تضرب جزءا كبيرا من البلد، لا سيما الغرب ترافقها رياح عاتية وتساقطات غزيرة وثلوج في الجبال.",
@@ -257,6 +347,24 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "7366018ab2f7a2",
+      "title": "وكالة فارس: دوي 3 انفجارات في مشهد شمال شرقي إيران ولم تعرف طبيعتها بعد",
+      "summary": "التفاصيل بعد قليل..",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d9%81%d8%a7%d8%b1%d8%b3-%d8%af%d9%88%d9%8a-3-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%b4%d9%87%d8%af-%d8%b4%d9%85%d8%a7%d9%84-2",
+      "image": "",
+      "publishedAt": "2027-01-01T19:19:11.000Z",
+      "publishedMs": 1798831151000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
     },
     {
       "id": "1d0514a1804660",
@@ -424,9 +532,9 @@
       "rawCategory": "سياسة"
     },
     {
-      "id": "625910e8d42410",
-      "title": "وسائل إعلام سورية: انفجار يهز مدينة نوى بريف درعا الغربي تزامنا مع تحليق لطائرات الاحتلال فوق المحافظة",
-      "summary": "التفاصيل بعد قليل..",
+      "id": "779e65cefd53a4",
+      "title": "انفجار يهز مدينة نوى بريف درعا وأنباء عن تصدي الاحتلال لمسيّرة مجهولة",
+      "summary": "هز انفجار قوي مدينة نوى بريف درعا الغربي تزامنا مع تحليق لطائرات الاحتلال فوق المحافظة. وقالت قناة \"الإخبارية\" السورية إن الانفجار ناجم عن تصدي الاحتلال لطائرة مسيّرة.",
       "link": "https://www.aljazeera.net/news/2027/1/2/%d9%88%d8%b3%d8%a7%d8%a6%d9%84-%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%b3%d9%88%d8%b1%d9%8a%d8%a9-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%8a%d9%87%d8%b2-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d9%86%d9%88%d9%89",
       "image": "",
       "publishedAt": "2027-01-01T18:21:45.000Z",
@@ -514,8 +622,8 @@
       "rawCategory": "عربي ودولي"
     },
     {
-      "id": "5ce91a64326a6f",
-      "title": "إيران مباشر.. ترمب يدرس خيارات التصعيد بشأن إيران واستنفار عسكري في إسرائيل",
+      "id": "1b7b62e5c25425",
+      "title": "إيران مباشر.. 3 انفجارات في مشهد وطائرات حربية تتحرك من إسرائيل",
       "summary": "يعقد ترمب مساء اليوم اجتماعا حول إيران مع كبار مسؤولي الأمن القومي في إدارته لدراسة خيارات التصعيد. وقالت مصادر إن الجيش الإسرائيلي في حالة تأهب قصوى ومستعد لاحتمال شن ضربات ضد إيران.",
       "link": "https://www.aljazeera.net/news/liveblog/2027/1/2/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%af%d8%b1%d8%b3-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d8%b9%d9%8a%d8%af",
       "image": "",
@@ -970,24 +1078,6 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "b3e3c01ae13990",
-      "title": "رُقّي إلى مشير.. البرهان يتهم إثيوبيا بدعم الهجمات على السودان وحميدتي ينفي وجود قواته فيها",
-      "summary": "أكد رئيس مجلس السيادة السوداني عبد الفتاح البرهان امتلاك بلاده أدلة على انطلاق الهجمات على حدودها الشرقية من إثيوبيا، مشددا على حق السودان في الرد.",
-      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%a7%d9%84%d8%a8%d8%b1%d9%87%d8%a7%d9%86-%d9%8a%d8%aa%d9%87%d9%85-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%a8%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa",
-      "image": "",
-      "publishedAt": "2027-01-01T16:42:14.000Z",
-      "publishedMs": 1798821734000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
       "id": "803a1696b20631",
       "title": "هيئة الاعلام والاتصالات تنفي حجب تطبيق \"ويز\"",
       "summary": "بغداد اليوم - بغداد أصدرت هيئة الاعلام والاتصالات اليوم الجمعة (1 كانون الثاني 2027)، بيانا، نفت خلاله الانباء التي تحدثت عن اتخاذها قرارا بحجب تطبيق \"ويز\" في البلاد. وبحسب البيان الذي تلقته \"بغداد اليوم\"، فقد اكدت الهيئة انها \"تتابع الشكاوى الواردة بشان…",
@@ -1025,25 +1115,6 @@
       "rawCategory": ""
     },
     {
-      "id": "91dc97e1431e5a",
-      "title": "مفوض الطاقة الأوروبي: حظر الغاز الروسي ينهي الابتزاز",
-      "summary": "قال مفوض الطاقة الأوروبي دان يورغنسن إن روسيا استخدمت الطاقة سلاحا للضغط والابتزاز، لكن هذا سوف ينتهي مع الحظر على استيراد الغاز الطبيعي المسال الروسي.",
-      "link": "https://www.aljazeera.net/ebusiness/2027/1/1/%d9%85%d9%81%d9%88%d8%b6-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d8%ba%d8%a7%d8%b2-%d8%a7%d9%84%d8%b1%d9%88%d8%b3%d9%8a",
-      "image": "",
-      "publishedAt": "2027-01-01T16:33:44.000Z",
-      "publishedMs": 1798821224000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
-    },
-    {
       "id": "61838b2e8b0a93",
       "title": "فرق الإنعاش تعزز انتشارها في الكاظمية لإسعاف الزائرين",
       "summary": "بغداد اليوم - بغداد عززت فرق الدفاع المدني والاسعاف والانعاش الفوري من تواجدها في محيط ومناطق الزائرين في مدينة الكاظمية والطرق المؤدية اليها لتقديم الخدمات لزوار الزيارة الرجبية. وبحسب ما نشرت مديريات الدفاع المدني وتابعت \"بغداد اليوم\"، فقد باشرت فرق…",
@@ -1060,24 +1131,6 @@
         "iraq"
       ],
       "rawCategory": "محليات"
-    },
-    {
-      "id": "84d8e27962ec88",
-      "title": "تفاصيل جديدة عن ارتباط الأمير أندرو بإبستين في تقرير من 332 صفحة",
-      "summary": "تكشف وثائق جديدة عن تفاصيل إضافية في علاقة الأمير أندرو بالممول الأمريكي المدان بجرائم جنسية جيفري إبستين، وتعيد تسليط الضوء على شبكة علاقاتهما المثيرة للجدل وتداعياتها على العائلة الملكية البريطانية.",
-      "link": "https://www.aljazeera.net/politics/2027/1/1/%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b9%d9%86-%d8%a7%d8%b1%d8%aa%d8%a8%d8%a7%d8%b7-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d8%b1-%d8%a3%d9%86%d8%af%d8%b1%d9%88",
-      "image": "",
-      "publishedAt": "2027-01-01T16:24:38.000Z",
-      "publishedMs": 1798820678000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
     },
     {
       "id": "a82bddfc3cc34b",
@@ -1206,43 +1259,6 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "616e3b18735204",
-      "title": "هجوم دموي.. أعلى حصيلة قتلى في غزة منذ تولي آيزنكوت منصبه",
-      "summary": "أعلن مسؤولون بالقطاع الصحي في غزة، الجمعة، مقتل ما لا يقل عن 20 شخصا جراء غارات وقصف إسرائيلي استهدف مناطق متفرقة في قطاع غزة، مسجلة بذلك أعلى حصيلة يومية للقتلى منذ تسلم رئيس الوزراء الإسرائيلي غادي آيزنكوت منصبه في العاشر من ديسمبر الماضي.",
-      "link": "https://www.skynewsarabia.com/middle-east/1915102-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D9%85%D9%88%D9%8A-%D8%A3%D8%B9%D9%84%D9%89-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D9%84%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86%D8%B5%D8%A8%D9%87",
-      "image": "",
-      "publishedAt": "2027-01-01T15:29:23.000Z",
-      "publishedMs": 1798817363000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "165d6e50bcbd22",
-      "title": "لأول مرة.. \"البيشمركة\" تشارك في استعراض للجيش العراقي",
-      "summary": "أكدت قوات \"البيشمركة\"، اليوم الجمعة، أنها ستشارك في استعراض الجيش العراقي بذكرى تأسيسه.",
-      "link": "https://www.skynewsarabia.com/middle-east/1915108-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%B4%D9%85%D8%B1%D9%83%D8%A9-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D8%A7%D8%B3%D8%AA%D8%B9%D8%B1%D8%A7%D8%B6-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A",
-      "image": "",
-      "publishedAt": "2027-01-01T15:28:11.000Z",
-      "publishedMs": 1798817291000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "iraq",
-      "categories": [
-        "world",
-        "iraq"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "c57c1de0f58dfb",
@@ -1537,24 +1553,6 @@
       "rawCategory": "علوم وصحة"
     },
     {
-      "id": "ec71a2a445fdbd",
-      "title": "بالصور: كيف استقبل العالم سنة 2027؟",
-      "summary": "بدأ المحتفلون في أنحاء العالم يوم الخميس توديع عام 2026 واستقبال العام الجديد 2027.",
-      "link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/86fa/live/e4e06b80-05e1-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2027-01-01T12:55:06.000Z",
-      "publishedMs": 1798808106000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "e1a2adf6985346",
       "title": "دراسة: النمل يسعف جرحاه في أتون المعارك",
       "summary": "كشفت دراسة علمية حديثة أجراها باحثون في جامعة فورتسبورغ الألمانية ونُشرت في دورية \"Proceedings of the National Academy of Sciences\"، أن فصيلة النمل المحارب تطبق منظومة إسعافات أولية متكاملة لرعاية جرحاها في قلب ساحة القتال.",
@@ -1752,24 +1750,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "ad5eea1722e1d5",
-      "title": "انهيار جليدي يدفن قرية في كشمير.. وسباق مع الزمن لإنقاذ المفقودين",
-      "summary": "أفادت السلطات بمقتل ما لا يقل عن 65 شخصًا جراء انهيار جليدي دفن قرية في كشمير الخاضعة للإدارة الهندية، وسط مخاوف من بقاء آخرين عالقين تحت الثلوج. وأعاق تساقط الثلوج الكثيف جهود الإنقاذ، فيما أثار تأخر وصول المساعدات الرسمية غضب السكان.",
-      "link": "https://arabic.cnn.com/miscellaneous/video/2027/01/01/v208011-dozens-killed-avalanche-hits-kashmir-village",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354219.jpg",
-      "publishedAt": "2027-01-01T11:40:52.000Z",
-      "publishedMs": 1798803652000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "متفرقات"
     },
     {
       "id": "9dc7ec62815e3f",
@@ -3154,6 +3134,24 @@
       "rawCategory": "رياضة"
     },
     {
+      "id": "4361345269b648",
+      "title": "إلى أين تتجه التوترات الحدودية بين السودان وإثيوبيا؟",
+      "summary": "تبلورت الاتهامات العلنية من جانب الحكومة السودانية لإثيوبيا بالتورط في دعم قوات الدعم السريع مطلع عام 2026.",
+      "link": "https://www.bbc.com/arabic/articles/crjww4w7z7e8o",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/471a/live/bf91c7d0-02f2-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-28T19:42:55.000Z",
+      "publishedMs": 1798486975000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
       "id": "8d294996af8626",
       "title": "\"أوقفوا الحروب\".. رونالدو يوجه رسالة لقادة العالم من حفل جوائز غلوب سوكر",
       "summary": "فاز النجم البرتغالي كريستيانو رونالدو بجائزة \"الأعظم\" خلال حفل توزيع جوائز غلوب سوكر، في فندق \"أتلانتس النخلة\" بمدينة دبي الإماراتية، الاثنين.",
@@ -3392,9 +3390,9 @@
   ],
   "categoryCounts": {
     "all": 186,
-    "iraq": 18,
+    "iraq": 17,
     "world": 95,
-    "economy": 27,
+    "economy": 26,
     "sport": 54,
     "tech": 33
   },
@@ -3411,8 +3409,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 634,
-        "checkedAt": "2027-01-01T22:05:02.914Z",
+        "latencyMs": 538,
+        "checkedAt": "2027-01-01T22:49:21.750Z",
         "error": null
       }
     },
@@ -3428,8 +3426,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 118,
-        "checkedAt": "2027-01-01T22:05:02.427Z",
+        "latencyMs": 196,
+        "checkedAt": "2027-01-01T22:49:21.442Z",
         "error": null
       }
     },
@@ -3445,8 +3443,8 @@
       "status": {
         "ok": true,
         "count": 15,
-        "latencyMs": 96,
-        "checkedAt": "2027-01-01T22:05:02.405Z",
+        "latencyMs": 416,
+        "checkedAt": "2027-01-01T22:49:21.663Z",
         "error": null
       }
     },
@@ -3462,8 +3460,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 159,
-        "checkedAt": "2027-01-01T22:05:02.469Z",
+        "latencyMs": 297,
+        "checkedAt": "2027-01-01T22:49:21.545Z",
         "error": null
       }
     },
@@ -3479,8 +3477,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 204,
-        "checkedAt": "2027-01-01T22:05:02.515Z",
+        "latencyMs": 376,
+        "checkedAt": "2027-01-01T22:49:21.625Z",
         "error": null
       }
     },
@@ -3496,8 +3494,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 248,
-        "checkedAt": "2027-01-01T22:05:02.559Z",
+        "latencyMs": 367,
+        "checkedAt": "2027-01-01T22:49:21.617Z",
         "error": null
       }
     },
@@ -3513,8 +3511,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 440,
-        "checkedAt": "2027-01-01T22:05:02.752Z",
+        "latencyMs": 546,
+        "checkedAt": "2027-01-01T22:49:21.797Z",
         "error": null
       }
     },
@@ -3530,8 +3528,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 279,
-        "checkedAt": "2027-01-01T22:05:02.591Z",
+        "latencyMs": 379,
+        "checkedAt": "2027-01-01T22:49:21.630Z",
         "error": null
       }
     },
@@ -3547,8 +3545,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 255,
-        "checkedAt": "2027-01-01T22:05:02.568Z",
+        "latencyMs": 569,
+        "checkedAt": "2027-01-01T22:49:21.821Z",
         "error": null
       }
     },
@@ -3564,8 +3562,8 @@
       "status": {
         "ok": true,
         "count": 7,
-        "latencyMs": 286,
-        "checkedAt": "2027-01-01T22:05:02.600Z",
+        "latencyMs": 476,
+        "checkedAt": "2027-01-01T22:49:21.730Z",
         "error": null
       }
     },
@@ -3581,8 +3579,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 248,
-        "checkedAt": "2027-01-01T22:05:02.562Z",
+        "latencyMs": 445,
+        "checkedAt": "2027-01-01T22:49:21.699Z",
         "error": null
       }
     },
@@ -3598,14 +3596,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 342,
-        "checkedAt": "2027-01-01T22:05:02.657Z",
+        "latencyMs": 561,
+        "checkedAt": "2027-01-01T22:49:21.816Z",
         "error": null
       }
     }
   ],
   "totalAll": 186,
-  "lastUpdated": "2027-01-01T22:05:02.915Z",
+  "lastUpdated": "2027-01-01T22:49:21.822Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
