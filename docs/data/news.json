@@ -1,6 +1,43 @@
 {
   "items": [
     {
+      "id": "863c924b18d6f3",
+      "title": "لماذا بقيت أسعار النفط دون 100 دولار للبرميل رغم تعرض العالم لـ\"أكبر تهديد\" لأمن الطاقة؟",
+      "summary": "شهد 2026 أكبر تهديد لأمن الطاقة واجهه العالم على الإطلاق، ومع ذلك، تدخل عقود خام برنت الآجلة 2027 بسعر يقل عن 90 دولاراً للبرميل، وهو مستوى لا يمكن اعتباره بأي حال من الأحوال مؤشراً على وجود أزمة.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/keeping-oil-prices-below-100-a-barrel",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_390,w_8000,h_4500,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354191.jpg",
+      "publishedAt": "2027-01-01T02:16:50.000Z",
+      "publishedMs": 1798769810000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "527b02a6d3c1a8",
+      "title": "ترامب: لا يوجد شيء وشيك بخصوص إيران",
+      "summary": "قال الرئيس الأميركي دونالد ترامب، الخميس، إنه \"لا يوجد شيء وشيك\" مخطط له فيما يتعلق بإيران.",
+      "link": "https://www.skynewsarabia.com/world/1914977-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%88%D8%AC%D8%AF-%D8%B4%D9%8A%D8%A1-%D9%88%D8%B4%D9%8A%D9%83-%D8%A8%D8%AE%D8%B5%D9%88%D8%B5-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "image": "",
+      "publishedAt": "2027-01-01T02:14:41.000Z",
+      "publishedMs": 1798769681000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
       "id": "a1d078d4810229",
       "title": "منها رأس السنة.. أيام ترتفع خلالها الوفيات بأمراض القلب",
       "summary": "حذّر خبراء صحة من ارتفاع حالات الوفاة بأمراض القلب في الولايات المتحدة خلال ثلاثة أيام من العام، هي 25 و26 ديسمبر والأول من يناير.",
@@ -109,6 +146,24 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "080457d8636f02",
+      "title": "تهديد أمريكي بهجوم محتمل وطهران تتوعد وإسرائيل تفتح ملاجئها",
+      "summary": "تُواصل إيران الرد على تهديدات ترمب من خلال رسائل تحذير وجهها وزير الخارجية الإيراني عباس عراقجي في مدرسة ميناب بمحافظة هرمزجان جنوبي إيران، مؤكدا جاهزية القوات المسلحة لصد أي هجمات أمريكية.",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a8%d9%87%d8%ac%d9%88%d9%85-%d9%85%d8%ad%d8%aa%d9%85%d9%84-%d9%88%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af",
+      "image": "",
+      "publishedAt": "2026-12-31T23:15:33.000Z",
+      "publishedMs": 1798758933000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
     },
     {
       "id": "90bad6d97723a9",
@@ -935,24 +990,6 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "a3692e9d173417",
-      "title": "إيران مباشر.. ترمب يلوح بالتصعيد وإسرائيل ترفع جاهزيتها",
-      "summary": "يبحث الرئيس الأمريكي دونالد ترمب إمكانية استئناف العمليات العسكرية ضد إيران، في حين أكد وزير الخارجية الإيراني عباس عراقجي أن بلاده مستعدة للحرب أكثر من أي وقت مضى.",
-      "link": "https://www.aljazeera.net/news/liveblog/2027/1/1/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-4-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d9%86%d9%81%d8%b7-%d9%81%d9%8a-%d9%87%d8%b1%d9%85%d8%b2",
-      "image": "",
-      "publishedAt": "2026-12-31T18:01:00.000Z",
-      "publishedMs": 1798740060000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
       "id": "aa8d064e3cdce5",
       "title": "هكذا تستقبل طوكيو عام 2027",
       "summary": "يستقبل فريق شبكة CNN العام الجديد في اليابان، حيث تحتفل العاصمة طوكيو بقدوم عام 2027 على طريقتها.",
@@ -1243,24 +1280,6 @@
       "rawCategory": ""
     },
     {
-      "id": "69a77d5940a18b",
-      "title": "جزيرة لا تستقبل 2027 إلا بعد 12 يوما.. ما السر؟",
-      "summary": "بينما يحتفل العالم برأس السنة الجديدة في الأول من يناير، تؤجل إحدى أكثر الجزر الاسكتلندية المأهولة بالسكان هذا الاحتفال إلى الـ13 من يناير.",
-      "link": "https://www.skynewsarabia.com/varieties/1914921-%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-2027-%D8%A5%D9%84%D8%A7-12-%D9%8A%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D8%B3%D8%B1",
-      "image": "",
-      "publishedAt": "2026-12-31T15:47:21.000Z",
-      "publishedMs": 1798732041000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "8dddf07b940981",
       "title": "الجيش اللبناني يعلّق على اتهام عدد من ضباطه بقضية انفجار مرفأ بيروت",
       "summary": "ردّ الجيش اللبناني في بيان، الخميس، على اتهام عدد من ضباطه وإحالتهم على المجلس العدلي، ضمن القرار الاتهامي الصادر في وقت سابق عن المحقق العدلي في قضية انفجار مرفأ بيروت.",
@@ -1458,25 +1477,6 @@
         "economy"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "f139b1b748f540",
-      "title": "من مستويات قياسية إلى خسائر حادة.. كيف تحركت أسعار الذهب في 2026؟",
-      "summary": "جاء أداء الذهب في عام 2026 على النقيض من مساره الإيجابي خلال السنوات القليلة الماضية، إذ سجل تراجعًا بنسبة 16% منذ بداية العام وحتى نهاية نوفمبر/تشرين الثاني، متأثرًا بقوة الدولار الأمريكي، وارتفاع أسعار الفائدة، وتغير توجهات المستثمرين.",
-      "link": "https://arabic.cnn.com/world/article/2026/12/31/gold-avg-prices-2026-infographic",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_658,w_8010,h_4505,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/31/images/354159.jpg",
-      "publishedAt": "2026-12-31T14:12:57.000Z",
-      "publishedMs": 1798726377000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "العالم"
     },
     {
       "id": "6fdb1f25cdf9ba",
@@ -3571,8 +3571,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 739,
-        "checkedAt": "2027-01-01T02:00:05.841Z",
+        "latencyMs": 610,
+        "checkedAt": "2027-01-01T02:53:04.926Z",
         "error": null
       }
     },
@@ -3588,8 +3588,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 152,
-        "checkedAt": "2027-01-01T02:00:05.335Z",
+        "latencyMs": 166,
+        "checkedAt": "2027-01-01T02:53:04.512Z",
         "error": null
       }
     },
@@ -3605,8 +3605,8 @@
       "status": {
         "ok": true,
         "count": 16,
-        "latencyMs": 358,
-        "checkedAt": "2027-01-01T02:00:05.542Z",
+        "latencyMs": 305,
+        "checkedAt": "2027-01-01T02:53:04.652Z",
         "error": null
       }
     },
@@ -3622,8 +3622,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 154,
-        "checkedAt": "2027-01-01T02:00:05.339Z",
+        "latencyMs": 211,
+        "checkedAt": "2027-01-01T02:53:04.559Z",
         "error": null
       }
     },
@@ -3639,8 +3639,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 181,
-        "checkedAt": "2027-01-01T02:00:05.366Z",
+        "latencyMs": 260,
+        "checkedAt": "2027-01-01T02:53:04.608Z",
         "error": null
       }
     },
@@ -3656,8 +3656,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 142,
-        "checkedAt": "2027-01-01T02:00:05.328Z",
+        "latencyMs": 253,
+        "checkedAt": "2027-01-01T02:53:04.602Z",
         "error": null
       }
     },
@@ -3673,8 +3673,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 192,
-        "checkedAt": "2027-01-01T02:00:05.379Z",
+        "latencyMs": 270,
+        "checkedAt": "2027-01-01T02:53:04.620Z",
         "error": null
       }
     },
@@ -3690,8 +3690,8 @@
       "status": {
         "ok": true,
         "count": 3,
-        "latencyMs": 447,
-        "checkedAt": "2027-01-01T02:00:05.634Z",
+        "latencyMs": 276,
+        "checkedAt": "2027-01-01T02:53:04.626Z",
         "error": null
       }
     },
@@ -3707,8 +3707,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 197,
-        "checkedAt": "2027-01-01T02:00:05.385Z",
+        "latencyMs": 305,
+        "checkedAt": "2027-01-01T02:53:04.656Z",
         "error": null
       }
     },
@@ -3724,8 +3724,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 184,
-        "checkedAt": "2027-01-01T02:00:05.373Z",
+        "latencyMs": 259,
+        "checkedAt": "2027-01-01T02:53:04.611Z",
         "error": null
       }
     },
@@ -3741,8 +3741,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 233,
-        "checkedAt": "2027-01-01T02:00:05.423Z",
+        "latencyMs": 246,
+        "checkedAt": "2027-01-01T02:53:04.598Z",
         "error": null
       }
     },
@@ -3758,14 +3758,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 353,
-        "checkedAt": "2027-01-01T02:00:05.544Z",
+        "latencyMs": 442,
+        "checkedAt": "2027-01-01T02:53:04.795Z",
         "error": null
       }
     }
   ],
   "totalAll": 195,
-  "lastUpdated": "2027-01-01T02:00:05.842Z",
+  "lastUpdated": "2027-01-01T02:53:04.927Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
