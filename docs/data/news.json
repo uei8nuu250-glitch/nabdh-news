@@ -1,6 +1,334 @@
 {
   "items": [
     {
+      "id": "f8727b7d3c97ca",
+      "title": "السمسم الأسود.. صيحة غذائية جديدة تجتاح العالم",
+      "summary": "من باريس إلى نيويورك، يبرز السمسم الأسود بوصفه أحدث الصيحات الغذائية، إذ بات يحتل مكانة لافتة في واجهات المخابز والمقاهي، كما أصبح من المكونات التي يوصي بها خبراء التغذية.",
+      "link": "https://arabic.cnn.com/travel/article/2027/01/01/black-sesame-latte-zen-monks-japan-spc",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_48,w_1998,h_1124,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/14/images/352708.jpg",
+      "publishedAt": "2027-01-01T10:16:11.000Z",
+      "publishedMs": 1798798571000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "5484751b262853",
+      "title": "هدنة هشة وتبادل للأسرى.. بوتين يبدأ 2027 بخطاب تعبئة",
+      "summary": "استهل الرئيس الروسي فلاديمير بوتين عام 2027 بخطاب تعبئة وطنية وثقة بالنصر، مشيدا بما وصفه بـ\"الوطنية والتضامن والفخر بالوطن لدى الروس\".",
+      "link": "https://www.skynewsarabia.com/world/1915038-%D9%87%D8%AF%D9%86%D8%A9-%D9%87%D8%B4%D8%A9-%D9%88%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D9%84%D9%84%D8%A3%D8%B3%D8%B1%D9%89-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%8A%D8%A8%D8%AF%D8%A3-2027-%D8%A8%D8%AE%D8%B7%D8%A7%D8%A8-%D8%AA%D8%B9%D8%A8%D8%A6%D8%A9",
+      "image": "",
+      "publishedAt": "2027-01-01T10:12:28.000Z",
+      "publishedMs": 1798798348000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "f23da60a5dcafd",
+      "title": "السودان.. ما وراء ترقية البرهان نفسه إلى مشير",
+      "summary": "اختتم قائد الجيش السوداني عبد الفتاح البرهان عام 2026 بقرار يقضي بترقيته إلى رتبة المشير، أعلى الرتب العسكرية في السودان، بعد أيام من اتخاذه قرارا بتغيير اسم الجيش إلى \"قوات الشعب المسلحة\"، في خطوتين تثيران تساؤلات بشأن مستقبل الحكم العسكري.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915043-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%88%D8%B1%D8%A7%D8%A1-%D8%AA%D8%B1%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D9%86%D9%81%D8%B3%D9%87-%D9%85%D8%B4%D9%8A%D8%B1",
+      "image": "",
+      "publishedAt": "2027-01-01T10:11:12.000Z",
+      "publishedMs": 1798798272000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "f3a400202342de",
+      "title": "إيران تعلن اصطدام ناقلتي نفط بلغم شرق مضيق هرمز",
+      "summary": "اصطدمت ناقلتا نفط مخالفتان، في الساعات الأولى من الجمعة، بلغم بحري في المنطقة المحظورة شرقي مضيق هرمز، واشتعلت فيهما النيران.",
+      "link": "https://www.skynewsarabia.com/world/1915041-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%84%D8%BA%D9%85-%D8%B4%D8%B1%D9%82-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+      "image": "",
+      "publishedAt": "2027-01-01T10:08:59.000Z",
+      "publishedMs": 1798798139000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "296177afb4e07e",
+      "title": "من الجزائر إلى جنوب إفريقيا.. حكايات الشوارع بعدسات أبناء القارة السمراء",
+      "summary": "يأخذ كتاب \"تصوير الشوارع في إفريقيا\" القرّاء في رحلة عبر أرجاء القارة السمراء.",
+      "link": "https://arabic.cnn.com/style/article/2027/01/01/street-photography-africa-book-spc",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_979,w_4476,h_2517,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/08/images/352175.jpg",
+      "publishedAt": "2027-01-01T10:08:01.000Z",
+      "publishedMs": 1798798081000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "ستايل"
+    },
+    {
+      "id": "7b6d830ba3661e",
+      "title": "الطقس يفسد فرحة العام الجديد في كاليفورنيا",
+      "summary": "عكّرت الأحوال الجوية احتفالات رأس السنة في ولاية كاليفورنيا الأميركية، وسط ظروف سيئة تسببت في إغلاق منتجعات التزلج وسط مخاوف من انهيارات ثلجية، وتوقعات بطقس عاصف قوي وأمطارا وعواصف ثلجية في بعض المناطق.",
+      "link": "https://www.skynewsarabia.com/varieties/1915033-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D9%8A%D9%81%D8%B3%D8%AF-%D9%81%D8%B1%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7",
+      "image": "",
+      "publishedAt": "2027-01-01T10:07:34.000Z",
+      "publishedMs": 1798798054000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "beeea6c1789649",
+      "title": "الإمارات تخفّض أسعار الوقود في يناير 2027.. إليك ما سجّله الغازولين والديزل",
+      "summary": "أعلنت لجنة متابعة أسعار الغازولين والديزل في الإمارات اعتماد أسعار الوقود لشهر يناير/كانون الثاني 2027، التي شهدت انخفاضًا شمل الجازولين بفئاته الثلاث، إلى جانب الديزل، مقارنة بشهر ديسمبر/كانون الأول 2026.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/uae-lowers-fuel-prices-january-2027-new-rates",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_629,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354215.jpg",
+      "publishedAt": "2027-01-01T09:57:32.000Z",
+      "publishedMs": 1798797452000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "0342c239729bb8",
+      "title": "ريال مدريد يحسم سباق التعاقد مع جوهرة مانشستر يونايتد",
+      "summary": "توصل نادي ريال مدريد الإسباني لكرة القدم لاتفاق من أجل التعاقد مع المهاجم الواعد في صفوف مانشستر يونايتد الإنجليزي، جي جي غابرييل، بموجب عقد يمتد لـ3 سنوات، حسبما أفاد تقرير إخباري، الخميس.",
+      "link": "https://www.skynewsarabia.com/sport/1915025-%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D8%AD%D8%B3%D9%85-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D8%AC%D9%88%D9%87%D8%B1%D8%A9-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF",
+      "image": "",
+      "publishedAt": "2027-01-01T09:56:19.000Z",
+      "publishedMs": 1798797379000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "5c8e25c5e84047",
+      "title": "طهران ترد على اتهامات واشنطن بتزويد كوبا بالأسلحة",
+      "summary": "أكدت إيران أنها لم توفّر أي مساعدة عسكرية لكوبا، نافية بذلك ما اتهمتها به الولايات المتحدة التي شنت قبل أيام ضربة على هافانا.",
+      "link": "https://www.skynewsarabia.com/world/1915034-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%AF-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D8%AA%D8%B2%D9%88%D9%8A%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D8%A8%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9",
+      "image": "",
+      "publishedAt": "2027-01-01T09:52:57.000Z",
+      "publishedMs": 1798797177000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "e1b069aec2742c",
+      "title": "مقتل عشرة أشخاص بينهم طفلان في غارات ونيران إسرائيلية في غزة",
+      "summary": "قُتل عشرة أشخاص، بينهم طفلان، الجمعة، جراء غارات ونيران الجيش الإسرائيلي في قطاع غزة، وفق ما أعلنه الدفاع المدني، فيما قال الجيش إنه نفّذ \"غارتين ضد إرهابيين\". ويأتي ذلك في ظل استمرار تبادل الاتهامات بين إسرائيل وحماس بانتهاك اتفاق وقف إطلاق النار الذي دخل…",
+      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20270101-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D8%B4%D8%B1%D8%A9-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D8%B7%D9%81%D9%84%D8%A7%D9%86-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%BA%D8%B2%D8%A9",
+      "image": "https://s.france24.com/media/display/4c42e63c-0163-11f2-9327-b345180e84f4/w:1024/p:16x9/AP26359308296559.jpg",
+      "publishedAt": "2027-01-01T09:51:14.000Z",
+      "publishedMs": 1798797074000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "ed8886c9ddbefa",
+      "title": "بعد ضرب كوبا.. ترامب ينفض الغبار عن قانون منسي",
+      "summary": "أحيا الرئيس الأميركي دونالد ترامب الخميس قانونا مناهضا للشيوعية يعود تاريخه إلى العام 1954، بغية استهداف \"أشخاص مرتبطين بالنظام الكوبي\"، بعد أربعة أيام من إصداره أمرا بشن ضربات على كوبا.",
+      "link": "https://www.skynewsarabia.com/world/1915031-%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%86%D9%81%D8%B6-%D8%A7%D9%84%D8%BA%D8%A8%D8%A7%D8%B1-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D9%86%D8%B3%D9%8A",
+      "image": "",
+      "publishedAt": "2027-01-01T09:51:12.000Z",
+      "publishedMs": 1798797072000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "be400353cae1c4",
+      "title": "مقتل 11 يمنياً في غارة شمال صنعاء وسط اتهامات للسعودية",
+      "summary": "تلقى قاطنون بجوار برج مجدول في الرياض رسالة تحذيرية تفيد بأن \"المنطقة تتعرض لتهديد جوي معادٍ. يرجى التزام الهدوء واتباع التعليمات الرسمية والتوجه إلى أقرب مكان آمن داخل مبنى أو غرفة داخلية بعيداً عن النوافذ\".",
+      "link": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/6404/live/f34e26d0-05c8-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2027-01-01T09:49:19.000Z",
+      "publishedMs": 1798796959000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "7b32cb764a133b",
+      "title": "لعنات وتعاويذ شريرة.. ما هي طقوس \"ضرب الأشرار\" في هونغ كونغ؟",
+      "summary": "فيكتور بلاكويل من CNN يتعرّف إلى طقوس \"ضرب الأشرار\" في هونغ كونغ.",
+      "link": "https://arabic.cnn.com/travel/article/2027/01/01/beating-bad-luck-blackwell-hong-kong",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354214.jpg",
+      "publishedAt": "2027-01-01T09:46:26.000Z",
+      "publishedMs": 1798796786000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "e7d9f6f8eda5f3",
+      "title": "ماذا يحدث لجسمك عند تناول عصير الجزر بانتظام؟",
+      "summary": "يتميز عصير الجزر بغناه بمضادات الأكسدة والفيتامينات التي تعزز صحة العين والقلب والجهاز المناعي، وقد يسهم إدراجه ضمن النظام الغذائي اليومي في تحسين الصحة العامة والوقاية من بعض المشكلات الصحية.",
+      "link": "https://www.skynewsarabia.com/technology/1915009-%D9%8A%D8%AD%D8%AF%D8%AB-%D9%84%D8%AC%D8%B3%D9%85%D9%83-%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%B9%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D8%B1-%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D9%85",
+      "image": "",
+      "publishedAt": "2027-01-01T09:40:57.000Z",
+      "publishedMs": 1798796457000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "fce70531e42de9",
+      "title": "الألعاب النارية وعروض الدرون تضيء سماء عجمان احتفالًا بعام 2027",
+      "summary": "استقبلت إمارة عجمان العام الجديد 2027 باحتفالات رسمية وشعبية، تضمنت عروضًا للألعاب النارية والطائرات المسيّرة، إلى جانب فعاليات ترفيهية مخصصة للعائلات.",
+      "link": "https://arabic.cnn.com/travel/video/2027/01/01/v207999-fireworks-and-drone-displays-light-up-the-skies-of-ajman-in-celebration-of-2027",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354208.jpg",
+      "publishedAt": "2027-01-01T09:40:11.000Z",
+      "publishedMs": 1798796411000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "dc9b43eab3eb6d",
+      "title": "ماكاو خلف الأضواء.. كنوز خفية ونكهات تحكي التاريخ",
+      "summary": "أصبحت هذه المستعمرة البرتغالية السابقة واحدة من أبرز الوجهات الثقافية وفنون الطهي في المنطقة.",
+      "link": "https://arabic.cnn.com/travel/article/2027/01/01/macao-historic-architecture-macanese-food",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_243,w_2500,h_1406,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/21/images/353248.jpg",
+      "publishedAt": "2027-01-01T09:27:47.000Z",
+      "publishedMs": 1798795667000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "1e42d8e26f1759",
+      "title": "مقتل 13 فلسطينياً في غزة، وليبرمان يُمهل مجلس السلام لنزع سلاح حماس قبل \"التدخل عسكرياً\"",
+      "summary": "السلطات في غزة تقول إن اليوم الأول من العام الجديد بدأ بمقتل ما لا يقل عن ثلاثة عشر شخصاً، بينهم طفلان، جرّاء غارات جوية إسرائيلية. ووسائل إعلام إسرائيلية تقول إن حكومة غادي آيزنكوت حدّدت منتصف أبريل/نيسان موعداً نهائيا لمهلة نزع سلاح حماس.",
+      "link": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/06b1/live/7527e1a0-05c9-11f2-a0fd-d55129ceb920.jpg",
+      "publishedAt": "2027-01-01T09:24:25.000Z",
+      "publishedMs": 1798795465000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "bdac7215f24a82",
+      "title": "وكالات أمريكية تحذّر مما سيحدث للإنترنت بتطور الذكاء الاصطناعي",
+      "summary": "حذّرت وكالات حكومية أمريكية، من أن الذكاء الاصطناعي قد يُهدد معايير التشفير المُستخدمة على نطاق واسع لحماية مستخدمي الإنترنت، وحثّت المؤسسات على تعزيز دفاعاتها الإلكترونية",
+      "link": "https://arabic.cnn.com/science-and-health/article/2027/01/01/ai-advances-could-weaken-internet-encryption-us-agencies-warn",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_599,w_5706,h_3209,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354211.jpg",
+      "publishedAt": "2027-01-01T09:21:05.000Z",
+      "publishedMs": 1798795265000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "tech",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "علوم وصحة"
+    },
+    {
       "id": "b7106e9a15ead7",
       "title": "أكثر من 6 ألوان.. ما حكاية جاكيت \"الشامي\" في أحدث ظهور له؟",
       "summary": "لفت المغني السوري عبد الرحمن فواز، المعروف باسم \"الشامي\"، الأنظار بجاكيت اختارها خلال أحدث ظهور تلفزيوني له، صُممت خصيصًا له بتوقيع المصمم اللبناني حسين بظاظا، ونسّقتها منسقة الأزياء اللبنانية جاي معشر.",
@@ -110,11 +438,11 @@
       "rawCategory": ""
     },
     {
-      "id": "7eb14b3946137b",
-      "title": "مصرع 30 على الأقل في انهيار ثلجي يدفن قرية في كشمير",
+      "id": "b4b21598f468a8",
+      "title": "مصرع 30 شخصاً على الأقل في انهيار ثلجي يدفن قرية في كشمير",
       "summary": "دفن الانهيار الثلجي عدداً من المنازل في قرية جي جي شيخ، الواقعة في وادي غوريز المعروف بجماله، وهو وجهة سياحية شهيرة بالقرب من خط السيطرة الذي يفصل بين كشمير الخاضعة للإدارة الهندية وكشمير الخاضعة للإدارة الباكستانية.",
       "link": "https://www.bbc.com/arabic/articles/c5evvd7lg43vo",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/98d2/live/0574f180-05bb-11f2-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/13a3/live/952ea6c0-05c7-11f2-a0fd-d55129ceb920.jpg",
       "publishedAt": "2027-01-01T08:18:40.000Z",
       "publishedMs": 1798791520000,
       "sourceId": "bbc-arabic",
@@ -294,24 +622,6 @@
       "rawCategory": ""
     },
     {
-      "id": "958f2250661540",
-      "title": "ليبرمان يُمهل مجلس السلام لنزع سلاح حماس قبل \"التدخل عسكرياً\"",
-      "summary": "في حين لم يحدّد مجلس السلام موعداً لتجريد حماس من سلاحها، أفادت وسائل إعلام إسرائيلية الأسبوع الماضي بأن حكومة غادي آيزنكوت حدّدت في مباحثات مع ممثلي المجلس، الخامس عشر من نيسان/أبريل موعداً نهائيا لذلك.",
-      "link": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/670e/live/a535a2e0-05b2-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2027-01-01T07:22:08.000Z",
-      "publishedMs": 1798788128000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "04e8dc14c66a5d",
       "title": "قرقاش: الدبلوماسية والواقعية سبيل الخروج من الأزمة مع إيران",
       "summary": "أكد أنور قرقاش المستشار الدبلوماسي لرئيس دولة الإمارات، الجمعة، أن دول الخليج العربية أثبتت خلال عام 2026 قدرة كبيرة على مواجهة التحديات الاستثنائية والحفاظ على أمنها واستقرارها.",
@@ -348,6 +658,99 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
+      "id": "4717a1774acf5b",
+      "title": "\"تايوان هي تايوان\".. تايبيه تجدد رفضها تصريحات ترمب عن تبعيتها للصين",
+      "summary": "رفض الرئيس التايواني لاي تشينغ تي تصريحات نظيره الأمريكي دونالد ترمب بشأن تبعية الجزيرة للصين، مؤكدا متانة العلاقات مع واشنطن، ومعربا عن أمله في إقرار صفقة الأسلحة الأمريكية المجمدة.",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%a7%d9%8a%d9%88%d8%a7%d9%86-%d9%87%d9%8a-%d8%aa%d8%a7%d9%8a%d9%88%d8%a7%d9%86-%d8%aa%d8%a7%d9%8a%d8%a8%d9%8a%d9%87-%d8%aa%d8%ac%d8%af%d8%af-%d8%b1%d9%81%d8%b6%d9%87%d8%a7",
+      "image": "",
+      "publishedAt": "2027-01-01T07:08:01.000Z",
+      "publishedMs": 1798787281000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "c8be576db75490",
+      "title": "المريخ السوداني يتعاقد مع مدرب مهاجمي مانشستر يونايتد السابق",
+      "summary": "أعلن المريخ السوداني تعاقده رسميا مع مدرب جديد لتولي القيادة الفنية لمدة عام قابل للتجديد، حاملا خبرات أوروبية كبيرة وسبق له العمل في الجهاز الفني لمانشستر يونايتد.",
+      "link": "https://www.aljazeera.net/sport/2027/1/1/%d9%85%d8%af%d8%b1%d8%a8-%d8%a7%d9%84%d9%85%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a-%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d9%8a%d9%88%d9%86%d8%a7%d9%8a%d8%aa%d8%af",
+      "image": "",
+      "publishedAt": "2027-01-01T07:07:08.000Z",
+      "publishedMs": 1798787228000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
+    },
+    {
+      "id": "0ad343b2b3e938",
+      "title": "سي إن إن: هكذا يسعى نتنياهو لإسقاط حكومة آيزنكوت والعودة للسلطة",
+      "summary": "كشفت شبكة \"سي إن إن\" أن بنيامين نتنياهو يعوّل على تعثر إقرار الموازنة لإسقاط حكومة غادي آيزنكوت، بالتزامن مع مساعيه لتفكيك الائتلاف الحاكم وجمع تبرعات من الخارج لتصعيد الاحتجاجات.",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%b3%d9%8a-%d8%a5%d9%86-%d8%a5%d9%86-%d8%aa%d9%83%d8%b4%d9%81-%d8%ae%d8%b7%d8%a9-%d9%86%d8%aa%d9%86%d9%8a%d8%a7%d9%87%d9%88-%d9%84%d8%a5%d8%b3%d9%82%d8%a7%d8%b7-%d8%ad%d9%83%d9%88%d9%85%d8%a9",
+      "image": "",
+      "publishedAt": "2027-01-01T07:05:59.000Z",
+      "publishedMs": 1798787159000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "08ba787bc94915",
+      "title": "رغم سريان الهدنة.. أوكرانيا تعلن مقتل 6 مدنيين بنيران روسية",
+      "summary": "أعلنت أوكرانيا مقتل 6 مدنيين وإصابة 15 آخرين في قصف روسي خلال وقف إطلاق النار. في حين قالت موسكو إنها ملتزمة بالهدنة واتهمت كييف بارتكاب انتهاكات في عدة قطاعات على خط الجبهة.",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%aa%d9%87%d9%85-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d8%a8%d9%82%d8%aa%d9%84-6-%d9%85%d8%af%d9%86%d9%8a%d9%8a%d9%86-%d8%ae%d9%84%d8%a7%d9%84",
+      "image": "",
+      "publishedAt": "2027-01-01T07:05:49.000Z",
+      "publishedMs": 1798787149000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "6fa53c7df47ac0",
+      "title": "ثوانٍ غيرت مصيره.. شاهد كيف نجا فتى من انفجار في مصر بعدما توقف لربط حذائه",
+      "summary": "نجا فتى بأعجوبة من انفجار شقة سكنية في منطقة المرج بالقاهرة، بعدما توقف لثوان لتعديل حذائه، في حين تسبب الحادث الناجم عن تسرب الغاز في إصابة 6 أشخاص وأضرار مادية طالت عدة عقارات.",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%ab%d9%88%d8%a7%d9%86-%d8%ba%d9%8a%d8%b1%d8%aa-%d9%85%d8%b5%d9%8a%d8%b1%d9%87-%d8%b4%d8%a7%d9%87%d8%af-%d9%83%d9%8a%d9%81-%d8%a3%d9%86%d9%82%d8%b0-%d8%b1%d8%a8%d8%a7%d8%b7",
+      "image": "",
+      "publishedAt": "2027-01-01T07:05:39.000Z",
+      "publishedMs": 1798787139000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
       "id": "b9edd1927e4e1f",
       "title": "كواليس خطة نتنياهو لإسقاط الحكومة الإسرائيلية التي أطاحت به للتو",
       "summary": "لا يظهر زعيم المعارضة بإسرائيل، بنيامين نتنياهو، وسط الحشود، متذرعاً بأسباب أمنية، لكن في أمسيات السبت، وبينما يحتشد عشرات الآلاف من أنصاره في تقاطع \"كابلان\" بتل أبيب",
@@ -366,6 +769,60 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
+      "id": "30427d8f584af8",
+      "title": "استشهاد الطيب حسن.. استهداف الصحفيين يفاقم التعتيم على مأساة السودان",
+      "summary": "حذر صحفيون وأكاديميون من أن استهداف الصحفيين في السودان يهدد بتغييب معاناة المدنيين وطمس توثيق الانتهاكات وإضعاف فرص المساءلة، مطالبين بتحقيق مستقل في استشهاد مصور الجزيرة الطيب حسن بالقضارف.",
+      "link": "https://www.aljazeera.net/media/2027/1/1/%d8%a7%d8%b3%d8%aa%d8%b4%d9%87%d8%a7%d8%af-%d8%a7%d9%84%d8%b7%d9%8a%d8%a8-%d8%ad%d8%b3%d9%86-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d8%a7%d9%84%d8%b5%d8%ad%d9%81%d9%8a%d9%8a%d9%86",
+      "image": "",
+      "publishedAt": "2027-01-01T07:01:08.000Z",
+      "publishedMs": 1798786868000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "إعلام"
+    },
+    {
+      "id": "d812df6f73f6cf",
+      "title": "قوات الاحتلال تعتقل فلسطينيين بينهم طفل بالضفة ومستوطنون يهاجمون منزلا",
+      "summary": "واصل الجيش الإسرائيلي اقتحام مدن وبلدات الضفة الغربية، في مطلع عام 2027، بالتزامن مع اعتداءات نفذها مستوطنون إسرائيليون مسلحون على منازل فلسطينيين.",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%aa%d8%b9%d8%aa%d9%82%d9%84-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d9%8a%d9%86-%d8%a8%d9%8a%d9%86%d9%87%d9%85-2",
+      "image": "",
+      "publishedAt": "2027-01-01T06:55:37.000Z",
+      "publishedMs": 1798786537000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "b4881f35cb007b",
+      "title": "ماذا قال زملاء مصور الجزيرة الشهيد الطيب حسن عنه؟",
+      "summary": "يوثق التقرير مسيرة مصور قناة الجزيرة الطيب حسن، الذي استشهد إثر استهداف الفندق الذي كان يقيم فيه بمدينة القضارف السودانية بطائرة مسيرة. ويبرز تفانيه في عمله، مشيدا بشهادات زملائه بمهنيته وشغفه.",
+      "link": "https://www.aljazeera.net/politics/2027/1/1/%d9%85%d8%a7%d8%b0%d8%a7-%d9%82%d8%a7%d9%84-%d8%b2%d9%85%d9%84%d8%a7%d8%a1-%d9%85%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d9%87%d9%8a%d8%af",
+      "image": "",
+      "publishedAt": "2027-01-01T06:50:40.000Z",
+      "publishedMs": 1798786240000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
       "id": "be18fabdabcde6",
       "title": "قرار تاريخي في بريطانيا.. جيل لن يشتري السجائر أبدا",
       "summary": "فرضت المملكة المتحدة حظرا دائما على بيع السجائر للأشخاص المولودين بعد عام 2008، لتصبح الدولة الثانية في العالم التي تتخذ مثل هذه الخطوة من أجل \"جيل خال من التدخين\".",
@@ -382,6 +839,25 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "76bde0a069e3b8",
+      "title": "مدرب إسباني ومواهب من أوروبا.. كيف تعيد الجزائر بناء منتخبها لكرة اليد؟",
+      "summary": "يستعد المنتخب الجزائري لكرة اليد للمشاركة في مونديال ألمانيا 2027، وسط آمال معقودة بتحقيق أداء أفضل، خاصة في ظل التغييرات التي طرأت على الجهاز الفني واختيارات اللاعبين.",
+      "link": "https://www.aljazeera.net/sport/2027/1/1/%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%8a%d8%af-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85",
+      "image": "",
+      "publishedAt": "2027-01-01T06:40:00.000Z",
+      "publishedMs": 1798785600000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
     },
     {
       "id": "8991a1770f0087",
@@ -474,6 +950,61 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
+      "id": "f22fd0a8377662",
+      "title": "حفل رأس السنة ينتهي بكارثة.. انفجار يُوقع 20 مصابا شمال باريس",
+      "summary": "قالت السلطات الفرنسية إن نحو 20 شخصا أصيبوا في انفجار وقع أثناء إشعال نار احتفالية ليلة رأس السنة في بلدة مونتاتير شمال باريس. وأكدت أن 6 أشخاص أصيبوا بجروح خطيرة، فيما تعرض 14 آخرون لإصابات طفيفة.",
+      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%ad%d9%81%d9%84-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d9%8a%d9%86%d8%aa%d9%87%d9%8a-%d8%a8%d9%83%d8%a7%d8%b1%d8%ab%d8%a9-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1",
+      "image": "",
+      "publishedAt": "2027-01-01T06:13:04.000Z",
+      "publishedMs": 1798783984000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "20e00d02baf055",
+      "title": "كيف أعادت حروب 2026 تشكيل قواعد الصراع والردع العسكري؟",
+      "summary": "يتصاعد العنف السياسي، وتعيد المسيّرات رسم موازين القوة، وتتخطى الحروب الهجينة جبهات القتال التقليدية، فماذا أظهر عام 2026 عن تغير طبيعة النزاعات المسلحة؟ وكيف تصوغ هذه التحولات ملامح حروب المستقبل؟",
+      "link": "https://www.aljazeera.net/video/2027/1/1/%d9%83%d9%8a%d9%81-%d8%a3%d8%b9%d8%a7%d8%af%d8%aa-%d8%ad%d8%b1%d9%88%d8%a8-2026-%d8%aa%d8%b4%d9%83%d9%8a%d9%84-%d9%82%d9%88%d8%a7%d8%b9%d8%af-%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d8%b9",
+      "image": "",
+      "publishedAt": "2027-01-01T06:09:00.000Z",
+      "publishedMs": 1798783740000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
+      "id": "c2780e21b52789",
+      "title": "فيديو.. طرد حارس مرمى بسبب \"سوء تفاهم\" مع الحكم",
+      "summary": "لقطة غير مألوفة قلبت حسابات مباراة في الدوري الإسكتلندي، بعدما وجد حارس مرمى نفسه خارج الملعب بقرار صادم، إثر سوء فهم بشأن كيفية استئناف اللعب.",
+      "link": "https://www.aljazeera.net/sport/2027/1/1/%d8%ad%d8%a7%d8%b1%d8%b3-%d8%af%d9%86%d8%af%d9%8a-%d8%b7%d8%b1-%d8%ad%d9%83%d9%85-%d8%a7%d8%b3%d9%83%d8%aa%d9%84%d9%86%d8%af%d8%a7",
+      "image": "",
+      "publishedAt": "2027-01-01T06:05:18.000Z",
+      "publishedMs": 1798783518000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
+    },
+    {
       "id": "843ebda79b64c0",
       "title": "بالشورت والريش الأحمر والكريستال.. هكذا ودّعت هيفاء وهبي العام 2026",
       "summary": "اختارت الفنانة اللبنانية هيفاء وهبي توديع العام 2026 بثلاث إطلالات احتفالية شاركت صورها عبر حسابها الرسمي على \"إنستغرام\"، وجمعت فيها بين القصّات الجريئة والتفاصيل اللامعة، مع حضور بارز للريش والتطريزات الكريستالية.",
@@ -550,7 +1081,7 @@
     {
       "id": "de93203c16fa4e",
       "title": "ترامب: \"لم أتخذ قراراً بشأن استئناف الضربات العسكرية ضد إيران\"",
-      "summary": "قال الرئيس الأمريكي دونالد ترامب، يوم الخميس، إنه لم يتخذ بعد قراراً بشأن استئناف الضربات العسكرية ضد إيران، وفق ما صرح في مقابلة مع موقع \"أكسيوس\" الإخباري.",
+      "summary": "قال الرئيس الأمريكي دونالد ترامب، يوم الخميس، إنه لم يتخذ بعدُ قراراً بشأن استئناف الضربات العسكرية ضد إيران، وفق ما صرح به في مقابلة مع موقع أكسيوس الإخباري.",
       "link": "https://www.bbc.com/arabic/articles/cq999p9x4m2zo",
       "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/11b9/live/8cf79a10-05a0-11f2-9a70-f18592ef8fdc.jpg",
       "publishedAt": "2027-01-01T05:16:05.000Z",
@@ -584,25 +1115,6 @@
       "rawCategory": ""
     },
     {
-      "id": "e9c3f90fd5ced5",
-      "title": "الملونات الغذائية \"الطبيعية\" قد ترفع ضغط الدم وتزيد من خطر الإصابة بأمراض القلب",
-      "summary": "كشفت دراسة حديثة عن أنّ ما يُعرف بالملونات الغذائية \"الطبيعية\"، التي يشيع استخدامها في الأطعمة فائقة المعالجة، قد يرتبط بزيادة كبيرة في خطر الإصابة بارتفاع ضغط الدم وأمراض القلب.",
-      "link": "https://arabic.cnn.com/science-and-health/article/2027/01/01/natural-food-dyes-blood-pressure-wellness",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_10,w_2500,h_1406,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/14/images/352699.jpg",
-      "publishedAt": "2027-01-01T05:11:22.000Z",
-      "publishedMs": 1798780282000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "tech",
-      "categories": [
-        "world",
-        "tech"
-      ],
-      "rawCategory": "علوم وصحة"
-    },
-    {
       "id": "87043f8fa76a11",
       "title": "برشلونة يوافق على عودة ليفاندوفسكي ليومين فقط",
       "summary": "استغل مهاجم شيكاغو فاير الأمريكي روبرت ليفاندوفسكي توقف المسابقة المحلية من أجل العودة إلى مقر ناديه السابق مطالبا باستخدام مرافق النادي.",
@@ -629,52 +1141,15 @@
       "image": "",
       "publishedAt": "2027-01-01T04:59:51.000Z",
       "publishedMs": 1798779591000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-tech",
+      "sourceName": "سكاي نيوز — تكنولوجيا",
+      "sourceShort": "سكاي تقنية",
+      "sourceColor": "#334155",
+      "category": "tech",
       "categories": [
-        "world",
         "tech"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "0057f84dad6e7c",
-      "title": "فيديو.. هبوط اضطراري لطائرة ينتهي بكارثة في الإكوادور",
-      "summary": "وثّقت كاميرات المراقبة لحظة اصطدام طائرة صغيرة بمبانٍ، بعدما تجاوزت نهاية مدرج أحد المطارات في مدينة كوينكا بالإكوادور.",
-      "link": "https://www.skynewsarabia.com/varieties/1914860-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%87%D8%A8%D9%88%D8%B7-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1%D9%8A-%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%8A%D9%86%D8%AA%D9%87%D9%8A-%D8%A8%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A7%D9%84%D8%A5%D9%83%D9%88%D8%A7%D8%AF%D9%88%D8%B1",
-      "image": "",
-      "publishedAt": "2027-01-01T04:55:22.000Z",
-      "publishedMs": 1798779322000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "5964fae022a419",
-      "title": "الملكة رانيا والأميرة رجوة وحفيدتا الملكة.. إطلالات عائلية في استقبال 2027",
-      "summary": "استقبلت العائلة الهاشمية العام الجديد بصور عائلية عكست تنسيقًا لافتًا في الإطلالات، من الفستان الأزرق بنقشة الطيور الذي اختارته الملكة رانيا مع حفيدتيها، إلى إطلالة الأميرة رجوة باللون العنابي.",
-      "link": "https://arabic.cnn.com/style/article/2027/01/01/royal-familys-new-year-looks",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354187.jpg",
-      "publishedAt": "2027-01-01T04:51:38.000Z",
-      "publishedMs": 1798779098000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "ستايل"
     },
     {
       "id": "dbb23f5213c38f",
@@ -752,42 +1227,6 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "6b4acb6445a442",
-      "title": "كالشلال.. مياه الفيضانات تتدفق على درج فندق تاريخي في كاليفورنيا",
-      "summary": "تسببت أمطار غزيرة، الأربعاء، في غمر أجزاء من فندق ومنتجع “مادونا إن” التاريخي بمدينة سان لويس أوبيسبو في ولاية كاليفورنيا الأمريكية.",
-      "link": "https://arabic.cnn.com/miscellaneous/video/2027/01/01/v207993-floodwater-stairs-madonna-inn",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354198.jpg",
-      "publishedAt": "2027-01-01T04:43:29.000Z",
-      "publishedMs": 1798778609000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "متفرقات"
-    },
-    {
-      "id": "32a1c66166d7b0",
-      "title": "مشاهد مبهرة من احتفالات لندن باستقبال العام الجديد 2027",
-      "summary": "استقبلت العاصمة البريطانية لندن العام الجديد 2027 بعرض للألعاب النارية بالقرب من ساعة بيغ بن وعجلة لندن آي.",
-      "link": "https://arabic.cnn.com/travel/video/2027/01/01/v207992-london-welcomes-2027",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354197.jpg",
-      "publishedAt": "2027-01-01T04:38:31.000Z",
-      "publishedMs": 1798778311000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياحة"
-    },
-    {
       "id": "0ce9884e96b8ac",
       "title": "وزير خارجية السودان يكتب للجزيرة: الإنكار والتحالف شبه الإمبريالي.. سعي إثيوبيا وراء هيمنة إقليمية بعيدة المنال",
       "summary": "يفند وزير الخارجية السوداني ما أورده نظيره الإثيوبي بشأن الحرب بالسودان، مستعرضا شواهد يقول إنها تكشف انتقال أديس أبابا من دعم قوات الدعم السريع للمشاركة المباشرة في الحرب، رغم خطابها الداعي للسلام.",
@@ -806,24 +1245,6 @@
       "rawCategory": "سياسة"
     },
     {
-      "id": "678c4c3a89c75c",
-      "title": "الألعاب النارية تضيء سماء باريس.. شاهد احتفالات استقبال عام 2027",
-      "summary": "شاهد العاصمة الفرنسية باريس وهي تستقبل العام الجديد 2027 بعرض مذهل للألعاب النارية.",
-      "link": "https://arabic.cnn.com/travel/video/2027/01/01/v207991-paris-rings-in-2027-nye",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_471,w_6711,h_3775,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354196.jpg",
-      "publishedAt": "2027-01-01T04:33:55.000Z",
-      "publishedMs": 1798778035000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياحة"
-    },
-    {
       "id": "ea7da663824cd9",
       "title": "إيران تعتزم استضافة اجتماع يضم 6 دول إقليمية لبحث أمن المنطقة",
       "summary": "أعلنت إيران عزمها استضافة اجتماع لوزراء خارجية 6 دول إقليمية، في الأيام المقبلة، لبحث الأمن وتعزيز الثقة والتعاون، بعد أقل من شهر على اجتماع جمع الدول نفسها في الدوحة لبحث خفض التصعيد.",
@@ -840,370 +1261,6 @@
         "world"
       ],
       "rawCategory": "أخبار"
-    },
-    {
-      "id": "1f669c05fadc67",
-      "title": "ترامب يرد على سؤال حول إرسال قوات برية إلى كوبا",
-      "summary": "رفض الرئيس دونالد ترامب، مساء الخميس، استبعاد إرسال قوات برية إلى كوبا، في الوقت الذي يسعى فيه إلى تكثيف الضغوط على القادة السياسيين في البلاد",
-      "link": "https://arabic.cnn.com/world/article/2027/01/01/trump-declines-to-rule-out-sending-troops-into-cuba",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_123,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354195.jpg",
-      "publishedAt": "2027-01-01T04:26:28.000Z",
-      "publishedMs": 1798777588000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "العالم"
-    },
-    {
-      "id": "b3da7da716d6a1",
-      "title": "وزير الخزانة الأمريكي يعلق على توزيع أموال عملات مشفرة مصادرة من إيران على جنود الجيش الأمريكي",
-      "summary": "عقّب وزير الخزانة الأمريكي، سكوت بيسنت، على إعلان القيادة المركزية بالجيش الأمريكي \"سنتكوم\" توزيع أموال عملات مشفرة صودرت من إيران خلال العام 2026 على أفراد في الجيش الأمريكي وآخرين تضرروا من هجمات إرهابية تدعمها إيران",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/iran-crypto-treasury-secretary-scott-bessent-reaction",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354194.jpg",
-      "publishedAt": "2027-01-01T04:23:46.000Z",
-      "publishedMs": 1798777426000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "e09e02fdbf1cfc",
-      "title": "عضة فأر تنتهي ببتر جزء من ساق نجم سويدي سابق",
-      "summary": "حادثة غريبة تعرض لها لاعب دولي سابق أثناء نومه في منزله، تحولت إلى أزمة صحية خطيرة، بعدما بدأت بعضة صغيرة وتطورت إلى مواجهة صعبة مع الأطباء وشركة التأمين.",
-      "link": "https://www.aljazeera.net/sport/2027/1/1/%d9%86%d8%ac%d9%85-%d8%b3%d9%88%d9%8a%d8%af%d9%8a-%d9%81%d9%82%d8%af-%d8%b3%d8%a7%d9%82%d9%87-%d8%b9%d8%b6%d8%a9-%d9%81%d8%a3%d8%b1",
-      "image": "",
-      "publishedAt": "2027-01-01T04:11:33.000Z",
-      "publishedMs": 1798776693000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
-    },
-    {
-      "id": "3723ebc75f8d75",
-      "title": "\"ضربوني بعصيّ فيها مسامير\".. جمعة عزام يروي تفاصيل تنكيل المستوطنين به",
-      "summary": "يروي شاب فلسطيني للجزيرة تفاصيل هجوم شنه نحو 50 مستوطنا على قرية المزرعة الشرقية برام الله، وكيف باغته المستوطنون وضربوه بأدوات حادة في محاولة لقتله، وسط توثيق يؤكد حماية الجيش للمستوطنين.",
-      "link": "https://www.aljazeera.net/politics/2027/1/1/%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%88%d9%86-%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%aa-%d9%87%d8%ac%d9%85%d8%a7%d8%aa",
-      "image": "",
-      "publishedAt": "2027-01-01T04:10:32.000Z",
-      "publishedMs": 1798776632000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "354db13795b411",
-      "title": "سباق التسلح الأوروبي.. إنفاق متصاعد وكلفة الاستقلال الأمني",
-      "summary": "من لاهاي إلى أنقرة، لم يعد جدل حلف شمال الأطلسي (الناتو) يقتصر على حجم الإنفاق الدفاعي الأوروبي، بل امتد إلى قدرة الأوروبيين على إنتاج دفاعهم وتمويله بأنفسهم.",
-      "link": "https://www.aljazeera.net/video/2027/1/1/%d8%b3%d8%a8%d8%a7%d9%82-%d8%a7%d9%84%d8%aa%d8%b3%d9%84%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a-%d8%a5%d9%86%d9%81%d8%a7%d9%82-%d9%85%d8%aa%d8%b5%d8%a7%d8%b9%d8%af",
-      "image": "",
-      "publishedAt": "2027-01-01T04:05:17.000Z",
-      "publishedMs": 1798776317000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "5e9d7a0576d463",
-      "title": "كيف تنظر إيران للتهديد الأمريكي بضربة وشيكة؟",
-      "summary": "يتصاعد القلق في إيران من احتمال تعرضها لهجوم أمريكي أو إسرائيلي قبل تسلّم الكونغرس الجديد مهامه، وسط تأكيد طهران رفع جاهزيتها العسكرية واستعدادها لرد قد يتجاوز حدود المنطقة.",
-      "link": "https://www.aljazeera.net/politics/2027/1/1/%d9%83%d9%8a%d9%81-%d8%aa%d9%86%d8%b8%d8%b1-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%84%d9%84%d8%aa%d9%87%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a8%d8%b6%d8%b1%d8%a8%d8%a9",
-      "image": "",
-      "publishedAt": "2027-01-01T04:03:30.000Z",
-      "publishedMs": 1798776210000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "cd39259b1c3a7c",
-      "title": "ما علاقة حاسة الشم بمرض الفصام؟",
-      "summary": "ما الذي يجمع بين صعوبة التمييز بين رائحتين والعجز عن قراءة مشاعر الآخرين؟ دراسة أمريكية ترصد علاقة تجمع بينهما وتقود الباحثين إلى تغيرات كيميائية في أدمغة المصابين بالفصام.",
-      "link": "https://www.aljazeera.net/health/2027/1/1/%d9%85%d8%a7-%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d8%ad%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d8%b4%d9%85-%d8%a8%d9%85%d8%b1%d8%b6-%d8%a7%d9%84%d9%81%d8%b5%d8%a7%d9%85",
-      "image": "",
-      "publishedAt": "2027-01-01T04:00:00.000Z",
-      "publishedMs": 1798776000000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "صحة"
-    },
-    {
-      "id": "2faa44dcae5052",
-      "title": "مع بداية العام الجديد.. مئات الآلاف يحتشدون في إسطنبول دعما لغزة",
-      "summary": "احتشد نحو 670 ألف شخص على جسر غالاطة وسط مدينة إسطنبول في أول أيام عام 2027، للتضامن مع الفلسطينيين والمطالبة بوقف حرب الإبادة الجماعية الإسرائيلية في قطاع غزة.",
-      "link": "https://www.aljazeera.net/news/2027/1/1/%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d9%81%d9%8a-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%a7%d8%b3%d8%b7%d9%86%d8%a8%d9%88%d9%84-%d8%a7%d9%84%d8%aa%d8%b1%d9%83%d9%8a%d8%a9-%d8%aa%d8%b6%d8%a7%d9%85%d9%86%d8%a7",
-      "image": "",
-      "publishedAt": "2027-01-01T03:58:45.000Z",
-      "publishedMs": 1798775925000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "93c852b200b8e2",
-      "title": "اتفاق مكة للدفاع المشترك.. خريطة جديدة لأمن الشرق الأوسط",
-      "summary": "تسارعت خطى السعودية وتركيا وباكستان لتفعيل اتفاق مكة للدفاع المشترك، بعد حرب إيران التي هزت المنظومة الأمنية التقليدية في الشرق الأوسط ودفعت نحو تنويع الضمانات العسكرية.",
-      "link": "https://www.aljazeera.net/video/2027/1/1/%d8%a7%d8%aa%d9%81%d8%a7%d9%82-%d9%85%d9%83%d8%a9-%d9%84%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d8%b4%d8%aa%d8%b1%d9%83-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9",
-      "image": "",
-      "publishedAt": "2027-01-01T03:56:01.000Z",
-      "publishedMs": 1798775761000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "d7f177a4697555",
-      "title": "ترمب يلوّح بضرب إيران.. تأهب إسرائيلي يقابله تحذير من طهران",
-      "summary": "بالتزامن مع تلويح الرئيس الأمريكي دونالد ترمب باستئناف العمليات العسكرية ورفع إسرائيل التأهب إلى درجته القصوى، تبرز إيران من جديد في واجهة الحسابات العسكرية بواشنطن وتل أبيب.",
-      "link": "https://www.aljazeera.net/video/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d9%84%d9%88%d8%ad-%d8%a8%d8%b6%d8%b1%d8%a8-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d8%a3%d9%87%d8%a8-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a",
-      "image": "",
-      "publishedAt": "2027-01-01T03:49:21.000Z",
-      "publishedMs": 1798775361000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "1d7ea93986bfeb",
-      "title": "البعثة الأممية تبحث خيارات لكسر الانسداد السياسي في ليبيا",
-      "summary": "وسط تعثر خريطة الطريق الأممية وتباين المواقف الليبية، تستمر المساعي الدولية والأممية لتوحيد المؤسسات وإنهاء الانقسام السياسي والحكومي، مع تنامي التساؤلات حول فرص تسوية سياسية تمهد للانتخابات.",
-      "link": "https://www.aljazeera.net/video/2027/1/1/%d8%a7%d9%84%d8%a8%d8%b9%d8%ab%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d9%85%d9%8a%d8%a9-%d8%aa%d8%a8%d8%ad%d8%ab-%d8%ae%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%84%d9%83%d8%b3%d8%b1",
-      "image": "",
-      "publishedAt": "2027-01-01T03:44:09.000Z",
-      "publishedMs": 1798775049000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "1f20cbd763fa0e",
-      "title": "زيلينسكي يدعو الأوكرانيين \"للفخر\" بإنجازات بلادهم العسكرية",
-      "summary": "دعا الرئيس الأوكراني فولوديمير زيلينسكي مواطني بلاده إلى الفخر بالإنجازات التي حققتها أوكرانيا خلال الحرب، بما في ذلك تطوير تقنيات الطائرات المسيرة والصواريخ الباليستية، وتنفيذ ضربات بعيدة المدى استهدفت منشآت للبنية التحتية الروسية.",
-      "link": "https://www.skynewsarabia.com/world/1914986-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%84%D9%84%D9%81%D8%AE%D8%B1-%D8%A8%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A8%D9%84%D8%A7%D8%AF%D9%87%D9%85-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
-      "image": "",
-      "publishedAt": "2027-01-01T03:39:13.000Z",
-      "publishedMs": 1798774753000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "4b21eb3139b5fd",
-      "title": "ترامب يتوقع رحيل عائلة كاسترو عن كوبا",
-      "summary": "قال الرئيس الأميركي دونالد ترامب، الخميس، إنه يتوقع رحيل عائلة كاسترو عن كوبا، بعد أيام من هجوم أميركي على الجزيرة.",
-      "link": "https://www.skynewsarabia.com/world/1914984-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D9%83%D8%A7%D8%B3%D8%AA%D8%B1%D9%88-%D9%83%D9%88%D8%A8%D8%A7",
-      "image": "",
-      "publishedAt": "2027-01-01T03:30:21.000Z",
-      "publishedMs": 1798774221000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "705403fb5ebd71",
-      "title": "كوبا: هناك إمكانية لحوار \"جاد ومسؤول\" مع الولايات المتحدة",
-      "summary": "قال نائب وزير الخارجية الكوبي كارلوس فرنانديز دي كوسيو، الخميس، إن هناك إمكانية لإجراء حوار \"منظم وجاد ومسؤول\" مع الولايات المتحدة، وذلك بعد أيام من إصدار الرئيس الأميركي دونالد ترامب أمرا بشن ضربات على الجزيرة.",
-      "link": "https://www.skynewsarabia.com/world/1914981-%D9%83%D9%88%D8%A8%D8%A7-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D8%AC%D8%A7%D8%AF-%D9%88%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
-      "image": "",
-      "publishedAt": "2027-01-01T03:25:17.000Z",
-      "publishedMs": 1798773917000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "f70bf99e9e27ba",
-      "title": "خلال احتفالات رأس السنة.. قتيل في ألمانيا و20 مصابا بفرنسا",
-      "summary": "لقي رجل حتفه في حادث متعلق بالألعاب النارية في ألمانيا، الجمعة، فيما أصيب نحو 20 شخصا في انفجار أثناء إشعال نار احتفالية في فرنسا، خلال احتفالات ليلة رأس السنة.",
-      "link": "https://www.skynewsarabia.com/world/1914979-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D8%A7%D8%AA-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%82%D8%AA%D9%8A%D9%84-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D9%8820-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7-%D8%A8%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
-      "image": "",
-      "publishedAt": "2027-01-01T03:14:18.000Z",
-      "publishedMs": 1798773258000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "2fcc1785fe5230",
-      "title": "ترمب يتوقع رحيل عائلة كاسترو عن كوبا ويلمّح لاحتمال ضربات جديدة",
-      "summary": "قال الرئيس الأمريكي دونالد ترمب إن عائلة كاسترو ستغادر كوبا، ملمحا إلى احتمال شن هجمات أمريكية جديدة على الجزيرة، في ظل تصاعد الضغوط على الحكومة الشيوعية.",
-      "link": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%b1%d8%ad%d9%8a%d9%84-%d8%b9%d8%a7%d8%a6%d9%84%d8%a9-%d9%83%d8%a7%d8%b3%d8%aa%d8%b1%d9%88-%d8%b9%d9%86-%d9%83%d9%88%d8%a8%d8%a7",
-      "image": "",
-      "publishedAt": "2027-01-01T03:13:53.000Z",
-      "publishedMs": 1798773233000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "a163625ab50630",
-      "title": "الاشتراكات الرقمية المنسية.. كيف تستعيد الأسر السيطرة على ميزانياتها؟",
-      "summary": "تتيح مراجعة الاشتراكات الرقمية مع بداية العام للأسر فرصة لخفض نفقاتها واستعادة السيطرة على ميزانياتها، في ظل تراكم رسوم الخدمات غير المستخدمة واستمرار الاقتطاعات بفعل التجديد التلقائي.",
-      "link": "https://www.aljazeera.net/ebusiness/2027/1/1/%d8%a7%d9%84%d8%a7%d8%b4%d8%aa%d8%b1%d8%a7%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d9%86%d8%b3%d9%8a%d8%a9-%d9%83%d9%8a%d9%81",
-      "image": "",
-      "publishedAt": "2027-01-01T03:09:00.000Z",
-      "publishedMs": 1798772940000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
-    },
-    {
-      "id": "b4c695ec754fd5",
-      "title": "مدرب كاراتيه باكستاني ينهال باللكمات على لاعبة.. والأخيرة تخرج عن صمتها (فيديو)",
-      "summary": "لكمات متتالية أمام الكاميرات أشعلت موجة غضب في باكستان، بعدما بدا أن اللاعبة تتلقى الضربات وسط أجواء أثارت علامات استفهام، قبل أن تخرج بتوضيح يكشف روايتها لما حدث.",
-      "link": "https://www.aljazeera.net/sport/2027/1/1/%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d9%84%d8%a7%d8%b9%d8%a8%d8%a9",
-      "image": "",
-      "publishedAt": "2027-01-01T03:06:24.000Z",
-      "publishedMs": 1798772784000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
-    },
-    {
-      "id": "583b5e8f60346f",
-      "title": "وزير أسترالي سابق يشكك في هجمات 11 سبتمبر",
-      "summary": "شكك وزير المالية الأسترالي السابق نِك مينتشن في حقيقة اصطدام طائرة بمبنى البنتاغون خلال هجمات 11 سبتمبر 2001 على الولايات المتحدة، في تصريحات أثارت انتقادات من رئيس الوزراء الأسترالي الأسبق جون هاورد.",
-      "link": "https://www.skynewsarabia.com/world/1914975-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A-%D8%B3%D8%A7%D8%A8%D9%82-%D9%8A%D8%B4%D9%83%D9%83-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-11-%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1",
-      "image": "",
-      "publishedAt": "2027-01-01T03:00:28.000Z",
-      "publishedMs": 1798772428000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "527b02a6d3c1a8",
-      "title": "ترامب: لا يوجد شيء وشيك بخصوص إيران",
-      "summary": "قال الرئيس الأميركي دونالد ترامب، الخميس، إنه \"لا يوجد شيء وشيك\" مخطط له فيما يتعلق بإيران.",
-      "link": "https://www.skynewsarabia.com/world/1914977-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%88%D8%AC%D8%AF-%D8%B4%D9%8A%D8%A1-%D9%88%D8%B4%D9%8A%D9%83-%D8%A8%D8%AE%D8%B5%D9%88%D8%B5-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-      "image": "",
-      "publishedAt": "2027-01-01T02:14:41.000Z",
-      "publishedMs": 1798769681000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "a1d078d4810229",
@@ -1906,42 +1963,6 @@
       "category": "sport",
       "categories": [
         "sport"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "e9321c56835def",
-      "title": "اتصال بين طهران والحوثيين في اليمن، وتدمير صاروخ باليستي باتجاه الرياض",
-      "summary": "تلقى قاطنون بجوار برج مجدول في الرياض رسالة تحذيرية تفيد بأن \"المنطقة تتعرض لتهديد جوي معادٍ. يرجى التزام الهدوء واتباع التعليمات الرسمية والتوجه إلى أقرب مكان آمن داخل مبنى أو غرفة داخلية بعيداً عن النوافذ\".",
-      "link": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/d56c/live/ea303ea0-04c7-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-31T11:50:19.000Z",
-      "publishedMs": 1798717819000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "668a187cb89458",
-      "title": "انتقادات فلسطينية لمنح إسرائيل مقعدا في المجلس التنفيذي لليونيسف",
-      "summary": "يثير اقتراب موعد تولّي إسرائيل عضوية المجلس التنفيذي لمنظمة الأمم المتحدة للطفولة اليونيسف موجة من الانتقادات السياسية والحقوقية والشعبية، في ظل استشهاد آلاف الأطفال جراء العدوان الإسرائيلي على قطاع غزة. ومن المقرر أن تبدأ إسرائيل عضويتها في المجلس في…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261231-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D9%84%D9%85%D9%86%D8%AD-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%85%D9%82%D8%B9%D8%AF%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A-%D9%84%D9%84%D9%8A%D9%88%D9%86%D9%8A%D8%B3%D9%81",
-      "image": "https://s.france24.com/media/display/8240cb8a-04fd-11f2-901b-b345180e84f4/w:1024/p:16x9/AR-20261231-080918-081509-CS.jpg",
-      "publishedAt": "2026-12-31T11:46:23.000Z",
-      "publishedMs": 1798717583000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -2874,24 +2895,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "defb8f8f17c0cb",
-      "title": "آخر يومين من العام.. لماذا تزداد النوبات القلبية؟",
-      "summary": "مع اقتراب نهاية العام، حذرت هيئة الخدمات الصحية الوطنية في إنجلترا (NHS) من ارتفاع حالات النوبات القلبية وتوقف القلب خلال اليومين الأخيرين من ديسمبر، داعية إلى الانتباه للأعراض المبكرة، التي قد يسهم اكتشافها في إنقاذ حياة المصابين.",
-      "link": "https://www.skynewsarabia.com/technology/1914451-%D8%A2%D8%AE%D8%B1-%D9%8A%D9%88%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B2%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%84%D8%A8%D9%8A%D8%A9",
-      "image": "",
-      "publishedAt": "2026-12-29T18:29:50.000Z",
-      "publishedMs": 1798568990000,
-      "sourceId": "skynews-tech",
-      "sourceName": "سكاي نيوز — تكنولوجيا",
-      "sourceShort": "سكاي تقنية",
-      "sourceColor": "#334155",
-      "category": "tech",
-      "categories": [
-        "tech"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "ba36a69d8de37e",
       "title": "بعد قرابة شهر على إغضابهم.. ويسلي فوفانا يطلب الصفح من جماهير تشيلسي",
       "summary": "أعرب الفرنسي ويسلي فوفانا، مدافع تشيلسي الإنجليزي، عن اعتذاره لجماهير \"البلوز\" بعد مرور قرابة شهر على إغضابهم.",
@@ -3144,24 +3147,6 @@
         "sport"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "51f612c7642bac",
-      "title": "الأهلي المصري يخطف الأضواء من كبار أوروبا",
-      "summary": "توج الأهلي المصري بجائزة أفضل ناد تاريخي مفضل لدى الجماهير، متفوقا على 15 ناديا من أبرز أندية العالم، خلال النسخة الـ17 من حفل توزيع جوائز \"غلوب سوكر\"، الذي استضافته دبي، مساء الاثنين.",
-      "link": "https://www.skynewsarabia.com/sport/1914261-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D8%A3%D8%B6%D9%88%D8%A7%D8%A1-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
-      "image": "",
-      "publishedAt": "2026-12-28T17:42:40.000Z",
-      "publishedMs": 1798479760000,
-      "sourceId": "skynews-sport",
-      "sourceName": "سكاي نيوز — رياضة",
-      "sourceShort": "سكاي رياضة",
-      "sourceColor": "#15803d",
-      "category": "sport",
-      "categories": [
-        "sport"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "a98aeca36f1682",
@@ -3526,32 +3511,14 @@
         "sport"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "4f1f643b434256",
-      "title": "لماذا نصح البنك المركزي الأوروبي مواطني منطقة اليورو بالاحتفاظ ببعض النقود في المنازل؟",
-      "summary": "دعت المشرفة في البنك المركزي الأوروبي أنيلي تومينين، الإثنين، مواطني منطقة اليورو إلى الاحتفاظ ببعض النقود في منازلهم، \"حتى يتمكنوا من ‌الاستمرار في الدفع في حال ​حدوث اضطرابات\"، في ظل تصاعد الهجمات السيبرانية مدعومة بالذكاء الاصطناعي، والتي قد تؤدي إلى…",
-      "link": "https://www.france24.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/20261222-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%8A%D9%86%D8%B5%D8%AD-%D8%A8%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D8%B8-%D8%A8%D8%A8%D8%B9%D8%B6-%D8%A7%D9%84%D9%86%D9%82%D9%88%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D9%81",
-      "image": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1024/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
-      "publishedAt": "2026-12-22T10:10:58.000Z",
-      "publishedMs": 1797934258000,
-      "sourceId": "france24-business",
-      "sourceName": "فرانس 24 — اقتصاد",
-      "sourceShort": "فرانس 24 اقتصاد",
-      "sourceColor": "#0e7490",
-      "category": "economy",
-      "categories": [
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
     }
   ],
   "categoryCounts": {
-    "all": 195,
+    "all": 193,
     "iraq": 14,
     "world": 95,
     "economy": 32,
-    "sport": 55,
+    "sport": 56,
     "tech": 34
   },
   "sources": [
@@ -3567,8 +3534,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 521,
-        "checkedAt": "2027-01-01T09:20:18.555Z",
+        "latencyMs": 750,
+        "checkedAt": "2027-01-01T10:21:02.550Z",
         "error": null
       }
     },
@@ -3584,8 +3551,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 197,
-        "checkedAt": "2027-01-01T09:20:18.267Z",
+        "latencyMs": 148,
+        "checkedAt": "2027-01-01T10:21:01.989Z",
         "error": null
       }
     },
@@ -3601,8 +3568,8 @@
       "status": {
         "ok": true,
         "count": 16,
-        "latencyMs": 344,
-        "checkedAt": "2027-01-01T09:20:18.415Z",
+        "latencyMs": 512,
+        "checkedAt": "2027-01-01T10:21:02.355Z",
         "error": null
       }
     },
@@ -3618,8 +3585,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 265,
-        "checkedAt": "2027-01-01T09:20:18.337Z",
+        "latencyMs": 435,
+        "checkedAt": "2027-01-01T10:21:02.279Z",
         "error": null
       }
     },
@@ -3635,8 +3602,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 591,
-        "checkedAt": "2027-01-01T09:20:18.663Z",
+        "latencyMs": 516,
+        "checkedAt": "2027-01-01T10:21:02.361Z",
         "error": null
       }
     },
@@ -3652,8 +3619,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 309,
-        "checkedAt": "2027-01-01T09:20:18.382Z",
+        "latencyMs": 565,
+        "checkedAt": "2027-01-01T10:21:02.411Z",
         "error": null
       }
     },
@@ -3669,8 +3636,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 675,
-        "checkedAt": "2027-01-01T09:20:18.749Z",
+        "latencyMs": 587,
+        "checkedAt": "2027-01-01T10:21:02.434Z",
         "error": null
       }
     },
@@ -3685,9 +3652,9 @@
       "builtin": true,
       "status": {
         "ok": true,
-        "count": 3,
-        "latencyMs": 570,
-        "checkedAt": "2027-01-01T09:20:18.644Z",
+        "count": 2,
+        "latencyMs": 594,
+        "checkedAt": "2027-01-01T10:21:02.441Z",
         "error": null
       }
     },
@@ -3703,8 +3670,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 627,
-        "checkedAt": "2027-01-01T09:20:18.702Z",
+        "latencyMs": 581,
+        "checkedAt": "2027-01-01T10:21:02.429Z",
         "error": null
       }
     },
@@ -3720,8 +3687,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 573,
-        "checkedAt": "2027-01-01T09:20:18.649Z",
+        "latencyMs": 593,
+        "checkedAt": "2027-01-01T10:21:02.443Z",
         "error": null
       }
     },
@@ -3737,8 +3704,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 554,
-        "checkedAt": "2027-01-01T09:20:18.631Z",
+        "latencyMs": 587,
+        "checkedAt": "2027-01-01T10:21:02.438Z",
         "error": null
       }
     },
@@ -3754,14 +3721,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 734,
-        "checkedAt": "2027-01-01T09:20:18.812Z",
+        "latencyMs": 677,
+        "checkedAt": "2027-01-01T10:21:02.528Z",
         "error": null
       }
     }
   ],
-  "totalAll": 195,
-  "lastUpdated": "2027-01-01T09:20:18.813Z",
+  "totalAll": 193,
+  "lastUpdated": "2027-01-01T10:21:02.552Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
