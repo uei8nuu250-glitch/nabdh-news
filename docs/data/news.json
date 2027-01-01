@@ -1,6 +1,133 @@
 {
   "items": [
     {
+      "id": "26a86ea3ecc088",
+      "title": "النزاهة تضبط موظفا في تربية كركوك ابتز مواطنين بوعود \"تعيين\"",
+      "summary": "بغداد اليوم - بغداد أعلنت هيئة النزاهة الاتحادية اليوم الجمعة (1 كانون الثاني 2027)، القائها القبض على موظف في المديرية العامة لتربية كركوك بتهم ابتزاز. وقالت الهيئة بحسب بيان تلقته \"بغداد اليوم\"، ان الموظف \"متهم بابتزاز مواطنين مقابل وعود بالتعيين خلافا…",
+      "link": "https://baghdadtoday.news/308519-.html",
+      "image": "",
+      "publishedAt": "2027-01-01T15:34:09.000Z",
+      "publishedMs": 1798817649000,
+      "sourceId": "baghdad-today",
+      "sourceName": "بغداد اليوم",
+      "sourceShort": "بغداد اليوم",
+      "sourceColor": "#1d4ed8",
+      "category": "iraq",
+      "categories": [
+        "iraq"
+      ],
+      "rawCategory": "محليات"
+    },
+    {
+      "id": "bf776414b1ae63",
+      "title": "بـ7 أرقام قياسية.. مهرجان الشيخ زايد يستقبل 2027",
+      "summary": "استقطبت احتفالات استقبال العام الجديد 2027 في مهرجان الشيخ زايد بمنطقة الوثبة في أبوظبي أكثر من 170 ألف زائر من مختلف الجنسيات، وشهدت تحطيم 7 أرقام قياسية عالمية في موسوعة \"غينيس\"، وسط عروض استثنائية للألعاب النارية والطائرات المسيّرة.",
+      "link": "https://www.skynewsarabia.com/varieties/1915096-%D8%A87-%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-2027",
+      "image": "",
+      "publishedAt": "2027-01-01T15:30:04.000Z",
+      "publishedMs": 1798817404000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "85b2d7d7e63823",
+      "title": "بمشاركة السعودية ومصر وقطر.. وكالة إيرانية تكشف ما سيبحثه اجتماع طهران السداسي وعلاقته بالمفاوضات مع أمريكا",
+      "summary": "أفادت وكالة أنباء \"تسنيم\" الإيرانية شبه الرسمية بأن الاجتماع السداسي المقرر عقده، الأحد، في العاصمة الإيرانية طهران، بمشاركة وزراء خارجية إيران وتركيا وباكستان والسعودية وقطر ومصر، لن يشهد طرح أي مبادرة تتعلق بالمفاوضات بين طهران وواشنطن.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/ksa-egypt-qatar-iranian-agency-tehran-six-party-meeting-us",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354228.jpg",
+      "publishedAt": "2027-01-01T15:29:43.000Z",
+      "publishedMs": 1798817383000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "616e3b18735204",
+      "title": "هجوم دموي.. أعلى حصيلة قتلى في غزة منذ تولي آيزنكوت منصبه",
+      "summary": "أعلن مسؤولون بالقطاع الصحي في غزة، الجمعة، مقتل ما لا يقل عن 18 شخصا جراء غارات وقصف إسرائيلي استهدف مناطق متفرقة في قطاع غزة، مسجلة بذلك أعلى حصيلة يومية للقتلى منذ تسلم رئيس الوزراء الإسرائيلي غادي آيزنكوت منصبه في العاشر من ديسمبر الماضي.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915102-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D9%85%D9%88%D9%8A-%D8%A3%D8%B9%D9%84%D9%89-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D9%84%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86%D8%B5%D8%A8%D9%87",
+      "image": "",
+      "publishedAt": "2027-01-01T15:29:23.000Z",
+      "publishedMs": 1798817363000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "165d6e50bcbd22",
+      "title": "لأول مرة.. \"البيشمركة\" تشارك في استعراض للجيش العراقي",
+      "summary": "أكدت قوات \"البيشمركة\"، اليوم الجمعة، أنها ستشارك في استعراض الجيش العراقي بذكرى تأسيسه.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915108-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%B4%D9%85%D8%B1%D9%83%D8%A9-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D8%A7%D8%B3%D8%AA%D8%B9%D8%B1%D8%A7%D8%B6-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A",
+      "image": "",
+      "publishedAt": "2027-01-01T15:28:11.000Z",
+      "publishedMs": 1798817291000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "iraq",
+      "categories": [
+        "world",
+        "iraq"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "c57c1de0f58dfb",
+      "title": "أوكرانيا: كييف وموسكو تتبادلان الاتهامات بخرق هدنة رأس السنة",
+      "summary": "استقبل الأوكرانيون العام الجديد في ظل هدنة مدّتها 48 ساعة، تبادلت كييف وموسكو الاتهامات بخرقها. وجاءت الهدنة بعد هجمات أدّت إلى انقطاع الكهرباء والمياه عن مئات آلاف المنازل في أوكرانيا، وتزامنت مع عملية جديدة لتبادل الأسرى. ومن المقرّر الإفراج عن 3400 أسير…",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%83%D9%8A%D9%8A%D9%81-%D9%88%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%AA%D8%AA%D8%A8%D8%A7%D8%AF%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%AE%D8%B1%D9%82-%D9%87%D8%AF%D9%86%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9",
+      "image": "https://s.france24.com/media/display/d1db349c-05dd-11f2-8e52-c96e65c7c051/w:1024/p:16x9/AR-20270101-131000-131145-CS.jpg",
+      "publishedAt": "2027-01-01T15:07:37.000Z",
+      "publishedMs": 1798816057000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "8b01b55b3b1314",
+      "title": "ترامب يدرس تجديد الضربات على إيران وطهران تستعدّ لاستضافة اجتماع إقليمي",
+      "summary": "بحث الرئيس الأمريكي دونالد ترامب مع كبار مستشاريه في مارالاغو الخيارات العسكرية تجاه إيران، بحسب \"نيويورك تايمز\" و\"أكسيوس\"، ولم يحسم قراره بعد. وأعلنت طهران استعدادها للتصدّي لأي هجوم جديد، فيما أفاد \"أكسيوس\" بأنها تعتزم استضافة اجتماع إقليمي لبحث خفض…",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF%D9%91-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A",
+      "image": "https://s.france24.com/media/display/49d5410a-05dd-11f2-92d0-c96e65c7c051/w:1024/p:16x9/AR-20270101-120610-120808-CS.jpg",
+      "publishedAt": "2027-01-01T15:03:06.000Z",
+      "publishedMs": 1798815786000,
+      "sourceId": "france24",
+      "sourceName": "فرانس 24 عربي",
+      "sourceShort": "فرانس 24",
+      "sourceColor": "#0284c7",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
       "id": "af8f18aa2bd729",
       "title": "\"سنتخذ الإجراءات اللازمة\".. الأهلي السعودي يعلّق على تصرف المدير الفني تجاه عدد من جماهيره",
       "summary": "أصدر النادي الأهلي السعودي، الجمعة، بيانًا رفض فيه تصرف المدير الفني للفريق الأول لكرة القدم، مارينو بوسيتش، تجاه عدد من جماهير النادي أثناء وصول بعثة الفريق إلى مدينة تبوك.",
@@ -76,9 +203,9 @@
     {
       "id": "027107b89dda40",
       "title": "راؤول كاسترو يتحدث إلى الشعب الكوبي بعد الضربات الأمريكية",
-      "summary": "كاسترو ورئيس كوبا يشنان حرباً كلامية على ترامب عقب الضربات الأخيرة.",
+      "summary": "كاسترو ورئيس كوبا يشنان حرباً كلامية على ترامب عقب الضربات الأخيرة ...",
       "link": "https://www.bbc.com/arabic/articles/cwg771z9g1g7o",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/b41a/live/2d3c7320-05e6-11f2-a858-81abf425c28e.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/16b4/live/9de08490-05f5-11f2-85aa-d362ceca4fc5.jpg",
       "publishedAt": "2027-01-01T14:38:25.000Z",
       "publishedMs": 1798814305000,
       "sourceId": "bbc-arabic",
@@ -165,8 +292,8 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "c607c6fbc96e83",
-      "title": "إيران تعقد اجتماعاً في طهران مع خمس دول لبحث \"التهديدات\"",
+      "id": "85316e801a2090",
+      "title": "السعودية وتركيا ومصر في اجتماع إقليمي في طهران لبحث \"التهديدات والتحديات الأمنية\"",
       "summary": "الاجتماع بين 6 دول من الإقليم، يأتي في وقت تتصاعد فيه التوترات، والمخاوف من تجدد المواجهة العسكرية بين إيران والولايات المتحدة",
       "link": "https://www.bbc.com/arabic/articles/crx227qd90xxo",
       "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/feee/live/b2710d30-05f0-11f2-a858-81abf425c28e.jpg",
@@ -668,16 +795,52 @@
       "image": "",
       "publishedAt": "2027-01-01T12:15:51.000Z",
       "publishedMs": 1798805751000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-business",
+      "sourceName": "سكاي نيوز — اقتصاد",
+      "sourceShort": "سكاي اقتصاد",
+      "sourceColor": "#0f766e",
+      "category": "economy",
       "categories": [
-        "world",
         "economy"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "9fd04a5fc2a5a5",
+      "title": "\"شبكات\" يرصد رفض جزائرية مشردة للإيواء وتصريحات مسربة لمسؤول بـ\"ميتا\"",
+      "summary": "تناولت حلقة (1 يناير/كانون الثاني 2027) من برنامج \"شبكات\" تفاعلات واسعة حول استقالة رئيس أساقفة الرباط، وقصة جزائرية مشردة، وتصريحات مسربة لمسؤول في \"ميتا\"، إضافة إلى مقترح ضريبي مثير للجدل بتايلند.",
+      "link": "https://www.aljazeera.net/video/networks/2027/1/1/%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%8a%d8%b1%d8%b5%d8%af-%d8%b1%d9%81%d8%b6-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%85%d8%b4%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a%d9%88%d8%a7%d8%a1",
+      "image": "",
+      "publishedAt": "2027-01-01T12:14:37.000Z",
+      "publishedMs": 1798805677000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "2063d348251108",
+      "title": "كابوس \"كامب نو\" يثير قلق برشلونة.. هل يطول المنفى في \"مونتجويك\"؟",
+      "summary": "يبدو أن حلم العودة السريعة إلى \"سبوتيفاي كامب نو\" بدأ يتحول إلى كابوس مالي يقض مضجع إدارة برشلونة.",
+      "link": "https://www.aljazeera.net/sport/2027/1/1/%d9%83%d8%a7%d9%85%d8%a8-%d9%86%d9%88-%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d8%b3%d9%82%d9%81-%d9%85%d9%88%d9%86%d8%aa%d8%ac%d9%88%d9%8a%d9%83",
+      "image": "",
+      "publishedAt": "2027-01-01T12:14:13.000Z",
+      "publishedMs": 1798805653000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
     },
     {
       "id": "a3749a232aa83d",
@@ -687,13 +850,12 @@
       "image": "",
       "publishedAt": "2027-01-01T12:08:07.000Z",
       "publishedMs": 1798805287000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-business",
+      "sourceName": "سكاي نيوز — اقتصاد",
+      "sourceShort": "سكاي اقتصاد",
+      "sourceColor": "#0f766e",
+      "category": "economy",
       "categories": [
-        "world",
         "economy",
         "tech"
       ],
@@ -716,6 +878,25 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "6cccda0feb3281",
+      "title": "ممنوع مدى الحياة.. بريطانيا تحظر بيع التبغ لجيل كامل",
+      "summary": "حتى عندما يبلغون السبعين، سيظل بيع السجائر لهم محظورا. بريطانيا تبدأ تطبيق قانون يستهدف إنهاء التدخين تدريجيا، فهل تنجح في صناعة جيل كامل بلا تبغ؟",
+      "link": "https://www.aljazeera.net/health/2027/1/1/%d9%85%d9%85%d9%86%d9%88%d8%b9-%d9%85%d8%af%d9%89-%d8%a7%d9%84%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%ad%d8%b8%d8%b1-%d8%a8%d9%8a%d8%b9",
+      "image": "",
+      "publishedAt": "2027-01-01T12:05:32.000Z",
+      "publishedMs": 1798805132000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "صحة"
     },
     {
       "id": "43751f76cb638d",
@@ -842,24 +1023,6 @@
         "iraq"
       ],
       "rawCategory": "عربي ودولي"
-    },
-    {
-      "id": "f7cbaa80adf49e",
-      "title": "بين التأييد والإدانة.. ضربات كوبا تقسم أميركا اللاتينية",
-      "summary": "عمقت الضربات الأميركية على كوبا الانقسامات في أميركا اللاتينية، بين حكومات مؤيدة لتحركات الرئيس الأميركي دونالد ترامب، وأخرى تندد بالهجوم وتدعو إلى احترام سيادة الجزيرة، فيما تبنت دول أخرى مواقف أكثر حذرا.",
-      "link": "https://www.skynewsarabia.com/world/1915064-%D8%A7%D9%84%D8%AA%D8%A3%D9%8A%D9%8A%D8%AF-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D9%82%D8%B3%D9%85-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A7%D9%84%D9%84%D8%A7%D8%AA%D9%8A%D9%86%D9%8A%D8%A9",
-      "image": "",
-      "publishedAt": "2027-01-01T11:35:47.000Z",
-      "publishedMs": 1798803347000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "407345ff21bf80",
@@ -1098,24 +1261,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "4dca71c77b3157",
-      "title": "قوات البيشمركة تعلن مشاركتها في استعراض الجيش العراقي",
-      "summary": "بغداد اليوم - اربيل أعلنت وزارة البيشمركة في إقليم كردستان العراق اليوم الجمعة (1 كانون الثاني 2027)، مشاركة قواتها في الاستعراض العسكري بذكرى تأسيس الجيش العراقي المقرر في السادس من الشهر الحالي. وبحسب البيان الذي تلقته \"بغداد اليوم\"، فقد اكدت الوزارة ان…",
-      "link": "https://baghdadtoday.news/308508-.html",
-      "image": "",
-      "publishedAt": "2027-01-01T11:11:33.000Z",
-      "publishedMs": 1798801893000,
-      "sourceId": "baghdad-today",
-      "sourceName": "بغداد اليوم",
-      "sourceShort": "بغداد اليوم",
-      "sourceColor": "#1d4ed8",
-      "category": "iraq",
-      "categories": [
-        "iraq"
-      ],
-      "rawCategory": "محليات"
     },
     {
       "id": "d861e0d09d8dd9",
@@ -1633,25 +1778,6 @@
       "rawCategory": "سياسة"
     },
     {
-      "id": "b21afd23e69d4a",
-      "title": "100 يوم سنويا.. ظواهر مناخية نادرة قد تصبح اعتيادية بحلول نهاية القرن",
-      "summary": "كشفت دراسة جديدة أن العديد من الدول قد تشهد بحلول عام 2100 زيادة أيام الحر الشديد الذي كان يتكرر أقل من مرة كل 5 سنوات بين عامي 1981 و2010.",
-      "link": "https://www.aljazeera.net/science/2027/1/1/100-%d9%8a%d9%88%d9%85-%d8%b3%d9%86%d9%88%d9%8a%d8%a7-%d8%b8%d9%88%d8%a7%d9%87%d8%b1-%d9%85%d9%86%d8%a7%d8%ae%d9%8a%d8%a9-%d9%86%d8%a7%d8%af%d8%b1%d8%a9-%d9%82%d8%af-%d8%aa%d8%b5%d8%a8%d8%ad",
-      "image": "",
-      "publishedAt": "2027-01-01T09:18:49.000Z",
-      "publishedMs": 1798795129000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "tech",
-      "categories": [
-        "world",
-        "tech"
-      ],
-      "rawCategory": "علوم"
-    },
-    {
       "id": "b7106e9a15ead7",
       "title": "أكثر من 6 ألوان.. ما حكاية جاكيت \"الشامي\" في أحدث ظهور له؟",
       "summary": "لفت المغني السوري عبد الرحمن فواز، المعروف باسم \"الشامي\"، الأنظار بجاكيت اختارها خلال أحدث ظهور تلفزيوني له، صُممت خصيصًا له بتوقيع المصمم اللبناني حسين بظاظا، ونسّقتها منسقة الأزياء اللبنانية جاي معشر.",
@@ -1668,42 +1794,6 @@
         "world"
       ],
       "rawCategory": "ستايل"
-    },
-    {
-      "id": "c97f28542bf928",
-      "title": "كيف خطفت 5 آلاف طائرة مسيّرة الأنظار في احتفالات هونغ كونغ بعام 2027؟",
-      "summary": "استقبلت هونغ كونغ عام 2027 بعرض ضوئي استثنائي شاركت فيه 5 آلاف طائرة مسيّرة، رسمت تشكيلات فنية مستوحاة من التراث والثقافة الصينية في سماء المدينة، وسط تفاعل واسع من الجمهور.",
-      "link": "https://www.aljazeera.net/news/2027/1/1/%d9%83%d9%8a%d9%81-%d8%ae%d8%b7%d9%81%d8%aa-5-%d8%a2%d9%84%d8%a7%d9%81-%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9-%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%86%d8%b8%d8%a7%d8%b1-%d9%81%d9%8a",
-      "image": "",
-      "publishedAt": "2027-01-01T09:09:25.000Z",
-      "publishedMs": 1798794565000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "0aaa88db2f87a2",
-      "title": "شاهد.. آخر تقرير وثقته عدسة مصور الجزيرة الطيب حسن قبل استشهاده",
-      "summary": "في آخر تقرير بعدسة مصور الجزيرة الطيب حسن قبل استشهاده في القضارف، يبرز احتدام المعارك بين الجيش السوداني وقوات الدعم السريع قرب الولاية المتاخمة لإثيوبيا، ما يهدد أمن اللاجئين الإثيوبيين في المنطقة.",
-      "link": "https://www.aljazeera.net/video/2027/1/1/%d8%b4%d8%a7%d9%87%d8%af-%d8%a2%d8%ae%d8%b1-%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d9%88%d8%ab%d9%82%d8%aa%d9%87-%d8%b9%d8%af%d8%b3%d8%a9-%d9%85%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9",
-      "image": "",
-      "publishedAt": "2027-01-01T09:04:46.000Z",
-      "publishedMs": 1798794286000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "إعلام"
     },
     {
       "id": "6d0b578818b991",
@@ -1759,24 +1849,6 @@
         "world"
       ],
       "rawCategory": "سياحة"
-    },
-    {
-      "id": "dec06abc14f0cc",
-      "title": "إيران تستضيف 6 وزراء خارجية من دول المنطقة حول الأمن القومي هذا الأسبوع",
-      "summary": "تستضيف إيران هذا الأسبوع اجتماعاً يضم وزراء خارجية 6 دول إقليمية لمناقشة الأمن القومي، وذلك وفقاً لما ذكره المتحدث باسم وزارة الخارجية الإيرانية، إسماعيل بقائي",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/iran-to-host-regional-foreign-ministers-meeting-on-national-security-this-week",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_123,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354206.jpg",
-      "publishedAt": "2027-01-01T08:28:45.000Z",
-      "publishedMs": 1798792125000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "cfd52f294e57f2",
@@ -1904,24 +1976,6 @@
         "world"
       ],
       "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "d1a0037a4552b8",
-      "title": "🔴 مباشر: ماكرون يوجه آخر خطاب له بمناسبة رأس السنة كرئيس لفرنسا",
-      "summary": "",
-      "link": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20261231-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D8%A2%D8%AE%D8%B1-%D8%AE%D8%B7%D8%A7%D8%A8-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
-      "image": "https://s.france24.com/media/display/7e1feade-0554-11f2-a790-dda51d11c6f2/w:1024/p:16x9/Macron-new-1.jpg",
-      "publishedAt": "2026-12-31T19:05:36.000Z",
-      "publishedMs": 1798743936000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "9f9fff3e87cd38",
@@ -3321,30 +3375,12 @@
         "sport"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "87ed864df1c2f6",
-      "title": "السجن بين ثماني وعشر سنوات بحق المتهمين الثلاثة الرئيسيين في قضية وفاة مارادونا",
-      "summary": "أصدرت محكمة أرجنتينية الثلاثاء حكما بالسجن بين ثماني وعشر سنوات بحق المتهمين الثلاثة الرئيسيين بالمسؤولية الجنائية عن وفاة أسطورة كرة القدم دييغو مارادونا. وأدانت المحكمة المتهمين بتهمة القتل العمد مع القبول باحتمال وقوع الوفاة، وهي تهمة تشير إلى ارتكاب…",
-      "link": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261222-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86-%D8%A8%D8%AD%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7",
-      "image": "https://s.france24.com/media/display/fd7c8688-c338-11f1-88e9-c55799ef8309/w:1024/p:16x9/5d2d735ad6b07dead043616941a18a580e54a363.jpg",
-      "publishedAt": "2026-12-22T15:46:23.000Z",
-      "publishedMs": 1797954383000,
-      "sourceId": "france24-sport",
-      "sourceName": "فرانس 24 — رياضة",
-      "sourceShort": "فرانس 24 رياضة",
-      "sourceColor": "#166534",
-      "category": "sport",
-      "categories": [
-        "sport"
-      ],
-      "rawCategory": "رياضة"
     }
   ],
   "categoryCounts": {
-    "all": 183,
-    "iraq": 15,
-    "world": 94,
+    "all": 185,
+    "iraq": 16,
+    "world": 95,
     "economy": 30,
     "sport": 56,
     "tech": 34
@@ -3362,8 +3398,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 512,
-        "checkedAt": "2027-01-01T15:00:04.303Z",
+        "latencyMs": 939,
+        "checkedAt": "2027-01-01T15:50:12.659Z",
         "error": null
       }
     },
@@ -3379,8 +3415,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 133,
-        "checkedAt": "2027-01-01T15:00:03.958Z",
+        "latencyMs": 229,
+        "checkedAt": "2027-01-01T15:50:12.268Z",
         "error": null
       }
     },
@@ -3396,8 +3432,8 @@
       "status": {
         "ok": true,
         "count": 15,
-        "latencyMs": 166,
-        "checkedAt": "2027-01-01T15:00:03.993Z",
+        "latencyMs": 316,
+        "checkedAt": "2027-01-01T15:50:12.356Z",
         "error": null
       }
     },
@@ -3413,8 +3449,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 233,
-        "checkedAt": "2027-01-01T15:00:04.061Z",
+        "latencyMs": 309,
+        "checkedAt": "2027-01-01T15:50:12.350Z",
         "error": null
       }
     },
@@ -3430,8 +3466,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 315,
-        "checkedAt": "2027-01-01T15:00:04.143Z",
+        "latencyMs": 414,
+        "checkedAt": "2027-01-01T15:50:12.455Z",
         "error": null
       }
     },
@@ -3447,8 +3483,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 391,
-        "checkedAt": "2027-01-01T15:00:04.220Z",
+        "latencyMs": 316,
+        "checkedAt": "2027-01-01T15:50:12.358Z",
         "error": null
       }
     },
@@ -3464,8 +3500,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 362,
-        "checkedAt": "2027-01-01T15:00:04.192Z",
+        "latencyMs": 533,
+        "checkedAt": "2027-01-01T15:50:12.575Z",
         "error": null
       }
     },
@@ -3481,8 +3517,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 452,
-        "checkedAt": "2027-01-01T15:00:04.282Z",
+        "latencyMs": 465,
+        "checkedAt": "2027-01-01T15:50:12.508Z",
         "error": null
       }
     },
@@ -3498,8 +3534,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 436,
-        "checkedAt": "2027-01-01T15:00:04.267Z",
+        "latencyMs": 639,
+        "checkedAt": "2027-01-01T15:50:12.682Z",
         "error": null
       }
     },
@@ -3514,9 +3550,9 @@
       "builtin": true,
       "status": {
         "ok": true,
-        "count": 8,
-        "latencyMs": 433,
-        "checkedAt": "2027-01-01T15:00:04.265Z",
+        "count": 7,
+        "latencyMs": 408,
+        "checkedAt": "2027-01-01T15:50:12.453Z",
         "error": null
       }
     },
@@ -3532,8 +3568,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 391,
-        "checkedAt": "2027-01-01T15:00:04.224Z",
+        "latencyMs": 402,
+        "checkedAt": "2027-01-01T15:50:12.447Z",
         "error": null
       }
     },
@@ -3549,14 +3585,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 430,
-        "checkedAt": "2027-01-01T15:00:04.263Z",
+        "latencyMs": 631,
+        "checkedAt": "2027-01-01T15:50:12.677Z",
         "error": null
       }
     }
   ],
-  "totalAll": 183,
-  "lastUpdated": "2027-01-01T15:00:04.304Z",
+  "totalAll": 185,
+  "lastUpdated": "2027-01-01T15:50:12.682Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
