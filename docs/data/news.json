@@ -6,8 +6,8 @@
       "summary": "أعلن الرئيس الأمريكي دونالد ترامب وإسرائيل شنّ هجوم عسكري جديد ضد إيران، فيما أكدت طهران أن قواتها المسلحة بدأت رداً عسكرياً وصفته بالساحق والحاسم.",
       "link": "https://www.bbc.co.uk/arabic/live/c60rr108y98nt",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a29a/live/50fac7c0-0641-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2027-01-02T01:34:31.998Z",
-      "publishedMs": 1798853671998,
+      "publishedAt": "2027-01-02T02:29:01.347Z",
+      "publishedMs": 1798856941347,
       "sourceId": "bbc-arabic",
       "sourceName": "BBC عربي",
       "sourceShort": "BBC عربي",
@@ -17,6 +17,150 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "cf5b513908da4b",
+      "title": "مصادر تكشف اتصالا بين محمد بن سلمان وترامب حول إيران قبل الضربات الجديدة",
+      "summary": "كشفت ثلاثة مصادر مطلعة بأن الرئيس الأمريكي دونالد ترامب وولي العهد السعودي الأمير محمد بن سلمان ناقشا ملف إيران وقضايا إقليمية أخرى خلال مكالمة هاتفية جرت بعد ظهر الجمعة",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/saudi-crown-prince-call-trump-iran-new-strikes",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_7444,h_4187,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354269.jpg",
+      "publishedAt": "2027-01-02T02:26:28.000Z",
+      "publishedMs": 1798856788000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "5cf0f0910284b9",
+      "title": "مقتل كبير المفاوضين النوويين الإيرانيين السابق وأسرته",
+      "summary": "أعلنت وسائل إعلام إيرانية صباح السبت، مقتل سعيد جليلي، كبير المفاوضين النوويين الإيرانيين السابق المستشار البارز للمرشد في الهجوم الأميركي الإسرائيلي.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915176-%D9%85%D9%82%D8%AA%D9%84-%D9%83%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%88%D8%A3%D8%B3%D8%B1%D8%AA%D9%87",
+      "image": "",
+      "publishedAt": "2027-01-02T02:14:02.000Z",
+      "publishedMs": 1798856042000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "3bed3e543010eb",
+      "title": "المرشد الأعلى الإيراني ضمن أهداف الضربات الإسرائيلية.. وتساؤلات بشأن دوره",
+      "summary": "ناقش مذيع CNN جيك تابر مع كريم سجادبور، الباحث البارز في مؤسسة كارنيغي للسلام الدولي، وضع المرشد الأعلى الإيراني مجتبى خامنئي، الذي قال سجادبور إنه لم يظهر علنًا ولم يُسمع صوته منذ 28 فبراير/ شباط 2026، عندما قُتل والده في ضربات أمريكية وإسرائيلية.",
+      "link": "https://arabic.cnn.com/middle-east/video/2027/01/02/v208052-supreme-leader-role-sadjadpour-cnni-fast",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_49,w_7920,h_4455,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354268.jpg",
+      "publishedAt": "2027-01-02T02:12:13.000Z",
+      "publishedMs": 1798855933000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "d4b5b93a2db50c",
+      "title": "السعودية تعلن اعتراض وتدمير 5 صواريخ إيرانية",
+      "summary": "أعلنت وزارة الدفاع السعودية، صباح السبت، اعتراض وتدمير 5 صواريخ بالستية أطلقت من إيران باتجاه محافظة الخرج.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915174-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-5-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "image": "",
+      "publishedAt": "2027-01-02T02:03:36.000Z",
+      "publishedMs": 1798855416000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "7f2345aca17819",
+      "title": "مجتبى خامنئي.. ماذا نعرف عن مرشد إيران الذي تشير مصادر إلى \"استهدافه\"؟",
+      "summary": "قال مصدر، لشبكة CNN، إن الجيش الإسرائيلي استهدف المرشد الإيراني، مجتبى خامنئي، خلال غارات مشتركة شنتها الولايات المتحدة وإسرائيل، السبت.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/what-we-know-about-mojtaba-khamenei-irans-leader-who-sources",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_4993,h_2808,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354267.jpg",
+      "publishedAt": "2027-01-02T01:51:18.000Z",
+      "publishedMs": 1798854678000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "4a5956171e0d87",
+      "title": "الجيش الكويتي يعلن التصدي لهجمات إيرانية",
+      "summary": "أعلن الجيش الكويتي، صباح السبت، أن الدفاعات الجوية الكويتية تتصدى لهجمات صاروخية معادية، إثر العدوان الإيراني الآثم.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915173-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "image": "",
+      "publishedAt": "2027-01-02T01:46:00.000Z",
+      "publishedMs": 1798854360000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "7e078e40352a9f",
+      "title": "لأول مرة.. الجيش الأميركي يقصف إيران بـ\"أم القنابل\"",
+      "summary": "لأول مرة منذ بدء الصراع، استخدم الجيش الأميركي القنبلة التي يطلق عليها اسم \"أم القنابل\"، في قصف موقع إيراني، مع تجدد الضربات الأميركية الإسرائيلية، السبت.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915172-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D9%82%D8%B5%D9%81-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84",
+      "image": "",
+      "publishedAt": "2027-01-02T01:34:41.000Z",
+      "publishedMs": 1798853681000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "9ea4b42e80e8ee",
+      "title": "\"سنقاتل كتفًا إلى كتف\".. أيزنكوت يعلن شن هجمات مشتركة مع أمريكا ضد إيران",
+      "summary": "أعلن رئيس الوزراء الإسرائيلي، غادي أيزنكوت عن تحرك عسكري مشترك بين إسرائيل والولايات المتحدة ضد إيران، مؤكدًا أن “واشنطن خلصت، بعد أشهر من المفاوضات، إلى أن المسار الدبلوماسي مع طهران قد استُنفد في المرحلة الراهنة“. واتهم النظام الإيراني “بتسريع جهوده…",
+      "link": "https://arabic.cnn.com/middle-east/video/2027/01/02/v208050-eisenkot-announces-joint-attacks-with-us-against-iran",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354266.jpg",
+      "publishedAt": "2027-01-02T01:34:33.000Z",
+      "publishedMs": 1798853673000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "2249a163190e6c",
@@ -452,6 +596,42 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
+      "id": "64d3a07acded07",
+      "title": "بعد استئناف الضربات على إيران.. ردود فعل دولية مطالبة بالتهدئة والديمقراطيون يتوعدون ترمب",
+      "summary": "دعت السعودية وبريطانيا إلى وقف التصعيد الجاري بين الولايات المتحدة وإيران والعودة إلى المسار الدبلوماسي، في حين انتقد أعضاء ديمقراطيون في مجلس الشيوخ الأمريكي استئناف الهجمات على إيران.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a8%d8%b9%d8%af-%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%a7%d9%84%d8%b6%d8%b1%d8%a8%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%b1%d8%af%d9%88%d8%af-%d9%81%d8%b9%d9%84",
+      "image": "",
+      "publishedAt": "2027-01-01T23:09:11.000Z",
+      "publishedMs": 1798844951000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "3bb1a4c2c9dcde",
+      "title": "أنباء عن محاولة اغتيال مجتبى خامنئي.. ماذا نعرف حتى الآن؟",
+      "summary": "تتصاعد التساؤلات بشأن مصير المرشد الإيراني مجتبى خامنئي، بعدما ذكرت تقارير أمريكية وإسرائيلية أنه كان المستهدف بالقصف على مدينة مشهد في بداية الضربات الحالية على إيران.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a3%d9%86%d8%a8%d8%a7%d8%a1-%d8%b9%d9%86-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a9-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d9%85%d8%ac%d8%aa%d8%a8%d9%89-%d8%ae%d8%a7%d9%85%d9%86%d8%a6%d9%8a",
+      "image": "",
+      "publishedAt": "2027-01-01T23:06:33.000Z",
+      "publishedMs": 1798844793000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
       "id": "bd1d6db5771a24",
       "title": "الولايات المتحدة وإسرائيل تستأنفان ضرباتهما على إيران (إعلام أمريكي)",
       "summary": "",
@@ -468,6 +648,24 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "6242949ecc9fb8",
+      "title": "لماذا استأنف ترمب الحرب على إيران الآن؟",
+      "summary": "عاد ترمب إلى الحرب على إيران في هجوم قال إنه غير مسبوق، وجاء القرار قبل يومين من تسلُّم الديمقراطيين للكونغرس، وفي وقت كانت فيه دول المنطقة تستعد لاجتماع في طهران.",
+      "link": "https://www.aljazeera.net/politics/2027/1/2/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a7%d8%b3%d8%aa%d8%a3%d9%86%d9%81-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86",
+      "image": "",
+      "publishedAt": "2027-01-01T22:54:25.000Z",
+      "publishedMs": 1798844065000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياسة"
     },
     {
       "id": "63284634c85367",
@@ -488,6 +686,24 @@
         "tech"
       ],
       "rawCategory": "رياضة"
+    },
+    {
+      "id": "98db2797b4b9d0",
+      "title": "حديث عن استخدام \"أم القنابل\".. ما دلالات الضربة الأمريكية الإسرائيلية على إيران؟",
+      "summary": "عكست الضربات الأمريكية الإسرائيلية على إيران سيطرة جوية كاملة وسعيا واضحا لتنفيذ عمليات اغتيال واسعة لقطع الاتصال بين القيادتين السياسية والعسكرية، كما يقول الخبير العسكري العقيد نضال أبو زيد.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%ad%d8%af%d9%8a%d8%ab-%d8%b9%d9%86-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d8%a7%d9%85-%d8%a3%d9%85-%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a8%d9%84-%d9%85%d8%a7-%d8%af%d9%84%d8%a7%d9%84%d8%a7%d8%aa",
+      "image": "",
+      "publishedAt": "2027-01-01T22:46:10.000Z",
+      "publishedMs": 1798843570000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
     },
     {
       "id": "a5b51bd21710da",
@@ -542,6 +758,42 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "4f68ccd91c2533",
+      "title": "ما الذي نعرفه حتى الآن عن الهجوم الأمريكي الإسرائيلي على إيران؟",
+      "summary": "استأنفت واشنطن وتل أبيب هجماتهما على إيران التي أعلنت بدء الرد، وسط تهديدات أمريكية بتدمير منشآت الطاقة الإيرانية، وإغلاق مجالات جوية بالمنطقة، وتحركات ديمقراطية في الكونغرس لإنهاء الحرب.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%86%d8%b9%d8%b1%d9%81%d9%87-%d8%ad%d8%aa%d9%89-%d8%a7%d9%84%d8%a2%d9%86-%d8%b9%d9%86-%d8%a7%d9%84%d9%87%d8%ac%d9%88%d9%85",
+      "image": "",
+      "publishedAt": "2027-01-01T22:32:47.000Z",
+      "publishedMs": 1798842767000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "0ba38c9a90c77b",
+      "title": "إعلام أمريكي: واشنطن تلقي \"أم القنابل\" على إيران لأول مرة",
+      "summary": "نقلت شبكة \"سي إن إن\" الأمريكية عن مصدر وصفته بالمطلع أن الولايات المتحدة ألقت \"أم القنابل\" على إيران للمرة الأولى منذ بدء الصراع.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d9%84%d9%82%d9%8a-%d8%a3%d9%85-%d8%a7%d9%84%d9%82%d9%86%d8%a7%d8%a8%d9%84",
+      "image": "",
+      "publishedAt": "2027-01-01T22:31:46.000Z",
+      "publishedMs": 1798842706000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
     },
     {
       "id": "833abdff0a94db",
@@ -691,9 +943,9 @@
       "rawCategory": "اقتصاد"
     },
     {
-      "id": "5968a293f25065",
-      "title": "أنباء عن استهداف المرشد وقائد الحرس الثوري.. ما الأهداف التي قصفتها أمريكا وإسرائيل في إيران؟",
-      "summary": "أطلقت الولايات المتحدة وإسرائيل هجوما مشتركا واسعا على إيران، ليل الجمعة، حيث دوّت الانفجارات في طهران ومدن عدة وسط أنباء عن استهداف المرشد الإيراني مجتبى خامنئي.",
+      "id": "318bb21b47daca",
+      "title": "مشهد كانت البداية.. ما الأهداف التي قصفتها أمريكا وإسرائيل في إيران؟",
+      "summary": "أطلقت الولايات المتحدة وإسرائيل هجوما مشتركا واسعا على إيران ليل الجمعة/السبت، حيث دوّت الانفجارات في طهران ومدن عدة وسط أنباء عن استهداف المرشد الإيراني مجتبى خامنئي.",
       "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a3%d9%86%d8%a8%d8%a7%d8%a1-%d8%b9%d9%86-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a9-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d8%b1%d8%b4%d8%af-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a",
       "image": "",
       "publishedAt": "2027-01-01T21:32:20.000Z",
@@ -975,13 +1227,12 @@
       "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_11,w_5644,h_3175,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354236.jpg",
       "publishedAt": "2027-01-01T19:30:38.000Z",
       "publishedMs": 1798831838000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
+      "sourceId": "cnn-sport",
+      "sourceName": "CNN — رياضة",
+      "sourceShort": "CNN رياضة",
+      "sourceColor": "#4d7c0f",
       "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": "رياضة"
@@ -1060,42 +1311,6 @@
       "rawCategory": ""
     },
     {
-      "id": "9fd8600985d6a1",
-      "title": "انفجارات ضخمة في تل أبيب والقدس وهجمات على مدن إيرانية",
-      "summary": "بدأت الولايات المتحدة وإسرائيل هجوما عسكريا مشتركا على أهداف في إيران، وسط دويّ انفجارات في عدد من المدن الإيرانية، وإطلاق صفارات الإنذار في أنحاء إسرائيل.",
-      "link": "https://www.aljazeera.net/news/2027/1/2/%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d9%81%d8%a7%d8%b1%d8%b3-%d8%af%d9%88%d9%8a-3-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%b4%d9%87%d8%af-%d8%b4%d9%85%d8%a7%d9%84-2",
-      "image": "",
-      "publishedAt": "2027-01-01T19:19:11.000Z",
-      "publishedMs": 1798831151000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "5c7c93bcc3ebd3",
-      "title": "أُبرم بوساطة قطرية.. الاتحاد الأفريقي يرحب باتفاق الهدنة في الكونغو الديمقراطية",
-      "summary": "رحبت مفوضية الاتحاد الأفريقي باتفاق الهدنة الذي تم التوصل إليه لوقف النزاع لمدة شهر في شرقي الكونغو الديمقراطية، بعد وساطة قادتها دولة قطر.",
-      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a-%d9%8a%d8%b1%d8%ad%d8%a8-%d8%a8%d8%a7%d8%aa%d9%81%d8%a7%d9%82-%d8%a7%d9%84%d9%87%d8%af%d9%86%d8%a9",
-      "image": "",
-      "publishedAt": "2027-01-01T19:12:30.000Z",
-      "publishedMs": 1798830750000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
       "id": "1d0514a1804660",
       "title": "الانهيارات الثلجية تخلف 72 قتيلا على الأقل في كشمير الهندية",
       "summary": "خلّفت الانهيارات الثلجية في الجزء الخاضع للسيطرة الهندية من كشمير عشرات القتلى، في حصيلة مرشحة للارتفاع مع استمرار البحث عن مفقودين، بعدما شهد الإقليم الواقع في جبال الهيملايا عاصفة شتوية استثنائية، تخللتها تساقطات كثيفة للثلوج وأمطار غزيرة أعاقت جهود الإنقاذ.",
@@ -1112,24 +1327,6 @@
         "world"
       ],
       "rawCategory": "آسيا"
-    },
-    {
-      "id": "5109bbba86b99b",
-      "title": "سفارة بريطانيا تسحب موظفيها من طهران وتكشف السبب",
-      "summary": "قالت وزارة الخارجية البريطانية، الجمعة، إن السفارة البريطانية في طهران سحبت موظفيها الدبلوماسيين مؤقتًا، مشيرة إلى \"الوضع الأمني\" المستمر، لكنها تواصل العمل عن بُعد.",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/british-embassy-withdraws-staff-tehran-security-situation",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_658,w_8185,h_4604,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354235.jpg",
-      "publishedAt": "2027-01-01T18:55:03.000Z",
-      "publishedMs": 1798829703000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "15132f156ff0df",
@@ -1158,13 +1355,12 @@
       "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354234.jpg",
       "publishedAt": "2027-01-01T18:40:42.000Z",
       "publishedMs": 1798828842000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
+      "sourceId": "cnn-sport",
+      "sourceName": "CNN — رياضة",
+      "sourceShort": "CNN رياضة",
+      "sourceColor": "#4d7c0f",
       "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": "رياضة"
@@ -1188,97 +1384,6 @@
       "rawCategory": ""
     },
     {
-      "id": "d21c0f5e48da48",
-      "title": "أجندة مهرجانات 2027.. السينما تستعيد ماضيها وتحاكم مستقبلها",
-      "summary": "وبين الاحتفاء بمئوية فيلم \"متروبوليس\"، واحتفال مهرجان كان بدورته الثمانين، واحتفال مهرجان الجونة بمرور عقد على تأسيسه، نستعرض هنا أبرز ما ينتظر جمهور السينما في عدد من أهم المهرجانات العربية والعالمية",
-      "link": "https://www.aljazeera.net/arts/2027/1/2/%d8%a3%d8%ac%d9%86%d8%af%d8%a9-%d9%85%d9%87%d8%b1%d8%ac%d8%a7%d9%86%d8%a7%d8%aa-2027-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d8%af",
-      "image": "",
-      "publishedAt": "2027-01-01T18:37:36.000Z",
-      "publishedMs": 1798828656000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "فن"
-    },
-    {
-      "id": "20d4cc6d096210",
-      "title": "إيفرتون يستعد لكسر الشرط الجزائي في عقد مهاجم منتخب إسبانيا",
-      "summary": "يتحرك إيفرتون للتعاقد مع الدولي الإسباني روبرتو فرنانديز مقابل 35 مليون يورو (نحو 38 مليون دولار)، بعد تألقه اللافت بقميص إسبانيول هذا الموسم.",
-      "link": "https://www.aljazeera.net/sport/2027/1/2/%d8%a5%d9%8a%d9%81%d8%b1%d8%aa%d9%88%d9%86-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d9%83%d8%b3%d8%b1-%d8%a7%d9%84%d8%b4%d8%b1%d8%b7-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d9%8a-%d9%81%d9%8a",
-      "image": "",
-      "publishedAt": "2027-01-01T18:30:00.000Z",
-      "publishedMs": 1798828200000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
-    },
-    {
-      "id": "2c46df4fb2d2e0",
-      "title": "على نهج \"داعش والقاعدة\".. الجيش اليمني يتهم الحوثي بقصف المصلين في تعز",
-      "summary": "ندد الجيش اليمني التابع للحكومة المعترف بها دوليا في بيان، الجمعة، بقصف جماعة الحوثي الذي استهدف المصلين في أحد مساجد محافظة تعز المحاصرة، مما أسفر عن سقوط عشرات القتلى والجرحى.",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/01/yemeni-army-accuses-the-houthis-of-shelling-worshippers-in-taiz",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/01/images/354232.jpg",
-      "publishedAt": "2027-01-01T18:23:37.000Z",
-      "publishedMs": 1798827817000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "52e7f39a52d399",
-      "title": "كاتب بريطاني: ترمب أخطر من أي وقت مضى ولا يمكن الاكتفاء بانتظار نهاية رئاسته",
-      "summary": "مع تراجع نفوذ ترمب داخليا، تتزايد مخاوف من أن تصبح مغامراته الخارجية أكثر خطورة، بينما تواجه الحكومات الغربية اختبارا صعبا بين مسايرته ومواجهة انتهاكاته للقانون الدولي.",
-      "link": "https://www.aljazeera.net/politics/2027/1/2/%d9%83%d8%a7%d8%aa%d8%a8-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a3%d8%ae%d8%b7%d8%b1-%d9%85%d9%86-%d8%a3%d9%8a-%d9%88%d9%82%d8%aa-%d9%85%d8%b6%d9%89",
-      "image": "",
-      "publishedAt": "2027-01-01T18:22:25.000Z",
-      "publishedMs": 1798827745000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "779e65cefd53a4",
-      "title": "انفجار يهز مدينة نوى بريف درعا وأنباء عن تصدي الاحتلال لمسيّرة مجهولة",
-      "summary": "هز انفجار قوي مدينة نوى بريف درعا الغربي تزامنا مع تحليق لطائرات الاحتلال فوق المحافظة. وقالت قناة \"الإخبارية\" السورية إن الانفجار ناجم عن تصدي الاحتلال لطائرة مسيّرة.",
-      "link": "https://www.aljazeera.net/news/2027/1/2/%d9%88%d8%b3%d8%a7%d8%a6%d9%84-%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%b3%d9%88%d8%b1%d9%8a%d8%a9-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%8a%d9%87%d8%b2-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d9%86%d9%88%d9%89",
-      "image": "",
-      "publishedAt": "2027-01-01T18:21:45.000Z",
-      "publishedMs": 1798827705000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
       "id": "6dca3f5b4382ed",
       "title": "الجيش اللبناني يتحدث عن إصابات بين صفوفه في احتجاجات لمناصرين لحزب الله",
       "summary": "تتعرّض السلطات اللبنانية لضغوط متزايدة لتنفيذ قراراتها المتعلقة بنزع سلاح حزب الله الذي يرفض هذه الخطوة.",
@@ -1290,24 +1395,6 @@
       "sourceName": "BBC عربي",
       "sourceShort": "BBC عربي",
       "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "91fbf68b2145fe",
-      "title": "انهيارات ثلجية في كشمير تخلف عشرات القتلى والمفقودين",
-      "summary": "ارتفعت حصيلة ضحايا الانهيارات الثلجية في الجزء الخاضع لسيطرة الهند من كشمير إلى 72 قتيلا، وفق ما أعلنت الشرطة الجمعة، في حين يواصل عناصر الإنقاذ البحث عن 10 أشخاص آخرين على الأقل لا يزالون في عداد المفقودين.",
-      "link": "https://www.skynewsarabia.com/world/1915132-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AB%D9%84%D8%AC%D9%8A%D8%A9-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%AA%D8%AE%D9%84%D9%81-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86",
-      "image": "",
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "publishedMs": 1798827000000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
       "category": "world",
       "categories": [
         "world"
@@ -1340,13 +1427,12 @@
       "image": "",
       "publishedAt": "2027-01-01T17:59:59.000Z",
       "publishedMs": 1798826399000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-sport",
+      "sourceName": "سكاي نيوز — رياضة",
+      "sourceShort": "سكاي رياضة",
+      "sourceColor": "#15803d",
+      "category": "sport",
       "categories": [
-        "world",
         "sport"
       ],
       "rawCategory": ""
@@ -1406,24 +1492,6 @@
       "rawCategory": "عربي ودولي"
     },
     {
-      "id": "37bbfd88d13e77",
-      "title": "آبي أحمد ينتقد \"الحرمان\" من البحر الأحمر ويفتح صفحة مع العرب",
-      "summary": "قال رئيس الوزراء الإثيوبي، آبي أحمد علي، إن بلاده مستعدة لفتح آفاق أرحب للتعاون مع العالم العربي في مجالات الاقتصاد والاستثمار والتجارة والطاقة والأمن الغذائي.",
-      "link": "https://www.skynewsarabia.com/world/1915131-%D8%A2%D8%A8%D9%8A-%D8%A3%D8%AD%D9%85%D8%AF-%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D9%88%D9%8A%D9%81%D8%AA%D8%AD-%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8",
-      "image": "",
-      "publishedAt": "2027-01-01T17:43:52.000Z",
-      "publishedMs": 1798825432000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "ded524388ffe41",
       "title": "سويسرا: عائلات الضحايا والناجون يحيون الذكرى الأولى لحريق كران مونتانا",
       "summary": "بعد عام على حريق الملهى الليلي في منتجع كران مونتانا السويسري، تجمّعت عائلات الضحايا والناجون لإحياء ذكرى 41 شخصًا قضوا في الحريق الذي أصاب أيضًا 115 آخرين، بحسب التقرير. وقرعت أجراس المنتجع في توقيت اندلاع الحريق، فيما تواصل السلطات السويسرية التحقيق…",
@@ -1476,24 +1544,6 @@
         "iraq"
       ],
       "rawCategory": "أمن"
-    },
-    {
-      "id": "94cf21bf16115c",
-      "title": "آيزنكوت يرسم ملامح 2027.. ماذا سيتغير في إسرائيل؟",
-      "summary": "دعا رئيس الوزراء الإسرائيلي غادي آيزنكوت، الجمعة، الإسرائيليين إلى تجاهل ما وصفه بـ\"الأكاذيب الخبيثة\" التي يجري ترويجها بشأن قرارات سياسية مختلفة، تتراوح بين انسحابات الجيش الإسرائيلي وتغييرات في الائتلاف الحكومي.",
-      "link": "https://www.skynewsarabia.com/world/1915117-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B1%D8%B3%D9%85-%D9%85%D9%84%D8%A7%D9%85%D8%AD-2027-%D8%B3%D9%8A%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-      "image": "",
-      "publishedAt": "2027-01-01T17:04:03.000Z",
-      "publishedMs": 1798823043000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "803a1696b20631",
@@ -3387,11 +3437,11 @@
     }
   ],
   "categoryCounts": {
-    "all": 186,
+    "all": 189,
     "iraq": 16,
     "world": 94,
     "economy": 26,
-    "sport": 55,
+    "sport": 54,
     "tech": 32
   },
   "sources": [
@@ -3407,8 +3457,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 743,
-        "checkedAt": "2027-01-02T01:34:32.441Z",
+        "latencyMs": 443,
+        "checkedAt": "2027-01-02T02:29:01.525Z",
         "error": null
       }
     },
@@ -3424,8 +3474,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 155,
-        "checkedAt": "2027-01-02T01:34:31.898Z",
+        "latencyMs": 87,
+        "checkedAt": "2027-01-02T02:29:01.252Z",
         "error": null
       }
     },
@@ -3441,8 +3491,8 @@
       "status": {
         "ok": true,
         "count": 15,
-        "latencyMs": 257,
-        "checkedAt": "2027-01-02T01:34:32.001Z",
+        "latencyMs": 183,
+        "checkedAt": "2027-01-02T02:29:01.349Z",
         "error": null
       }
     },
@@ -3458,8 +3508,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 313,
-        "checkedAt": "2027-01-02T01:34:32.059Z",
+        "latencyMs": 90,
+        "checkedAt": "2027-01-02T02:29:01.257Z",
         "error": null
       }
     },
@@ -3475,8 +3525,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 423,
-        "checkedAt": "2027-01-02T01:34:32.170Z",
+        "latencyMs": 93,
+        "checkedAt": "2027-01-02T02:29:01.261Z",
         "error": null
       }
     },
@@ -3492,8 +3542,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 366,
-        "checkedAt": "2027-01-02T01:34:32.114Z",
+        "latencyMs": 98,
+        "checkedAt": "2027-01-02T02:29:01.267Z",
         "error": null
       }
     },
@@ -3509,8 +3559,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 434,
-        "checkedAt": "2027-01-02T01:34:32.183Z",
+        "latencyMs": 96,
+        "checkedAt": "2027-01-02T02:29:01.265Z",
         "error": null
       }
     },
@@ -3526,8 +3576,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 430,
-        "checkedAt": "2027-01-02T01:34:32.179Z",
+        "latencyMs": 93,
+        "checkedAt": "2027-01-02T02:29:01.263Z",
         "error": null
       }
     },
@@ -3543,8 +3593,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 707,
-        "checkedAt": "2027-01-02T01:34:32.457Z",
+        "latencyMs": 145,
+        "checkedAt": "2027-01-02T02:29:01.316Z",
         "error": null
       }
     },
@@ -3560,8 +3610,8 @@
       "status": {
         "ok": true,
         "count": 7,
-        "latencyMs": 415,
-        "checkedAt": "2027-01-02T01:34:32.167Z",
+        "latencyMs": 104,
+        "checkedAt": "2027-01-02T02:29:01.276Z",
         "error": null
       }
     },
@@ -3577,8 +3627,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 409,
-        "checkedAt": "2027-01-02T01:34:32.162Z",
+        "latencyMs": 96,
+        "checkedAt": "2027-01-02T02:29:01.269Z",
         "error": null
       }
     },
@@ -3594,14 +3644,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 506,
-        "checkedAt": "2027-01-02T01:34:32.259Z",
+        "latencyMs": 164,
+        "checkedAt": "2027-01-02T02:29:01.337Z",
         "error": null
       }
     }
   ],
-  "totalAll": 186,
-  "lastUpdated": "2027-01-02T01:34:32.458Z",
+  "totalAll": 189,
+  "lastUpdated": "2027-01-02T02:29:01.525Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
