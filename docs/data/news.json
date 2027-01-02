@@ -6,8 +6,8 @@
       "summary": "أعلن الرئيس الأمريكي دونالد ترامب وإسرائيل شنّ هجوم عسكري جديد ضد إيران، فيما أكدت طهران أن قواتها المسلحة بدأت رداً عسكرياً وصفته بالساحق والحاسم.",
       "link": "https://www.bbc.co.uk/arabic/live/c60rr108y98nt",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aff6/live/bd41f570-0655-11f2-a4f6-c92f915834ad.jpg",
-      "publishedAt": "2027-01-02T03:18:05.583Z",
-      "publishedMs": 1798859885583,
+      "publishedAt": "2027-01-02T04:19:44.427Z",
+      "publishedMs": 1798863584427,
       "sourceId": "bbc-arabic",
       "sourceName": "BBC عربي",
       "sourceShort": "BBC عربي",
@@ -19,11 +19,173 @@
       "rawCategory": ""
     },
     {
+      "id": "e33bdbd07927d4",
+      "title": "ما هي \"أم القنابل\"؟",
+      "summary": "نقلت شبكة \"سي إن إن\" عن مصادر مطلعة قولها إن الجيش يدرس الاستخدام المحتمل لقنبلة \"جي بي يو-43/بي\" والمعروفة باسم \"أم القنابل\" ضد البنية التحتية للطاقة والمواقع النووية الإيرانية.",
+      "link": "https://www.bbc.com/arabic/articles/c6ly0gdxd5jlo",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/1649/live/7ce8c290-0661-11f2-85c0-1b240d488de3.jpg",
+      "publishedAt": "2027-01-02T04:10:35.000Z",
+      "publishedMs": 1798863035000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "d36d9d5fb97352",
+      "title": "\"أزمة\" مخزونات الأسلحة الأمريكية.. ماذا نعرف عنها بعد ضرب إيران مجدداً؟",
+      "summary": "تسلط الضربات الأمريكية-الإسرائيلية الجديدة ضد إيران الضوء مجدداً على ما وصفه البعض بأنه أزمة في مخزونات بعض الأسلحة اللازمة للدفاع ضد أي هجمات انتقامية إيرانية.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/some-us-weapons-stocks-dangerously-low-from-earlier-iran-combat",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354286.jpg",
+      "publishedAt": "2027-01-02T03:55:24.000Z",
+      "publishedMs": 1798862124000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "f65bfac6271f9c",
+      "title": "البحرين تعلن التصدي لاعتداءات جوية إيرانية",
+      "summary": "أعلنت القيادة العامة لقوة دفاع البحرين أن منظومات الدفاع الجوية تصدت واعترضت ودمرت عددا من الاعتداءات الجوية الإيرانية الغادرة، السبت.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915185-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "image": "",
+      "publishedAt": "2027-01-02T03:49:24.000Z",
+      "publishedMs": 1798861764000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "e41bfb0f17546a",
+      "title": "أمريكا وإسرائيل تشنان ضربات جديدة على إيران.. ماذا نعرف عن العملية؟",
+      "summary": "شنت الولايات المتحدة وإسرائيل ضربات عسكرية جديدة على إيران، أكدها الرئيس دونالد ترامب، الذي اتهم طهران بالتخطيط لاغتيال قادة أمريكيين واستخدام أسلحة كيميائية، دون تقديم أدلة.",
+      "link": "https://arabic.cnn.com/middle-east/video/2027/01/02/v208060-us-resumes-strikes-on-iran-pkg",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354284.jpg",
+      "publishedAt": "2027-01-02T03:46:14.000Z",
+      "publishedMs": 1798861574000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "0c1e82e52d21d5",
+      "title": "\"أم القنابل\".. ما هي قنبلة GBU-43 المستخدمة ضد إيران؟",
+      "summary": "استخدمت الولايات المتحدة قنبلة GBU-43، المعروفة باسم \"أم القنابل\"، في الجولة الجديدة من الضربات العسكرية ضد إيران، لتعيد إلى ساحة العمليات واحدا من أقوى الأسلحة التقليدية غير النووية في الترسانة الأميركية.",
+      "link": "https://www.skynewsarabia.com/world/1915184-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D9%87%D9%8A-%D9%82%D9%86%D8%A8%D9%84%D8%A9-gbu-43-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "image": "",
+      "publishedAt": "2027-01-02T03:44:41.000Z",
+      "publishedMs": 1798861481000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "8daa58ad7f472a",
+      "title": "أي دول الجوار حاولت إيران استهدافها فجر السبت مع تجدد الضربات الأمريكية الإسرائيلية؟",
+      "summary": "أفاد حلفاء الولايات المتحدة في الشرق الأوسط بتصديهم لهجمات جوية في وقت مبكر من صباح السبت، وذلك عقب شن الولايات المتحدة وإسرائيل ضربات جديدة ضد إيران",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/irans-neighboring-us-allies-respond-to-aerial-attacks",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_355,w_3954,h_2224,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354280.jpg",
+      "publishedAt": "2027-01-02T03:41:58.000Z",
+      "publishedMs": 1798861318000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "3636e1c1b78724",
+      "title": "\"أمريكا استهدفت اجتماعاً ضم مرشد إيران\".. ترامب يكشف التفاصيل",
+      "summary": "أعلن الرئيس الأمريكي دونالد ترامب، السبت،أن الولايات المتحدة شنت ضربة استهدفت موقعاً كان يجتمع فيه مسؤولون إيرانيون رفيعو المستوى، بمن فيهم المرشد مجتبى خامنئي وقائد \"الحرس الثوري\" الإيراني.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/trump-says-us-struck-meeting-that-included-supreme-leader-khamenei",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_7074,h_3979,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354283.jpg",
+      "publishedAt": "2027-01-02T03:40:02.000Z",
+      "publishedMs": 1798861202000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "ed7eaff0f1f069",
+      "title": "إيران تعلن تعرض منشأة فوردو النووية لهجوم أميركي إسرائيلي",
+      "summary": "تعرضت منشأة ‌فوردو النووية الإيرانية لهجوم أميركي إسرائيلي، السبت، حسبما أعلنت منظمة ‌الطاقة الذرية الإيرانية.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915183-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85%D9%86%D8%B4%D8%A3%D8%A9-%D9%81%D9%88%D8%B1%D8%AF%D9%88-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "image": "",
+      "publishedAt": "2027-01-02T03:24:03.000Z",
+      "publishedMs": 1798860243000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "00c0b06544f4df",
+      "title": "فيديو لحظة إسقاط \"أم القنابل\" الأمريكية على جزيرة إيرانية",
+      "summary": "قالت القيادة المركزية الأمريكية (سنتكوم) إن الجيش الأمريكي أسقط ما يُعرف بـ \"أم القنابل\" على جزيرة إيرانية، وذلك خلال الساعة الأولى من الضربات التي تجددت الليلة ضد إيران.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/us-dropped-mother-of-all-bombs-on-iranian-island-centcom-says",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354279.jpg",
+      "publishedAt": "2027-01-02T03:22:24.000Z",
+      "publishedMs": 1798860144000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
       "id": "caa84ecd9b53ce",
       "title": "تحديث مباشر.. ضربات جديدة تهز إيران وطهران تبدأ ردها بالمنطقة",
       "summary": "أعلن الرئيس الأمريكي دونالد ترامب، السبت، أن بلاده شنت هجوماً على إيران، مستخدمةً مجموعة من الصواريخ والطائرات المقاتلة والمسيرات، في حين أعلنت طهران أنها تقوم بالرد",
       "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/iran-strikes-update-video-photos",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354278.jpg",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354288.jpg",
       "publishedAt": "2027-01-02T03:13:42.000Z",
       "publishedMs": 1798859622000,
       "sourceId": "cnn-arabic",
@@ -434,6 +596,79 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
+      "id": "a88f5e60f32b01",
+      "title": "كوبا في مرمى ترمب.. عودة سياسة الهيمنة الأمريكية وتهديد بإشعال صراع عالمي",
+      "summary": "بينما أحيت الضربات الأمريكية آمال بعض الكوبيين في ميامي بإسقاط النظام الشيوعي، تصاعدت المخاوف من أن تكون واشنطن بصدد إحياء سياسة الهيمنة على الجزيرة، ضمن رؤية أوسع لإعادة تقسيم العالم إلى مناطق نفوذ.",
+      "link": "https://www.aljazeera.net/politics/2027/1/2/%d9%83%d9%88%d8%a8%d8%a7-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%aa%d8%b1%d9%85%d8%a8-%d8%b9%d9%88%d8%af%d8%a9-%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d9%87%d9%8a%d9%85%d9%86%d8%a9",
+      "image": "",
+      "publishedAt": "2027-01-02T00:34:38.000Z",
+      "publishedMs": 1798850078000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
+      "id": "c9130f036ddca1",
+      "title": "مقتل 29 عنصرا من جماعة مسلحة في قصف للجيش الكولومبي",
+      "summary": "أعلن الرئيس الكولومبي مقتل 29 عنصرا من جماعة مسلحة متهمة بتهريب المخدرات، في أكبر حصيلة للغارات الجوية التي أمر بها منذ توليه السلطة، وسط تصاعد للعنف في البلاد.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d9%85%d9%82%d8%aa%d9%84-29-%d8%b9%d9%86%d8%b5%d8%b1%d8%a7-%d9%85%d9%86-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d9%85%d8%b3%d9%84%d8%ad%d8%a9-%d9%81%d9%8a-%d9%82%d8%b5%d9%81-%d9%84%d9%84%d8%ac%d9%8a%d8%b4",
+      "image": "",
+      "publishedAt": "2027-01-02T00:29:00.000Z",
+      "publishedMs": 1798849740000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "39e70a643981e6",
+      "title": "\"حلف حقيقي\".. مسميات العملية الأمريكية والإسرائيلية ضد إيران ودلالاتها",
+      "summary": "بين نصوص توراتية وألفاظ ملحمية، حملت أسماء العمليات في المواجهة بين إيران وأمريكا وإسرائيل رسائل سياسية ودينية، وكان آخرها \"حلف حقيقي\" للهجوم المشترك الجديد ضد إيران الليلة.",
+      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a3%d8%ad%d8%af%d8%ab%d9%87%d8%a7-%d8%ad%d9%84%d9%81-%d8%ad%d9%82%d9%8a%d9%82%d9%8a-%d9%85%d8%b3%d9%85%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa",
+      "image": "",
+      "publishedAt": "2027-01-02T00:28:32.000Z",
+      "publishedMs": 1798849712000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "أخبار"
+    },
+    {
+      "id": "a0bf914493a389",
+      "title": "هل يصمد الاقتصاد الإيراني أمام تجدد الحرب؟",
+      "summary": "انكماش اقتصادي يتجاوز 10% وتضخم يقترب من 95% وتراجع حاد في الإيرادات النفطية، فإلى متى يستطيع اقتصاد إيران تحمل الحرب والحصار؟",
+      "link": "https://www.aljazeera.net/ebusiness/2027/1/2/%d9%87%d9%84-%d9%8a%d8%b5%d9%85%d8%af-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d8%a3%d9%85%d8%a7%d9%85-%d8%aa%d8%ac%d8%af%d8%af",
+      "image": "",
+      "publishedAt": "2027-01-02T00:27:59.000Z",
+      "publishedMs": 1798849679000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "economy",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": "اقتصاد"
+    },
+    {
       "id": "173b1b8dc831d5",
       "title": "مصادر تكشف لـCNN تفاصيل الضربات الأمريكية والإسرائيلية الجديدة على إيران",
       "summary": "كشفت 5 مصادر مطلعة لشبكةCNN أن الضربات العسكرية المشتركة التي تشنها الولايات المتحدة وإسرائيل على إيران من المتوقع أن تكون عمليةً مستمرةً تمتد لعدة أيام.",
@@ -632,28 +867,10 @@
       "rawCategory": "عربي ودولي"
     },
     {
-      "id": "e8addd52e687b9",
-      "title": "أول تعليق لترامب عن الغارات الجديدة على إيران",
-      "summary": "أعلن الرئيس الأمريكي دونالد ترامب، السبت، أن بلاده شنت هجوماً على إيران، مستخدمةً الصواريخ والطائرات والمسيرات.",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/us-president-trump-says-country-struck-the-islamic-republic-of-iran",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354257.jpg",
-      "publishedAt": "2027-01-01T23:36:46.000Z",
-      "publishedMs": 1798846606000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "07cd419948d710",
-      "title": "خامنئي ووحيدي وقاليباف.. قائمة اغتيالات تضم أبرز قادة إيران",
-      "summary": "كشفت صحيفة \"نيويورك تايمز\" الأميركية تفاصيل عن استهداف المرشد الأعلى الإيراني مجتبنى خامنئي وقادة آخرين بارزين، في وقت مبكر من صباح السبت.",
-      "link": "https://www.skynewsarabia.com/middle-east/1915160-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%88%D9%88%D8%AD%D9%8A%D8%AF%D9%8A-%D9%88%D9%82%D8%A7%D9%84%D9%8A%D8%A8%D8%A7%D9%81-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B6%D9%85-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%82%D8%A7%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "id": "f0f7826ce20ce0",
+      "title": "من خامنئي إلى قاليباف.. هؤلاء أبرز قادة إيران \"المستهدفين\"",
+      "summary": "كشفت صحيفة \"نيويورك تايمز\" الأميركية تفاصيل عن استهداف المرشد الأعلى الإيراني مجتبنى خامنئي إلى جانب أبرز قادة إيران، في وقت مبكر من صباح السبت.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915160-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%82%D8%A7%D9%84%D9%8A%D8%A8%D8%A7%D9%81-%D9%87%D8%A4%D9%84%D8%A7%D8%A1-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%82%D8%A7%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D9%8A%D9%86",
       "image": "",
       "publishedAt": "2027-01-01T23:26:08.000Z",
       "publishedMs": 1798845968000,
@@ -704,24 +921,6 @@
       "rawCategory": ""
     },
     {
-      "id": "3a16be6c29445c",
-      "title": "مصدران لـCNN: أمريكا وإسرائيل تشنان غارات جديدة على إيران",
-      "summary": "ذكر مصدران مطلعان، لشبكة CNN، السبت، أن الولايات المتحدة وإسرائيل بدأتا في شن غارات جديدة داخل إيران -وهي المرة الأولى منذ أكثر من 3 أشهر- في تصعيد كبير ينذر بإعادة إشعال الصراع القائم منذ فترة طويلة.",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/us-and-israel-launch-renewed-airstrikes-against-iran-sources-say",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354256.jpg",
-      "publishedAt": "2027-01-01T23:14:41.000Z",
-      "publishedMs": 1798845281000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
       "id": "64d3a07acded07",
       "title": "بعد استئناف الضربات على إيران.. ردود فعل دولية مطالبة بالتهدئة والديمقراطيون يتوعدون ترمب",
       "summary": "دعت السعودية وبريطانيا إلى وقف التصعيد الجاري بين الولايات المتحدة وإيران والعودة إلى المسار الدبلوماسي، في حين انتقد أعضاء ديمقراطيون في مجلس الشيوخ الأمريكي استئناف الهجمات على إيران.",
@@ -740,9 +939,9 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "3bb1a4c2c9dcde",
-      "title": "أنباء عن محاولة اغتيال مجتبى خامنئي.. ماذا نعرف حتى الآن؟",
-      "summary": "تتصاعد التساؤلات بشأن مصير المرشد الإيراني مجتبى خامنئي، بعدما ذكرت تقارير أمريكية وإسرائيلية أنه كان المستهدف بالقصف على مدينة مشهد في بداية الضربات الحالية على إيران.",
+      "id": "e05b78f01b9d9e",
+      "title": "أنباء عن محاولة اغتيال مجتبى خامنئي.. ماذا نعرف عنها حتى الآن؟",
+      "summary": "تتصاعد التساؤلات بشأن مصير المرشد الإيراني مجتبى خامنئي، بعدما ذكرت تقارير أمريكية وإسرائيلية أنه كان المستهدَف بالقصف على مدينة مشهد في بداية الضربات الحالية على إيران.",
       "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a3%d9%86%d8%a8%d8%a7%d8%a1-%d8%b9%d9%86-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a9-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d9%85%d8%ac%d8%aa%d8%a8%d9%89-%d8%ae%d8%a7%d9%85%d9%86%d8%a6%d9%8a",
       "image": "",
       "publishedAt": "2027-01-01T23:06:33.000Z",
@@ -801,13 +1000,12 @@
       "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_8185,h_4604,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354254.jpg",
       "publishedAt": "2027-01-01T22:49:41.000Z",
       "publishedMs": 1798843781000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
+      "sourceId": "cnn-sport",
+      "sourceName": "CNN — رياضة",
+      "sourceShort": "CNN رياضة",
+      "sourceColor": "#4d7c0f",
       "category": "sport",
       "categories": [
-        "world",
         "sport",
         "tech"
       ],
@@ -830,24 +1028,6 @@
         "world"
       ],
       "rawCategory": "أخبار"
-    },
-    {
-      "id": "a5b51bd21710da",
-      "title": "وكالة إيرانية: سماع دوي انفجارات في مدينة مشهد.. والسبب \"غير معروف\"",
-      "summary": "أفادت وكالة \"فارس\" الإيرانية للأنباء شبه رسمية و\"الحرس الثوري\"، بسماع دوي انفجارات في مدينة مشهد الواقعة شمال شرقي البلاد، وذلك في الساعات الأولى من صباح السبت.",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/explosions-heard-in-mashhad-iran-cause-unknown-fars",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354255.jpg",
-      "publishedAt": "2027-01-01T22:42:15.000Z",
-      "publishedMs": 1798843335000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "ef3b532262b524",
@@ -888,7 +1068,7 @@
     {
       "id": "4f68ccd91c2533",
       "title": "ما الذي نعرفه حتى الآن عن الهجوم الأمريكي الإسرائيلي على إيران؟",
-      "summary": "استأنفت واشنطن وتل أبيب هجماتهما على إيران التي أعلنت بدء الرد، وسط تهديدات أمريكية بتدمير منشآت الطاقة الإيرانية، وإغلاق مجالات جوية بالمنطقة، وتحركات ديمقراطية في الكونغرس لإنهاء الحرب.",
+      "summary": "استأنفت واشنطن وتل أبيب هجماتهما على إيران التي أعلنت بدء الرد، وسط تهديدات أمريكية بتدمير منشآت الطاقة الإيرانية، وإغلاق مجالات جوية بالمنطقة، وتحركات للديمقراطيين في الكونغرس لإنهاء الحرب.",
       "link": "https://www.aljazeera.net/news/2027/1/2/%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%86%d8%b9%d8%b1%d9%81%d9%87-%d8%ad%d8%aa%d9%89-%d8%a7%d9%84%d8%a2%d9%86-%d8%b9%d9%86-%d8%a7%d9%84%d9%87%d8%ac%d9%88%d9%85",
       "image": "",
       "publishedAt": "2027-01-01T22:32:47.000Z",
@@ -940,9 +1120,9 @@
       "rawCategory": ""
     },
     {
-      "id": "2ef8739df8773f",
-      "title": "إيران تطلق دفعات صاروخية باتجاه إسرائيل وأول تصريح لآيزنكوت بعد الهجمات",
-      "summary": "تعرضت إسرائيل لموجات من الصواريخ الإيرانية في أول رد من طهران على الهجمات الأمريكية الإسرائيلية على مدن إيرانية، وسط أنباء عن استهداف المرشد الإيراني.",
+      "id": "76753a9dc21750",
+      "title": "موجات صاروخية إيرانية متتالية على إسرائيل واستنفار في المستشفيات",
+      "summary": "أعلن الإسعاف الإسرائيلي إصابة 59 شخصا بجروح \"أثناء توجههم إلى الملاجئ\" على إثر إطلاق إيران موجات من الصواريخ، وسط دويّ صفارات الإنذار في مناطق واسعة، شملت تل أبيب الكبرى والقدس ومناطق في وسط البلاد.",
       "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d8%aa%d8%b4%d9%86-%d9%87%d8%ac%d9%88%d9%85%d8%a7-%d9%88%d8%a7%d8%b3%d8%b9%d8%a7-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86",
       "image": "",
       "publishedAt": "2027-01-01T22:07:44.000Z",
@@ -993,24 +1173,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "5bbcabccc53bfe",
-      "title": "بعدما وصفها بأنها \"تتصرف بشكل سيئ\".. اجتماع \"مرتقب\" لترامب مع إدارته بشأن إيران",
-      "summary": "من المتوقع أن يجتمع الرئيس الأمريكي دونالد ترامب مجدداً، الجمعة، مع كبار أعضاء فريقه للأمن القومي، حيث يدرس إمكانية استئناف الحرب على إيران، وفقاً لمسؤول أمريكي.",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/trump-expected-to-meet-with-senior-officials-to-discuss-next-steps",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354250.jpg",
-      "publishedAt": "2027-01-01T21:52:48.000Z",
-      "publishedMs": 1798840368000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "ec1d2412ed853f",
@@ -1123,25 +1285,6 @@
       "rawCategory": "أمريكا"
     },
     {
-      "id": "f29db6294ccea1",
-      "title": "الجيش الأميركي يوزع عملات إيرانية مشفرة على جنوده",
-      "summary": "كشف الجيش الأميركي، الخميس، عن مصادرة أصول من عملات إيرانية مشفرة وتوزيعها على جنود تابعين له ومتضررين من الهجمات الإرهابية.",
-      "link": "https://www.skynewsarabia.com/middle-east/1915053-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D9%88%D8%B2%D8%B9-%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%B4%D9%81%D8%B1%D8%A9-%D8%AC%D9%86%D9%88%D8%AF%D9%87",
-      "image": "",
-      "publishedAt": "2027-01-01T21:00:12.000Z",
-      "publishedMs": 1798837212000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "e56e227184ae2a",
       "title": "اتفاق مبدئي وعقبتان أمام استحواذ تركي آل الشيخ على ديربي كاونتي",
       "summary": "تزايد الاستثمار العربي في أندية إنجلترا، فبعد سيتي ونيوكاسل، يأتي الدور على نادي دربي كاونتي",
@@ -1198,61 +1341,6 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "9bfa52d69016b9",
-      "title": "لأول مرة منذ توليه السلطة.. القائمة المشتركة العربية تدين آيزنكوت بسبب \"جرائم غزة\"",
-      "summary": "أدانت القائمة المشتركة في الكنيست \"استمرار جرائم الاحتلال الإسرائيلي في غزة\"، وحمّلت حكومة غادي آيزنكوت كامل المسؤولية عنها، في أول إدانة من نوعها منذ تشكيل الحكومة في ديسمبر/كانون الأول المنصرم.",
-      "link": "https://www.aljazeera.net/news/2027/1/2/%d9%84%d8%a3%d9%88%d9%84-%d9%85%d8%b1%d8%a9-%d9%85%d9%86%d8%b0-%d8%aa%d9%88%d9%84%d9%8a%d9%87-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%a6%d9%85%d8%a9",
-      "image": "",
-      "publishedAt": "2027-01-01T20:10:13.000Z",
-      "publishedMs": 1798834213000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "f55790551b25ad",
-      "title": "ممداني خاض الانتخابات بوعود كبيرة.. فماذا حقق منها حتى الآن؟",
-      "summary": "قالت نيويورك تايمز إن ممداني تعهد عند فوزه بإحداث تغيير واسع في حياة سكانها، مستندا إلى خطاب الأمل والتغيير ورؤية طموحة لما يمكن تحقيقه، لكن عقبات مالية وسياسية فرضت عليه التراجع عن بعض تعهداته.",
-      "link": "https://www.aljazeera.net/politics/2027/1/2/%d9%85%d8%a7%d9%85%d8%af%d8%a7%d9%86%d9%8a-%d8%ae%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a8%d9%88%d8%b9%d9%88%d8%af-%d9%83%d8%a8%d9%8a%d8%b1%d8%a9",
-      "image": "",
-      "publishedAt": "2027-01-01T20:10:03.000Z",
-      "publishedMs": 1798834203000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياسة"
-    },
-    {
-      "id": "f581fdf327b615",
-      "title": "\"لا أعرف أين هو\".. اختفاء مهاجم هال سيتي 13 يوما يثير حيرة مدربه",
-      "summary": "لكل فريق لائحته الداخلية التي تنظم عمل الأجهزة الإدارية والفنية وتفرض على اللاعبين بنودا يجب احترامها والالتزام بها، لكن ماذا لو غاب لاعب عن الفريق لأكثر من أسبوعين؟",
-      "link": "https://www.aljazeera.net/sport/2027/1/2/%d9%81%d8%a7%d8%a8%d9%8a%d9%86%d9%8a%d9%88-%d9%81%d8%a7%d8%b2-%d8%b3%d9%8a%d8%b1%d8%ba%d8%a7%d9%8a-%d9%8a%d8%a7%d9%83%d9%8a%d8%b1%d9%88%d9%81%d9%8a%d8%aa%d8%b4",
-      "image": "",
-      "publishedAt": "2027-01-01T20:00:00.000Z",
-      "publishedMs": 1798833600000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "sport",
-      "categories": [
-        "world",
-        "sport"
-      ],
-      "rawCategory": "رياضة"
-    },
-    {
       "id": "a90a24fed3ccd8",
       "title": "السعودية وتركيا ومصر في اجتماع إقليمي في طهران، وبريطانيا تسحب موظفيها من إيران كإجراء احترازي",
       "summary": "الاجتماع بين 6 دول من الإقليم، يأتي في وقت تتصاعد فيه التوترات، والمخاوف من تجدد المواجهة العسكرية بين إيران والولايات المتحدة",
@@ -1289,25 +1377,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "e495b97b10ed7c",
-      "title": "\"إيكواس\" تبدأ تطبيق نظام التنقل بين دولها ببطاقة الهوية",
-      "summary": "بدأت مجموعة دول غرب أفريقيا (إيكواس) تطبيق قرار يسمح لمواطنيها بالتنقل فيما بين دولها ببطاقة الهوية الرقمية عوضا عن جواز السفر، رغم وجود خلافات مع بعض دول منطقة الساحل الأفريقي.",
-      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a5%d9%8a%d9%83%d9%88%d8%a7%d8%b3-%d8%aa%d8%a8%d8%af%d8%a3-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d8%aa%d9%86%d9%82%d9%84-%d8%a8%d9%8a%d9%86",
-      "image": "",
-      "publishedAt": "2027-01-01T19:52:08.000Z",
-      "publishedMs": 1798833128000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world",
-        "tech"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
       "id": "1c1100ea2500c1",
       "title": "من هو لاعب ماميلودي صنداونز الذي فارق الحياة بعد إصابة في ملعب التدريب؟",
       "summary": "أعلن نادي ماميلودي صنداونز الجنوب إفريقي عبر حساباته في منصات التواصل الاجتماعي، الجمعة، وفاة لاعبه البرازيلي آرثر ساليس عن عمر يناهز 24 عامًا.",
@@ -1333,32 +1402,13 @@
       "image": "",
       "publishedAt": "2027-01-01T19:23:22.000Z",
       "publishedMs": 1798831402000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
+      "sourceId": "skynews-sport",
+      "sourceName": "سكاي نيوز — رياضة",
+      "sourceShort": "سكاي رياضة",
+      "sourceColor": "#15803d",
+      "category": "sport",
       "categories": [
-        "world",
         "sport"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "e05e098070249d",
-      "title": "فرنسا تستقبل 2027 بعاصفة وإنذارات حمراء",
-      "summary": "تبدأ فرنسا عام 2027 بأحوال جوية قاسية مع عاصفة تضرب جزءا كبيرا من البلد، لا سيما الغرب ترافقها رياح عاتية وتساقطات غزيرة وثلوج في الجبال.",
-      "link": "https://www.skynewsarabia.com/world/1915134-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-2027-%D8%A8%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D9%88%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1",
-      "image": "",
-      "publishedAt": "2027-01-01T19:20:26.000Z",
-      "publishedMs": 1798831226000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -1939,25 +1989,6 @@
       "category": "world",
       "categories": [
         "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "d47c9950775fa4",
-      "title": "\"على الديمقراطيين كبح جماح ترامب قبل فوات الأوان\" - جولة الصحف",
-      "summary": "دعوات للديمقراطيين لكبح جماح ترامب في شن الحروب؛ ودراسة تبحث في أسباب تراجع المزاج في أول أيام السنة؛ وتساؤلات حول كيفية الحفاظ على إنسانيتنا في عصر الذكاء الاصطناعي ...",
-      "link": "https://www.bbc.com/arabic/articles/cw622nm56x61o",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e807/live/fe9326e0-05db-11f2-8a05-a59d269f810f.jpg",
-      "publishedAt": "2027-01-01T11:27:01.000Z",
-      "publishedMs": 1798802821000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world",
-        "tech"
       ],
       "rawCategory": ""
     },
@@ -3452,12 +3483,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 190,
+    "all": 192,
     "iraq": 15,
     "world": 94,
     "economy": 26,
-    "sport": 54,
-    "tech": 31
+    "sport": 53,
+    "tech": 29
   },
   "sources": [
     {
@@ -3472,8 +3503,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 823,
-        "checkedAt": "2027-01-02T03:18:06.076Z",
+        "latencyMs": 359,
+        "checkedAt": "2027-01-02T04:19:44.480Z",
         "error": null
       }
     },
@@ -3489,8 +3520,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 282,
-        "checkedAt": "2027-01-02T03:18:05.579Z",
+        "latencyMs": 163,
+        "checkedAt": "2027-01-02T04:19:44.362Z",
         "error": null
       }
     },
@@ -3506,8 +3537,8 @@
       "status": {
         "ok": true,
         "count": 15,
-        "latencyMs": 286,
-        "checkedAt": "2027-01-02T03:18:05.585Z",
+        "latencyMs": 229,
+        "checkedAt": "2027-01-02T04:19:44.429Z",
         "error": null
       }
     },
@@ -3523,8 +3554,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 516,
-        "checkedAt": "2027-01-02T03:18:05.816Z",
+        "latencyMs": 504,
+        "checkedAt": "2027-01-02T04:19:44.705Z",
         "error": null
       }
     },
@@ -3540,8 +3571,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 553,
-        "checkedAt": "2027-01-02T03:18:05.854Z",
+        "latencyMs": 173,
+        "checkedAt": "2027-01-02T04:19:44.374Z",
         "error": null
       }
     },
@@ -3557,8 +3588,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 428,
-        "checkedAt": "2027-01-02T03:18:05.730Z",
+        "latencyMs": 130,
+        "checkedAt": "2027-01-02T04:19:44.332Z",
         "error": null
       }
     },
@@ -3574,8 +3605,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 580,
-        "checkedAt": "2027-01-02T03:18:05.883Z",
+        "latencyMs": 314,
+        "checkedAt": "2027-01-02T04:19:44.517Z",
         "error": null
       }
     },
@@ -3591,8 +3622,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 583,
-        "checkedAt": "2027-01-02T03:18:05.887Z",
+        "latencyMs": 180,
+        "checkedAt": "2027-01-02T04:19:44.383Z",
         "error": null
       }
     },
@@ -3608,8 +3639,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 619,
-        "checkedAt": "2027-01-02T03:18:05.924Z",
+        "latencyMs": 165,
+        "checkedAt": "2027-01-02T04:19:44.369Z",
         "error": null
       }
     },
@@ -3625,8 +3656,8 @@
       "status": {
         "ok": true,
         "count": 7,
-        "latencyMs": 647,
-        "checkedAt": "2027-01-02T03:18:05.954Z",
+        "latencyMs": 176,
+        "checkedAt": "2027-01-02T04:19:44.381Z",
         "error": null
       }
     },
@@ -3642,8 +3673,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 527,
-        "checkedAt": "2027-01-02T03:18:05.834Z",
+        "latencyMs": 171,
+        "checkedAt": "2027-01-02T04:19:44.377Z",
         "error": null
       }
     },
@@ -3659,14 +3690,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 717,
-        "checkedAt": "2027-01-02T03:18:06.025Z",
+        "latencyMs": 327,
+        "checkedAt": "2027-01-02T04:19:44.533Z",
         "error": null
       }
     }
   ],
-  "totalAll": 190,
-  "lastUpdated": "2027-01-02T03:18:06.077Z",
+  "totalAll": 192,
+  "lastUpdated": "2027-01-02T04:19:44.706Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
