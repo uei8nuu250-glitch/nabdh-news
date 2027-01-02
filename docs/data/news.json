@@ -6,8 +6,8 @@
       "summary": "أعلن الرئيس الأمريكي دونالد ترامب وإسرائيل شنّ هجوم عسكري جديد ضد إيران، فيما أكدت طهران أن قواتها المسلحة بدأت رداً عسكرياً وصفته بالساحق والحاسم.",
       "link": "https://www.bbc.co.uk/arabic/live/c60rr108y98nt",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dec7/live/02047d70-066c-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2027-01-02T08:06:50.911Z",
-      "publishedMs": 1798877210911,
+      "publishedAt": "2027-01-02T08:56:32.474Z",
+      "publishedMs": 1798880192474,
       "sourceId": "bbc-arabic",
       "sourceName": "BBC عربي",
       "sourceShort": "BBC عربي",
@@ -17,6 +17,169 @@
         "world"
       ],
       "rawCategory": ""
+    },
+    {
+      "id": "df5d2f30a44e9c",
+      "title": "في جنوب إفريقيا.. مصوّرة توثّق الطفولة في منطقة تحت وطأة العصابات والعنف",
+      "summary": "في منطقة كيب فلاتس بجنوب إفريقيا، تظهر بهجة الطفولة في صور التُقطت تحت وطأة العصابات، وذلك في كتاب لورا باناك الجديد بعنوان \"Crossings\".",
+      "link": "https://arabic.cnn.com/style/article/2027/01/02/child-school-south-africa-cape-flats-laura-pannack-crossings",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/11/26/images/351035.jpg",
+      "publishedAt": "2027-01-02T08:53:35.000Z",
+      "publishedMs": 1798880015000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "ستايل"
+    },
+    {
+      "id": "cf614067c35e04",
+      "title": "إسرائيل تؤكد استهداف مجتبى خامنئي وتنتظر نتائج العملية",
+      "summary": "أعلن الجيش الإسرائيلي، السبت، استهداف المرشد الأعلى الإيراني مجتبى خامنئي، في ضربة جوية استهدفت مدينة مشهد شمال شرقي إيران، مؤكدا أنه يتابع نتائج الهجوم.",
+      "link": "https://www.skynewsarabia.com/world/1915239-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%A4%D9%83%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%AC%D8%AA%D8%A8%D9%89-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%88%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9",
+      "image": "",
+      "publishedAt": "2027-01-02T08:50:57.000Z",
+      "publishedMs": 1798879857000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "ff3c8ba3a46bb5",
+      "title": "بنحو 440 صاروخاً، لماذا تصاعدت وتيرة الاستهدافات الإيرانية للأردن؟",
+      "summary": "نفى وزير الخارجية وشؤون المغتربين الأردني أيمن الصفدي، في أكثر من مناسبة، وجود قواعد أمريكية في المملكة، مؤكداً في الوقت نفسه وجود قوات أمريكية في قواعد عسكرية أردنية بموجب اتفاقيات بين البلدين.",
+      "link": "https://www.bbc.com/arabic/articles/c23x1ggg2m8o",
+      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/b31c/live/f50a3c50-af71-11f1-aafc-c90fa48bb0ed.jpg",
+      "publishedAt": "2027-01-02T08:46:49.000Z",
+      "publishedMs": 1798879609000,
+      "sourceId": "bbc-arabic",
+      "sourceName": "BBC عربي",
+      "sourceShort": "BBC عربي",
+      "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "3933ffab607df0",
+      "title": "مراسلنا :تجدد القصف الجوي في تلعفر واللطيفية واستهداف مواقع للحشد الشعبي",
+      "summary": "بغداد اليوم - بغداد أفاد مراسلنا، اليوم السبت، بتعرض عدة مواقع في قضاء تلعفر بمحافظة نينوى لقصف جوي، بالتزامن مع استهداف اللواء 27 في الحشد الشعبي بقصف جوي في منطقة اللطيفية جنوبي العاصمة بغداد. وأضاف أن المعلومات الأولية تشير إلى وقوع الاستهدافين في ظل…",
+      "link": "https://baghdadtoday.news/308538-.html",
+      "image": "",
+      "publishedAt": "2027-01-02T08:33:16.000Z",
+      "publishedMs": 1798878796000,
+      "sourceId": "baghdad-today",
+      "sourceName": "بغداد اليوم",
+      "sourceShort": "بغداد اليوم",
+      "sourceColor": "#1d4ed8",
+      "category": "iraq",
+      "categories": [
+        "iraq"
+      ],
+      "rawCategory": "أمن"
+    },
+    {
+      "id": "a87a43aea0a683",
+      "title": "ASB Capital تدخل السوق القطرية عبر إصدار صكوك بمليار دولار",
+      "summary": "أعلنت ASB Capital، وهي شركة لإدارة الأصول والثروات تتجاوز قيمة الأصول المُدارة لديها 10 مليارات دولار أميركي، عن توليها دور مدير رئيسي مشترك ومدير مشترك لسجل الاكتتاب لإصدار صكوك ذات أولوية غير مضمونة لأجل خمس سنوات، بقيمة 500 مليون دولار أميركي، لصالح…",
+      "link": "https://www.skynewsarabia.com/business/1915237-asb-capital-%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%B5%D9%83%D9%88%D9%83-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
+      "image": "",
+      "publishedAt": "2027-01-02T08:31:20.000Z",
+      "publishedMs": 1798878680000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "8303fae328ddd0",
+      "title": "كيف رد رئيس إيران وعراقجي على الضربات الأمريكية والإسرائيلية الجديدة؟",
+      "summary": "تعهّد عدد من كبار المسؤولين السياسيين الإيرانيين، السبت، برد قوي على الضربات الأمريكية- الإسرائيلية الجديدة التي استهدفت البلاد.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/iran-will-not-bow-down-after-new-strikes-leaders-say",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_302,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354314.jpg",
+      "publishedAt": "2027-01-02T08:19:05.000Z",
+      "publishedMs": 1798877945000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "5cc6f11147a047",
+      "title": "لماذا اختار ترامب الساعات الأولى من 2027 لضرب إيران؟",
+      "summary": "قبل يومين فقط من انتقال السيطرة على الكونغرس الأميركي إلى خصومه الديمقراطيين، أعطى الرئيس دونالد ترامب الضوء الأخضر لواحدة من أعنف موجات القصف التي تعرضت لها إيران، منذ اندلاع الحرب قبل 10 أشهر.",
+      "link": "https://www.skynewsarabia.com/world/1915227-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-2027-%D9%84%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "image": "",
+      "publishedAt": "2027-01-02T08:15:28.000Z",
+      "publishedMs": 1798877728000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "bd7fbc472ffe17",
+      "title": "لهجة ألمان تكساس الفريدة تواجه خطر الاندثار.. ما السبب؟",
+      "summary": "يسعى أستاذ في جامعة تكساس إلى إنقاذ لهجة محلية مهددة بالاندثار من طيّ النسيان. تعرّفوا إلى المجتمع الذي يقف وراء مشروعه.",
+      "link": "https://arabic.cnn.com/travel/article/2027/01/02/speaking-texas-german-dying-language",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_151,w_2996,h_1685,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/15/images/352752.jpg",
+      "publishedAt": "2027-01-02T08:13:27.000Z",
+      "publishedMs": 1798877607000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "سياحة"
+    },
+    {
+      "id": "80d6f0b3696bc1",
+      "title": "استشهاد مصور من الفرات وإصابة إعلاميين من العراقية والعهد في كربلاء",
+      "summary": "بغداد اليوم - بغداد في خضم تصاعد الهجمات الجوية والانفجارات التي شهدتها عدة محافظات عراقية، تعرض عدد من الإعلاميين في محافظة كربلاء إلى حادث أثناء تأدية واجبهم الميداني، أسفر عن استشهاد مصور من قناة الفرات وإصابة مراسلين ومصورين من قناتي العراقية والعهد.…",
+      "link": "https://baghdadtoday.news/308537-.html",
+      "image": "",
+      "publishedAt": "2027-01-02T08:06:14.000Z",
+      "publishedMs": 1798877174000,
+      "sourceId": "baghdad-today",
+      "sourceName": "بغداد اليوم",
+      "sourceShort": "بغداد اليوم",
+      "sourceColor": "#1d4ed8",
+      "category": "iraq",
+      "categories": [
+        "iraq"
+      ],
+      "rawCategory": "محليات"
     },
     {
       "id": "f6e1de6d663852",
@@ -636,6 +799,24 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
+      "id": "4c0b420a392be3",
+      "title": "لماذا تزداد النوبات القلبية في بداية العام الجديد؟",
+      "summary": "حتى في البلدان التي تستقبل العام الجديد صيفا، ترتفع الوفيات القلبية خلال موسم الأعياد. فما علاقة السهر والطعام والانفعالات بهذه الظاهرة؟ ومتى تستدعي الأعراض طلب الإسعاف؟",
+      "link": "https://www.aljazeera.net/health/2027/1/2/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b2%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%86%d9%88%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d9%84%d8%a8%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a8%d8%af%d8%a7%d9%8a%d8%a9",
+      "image": "",
+      "publishedAt": "2027-01-02T05:30:00.000Z",
+      "publishedMs": 1798867800000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "صحة"
+    },
+    {
       "id": "18249a93e944aa",
       "title": "إيران تطالب بعقد اجتماع طارئ لمجلس الأمن الدولي",
       "summary": "طالبت إيران، السبت، بعقد اجتماع طارئ لمجلس الأمن الدولي، لبحث الهجمات العسكرية التي شنتها الولايات المتحدة وإسرائيل على أراضيها.",
@@ -690,24 +871,6 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "921f1275b560c6",
-      "title": "بركان كيلاويا في هاواي يبهر العالم مجدداً.. شاهد كيف قذف الحمم إلى ارتفاع 198 متراً",
-      "summary": "مشهد بركاني جديد في هاواي، بعدما قذف بركان كيلاويا نوافير من الحمم البركانية إلى ارتفاعات شاهقة وصلت حدّ 198 مترًا، في أحدث حلقة من ثوران مستمر منذ ديسمبر/كانون الأول 2024. وحذّرت السلطات المواطنين من تساقط الشظايا البركانية قرب أحد الطرق.",
-      "link": "https://arabic.cnn.com/travel/video/2027/01/02/v208036-hawai-kilauea-volcano-eruption",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354251.jpg",
-      "publishedAt": "2027-01-02T05:12:34.000Z",
-      "publishedMs": 1798866754000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "سياحة"
-    },
-    {
       "id": "2cd565720d0d4b",
       "title": "تجدد الحرب على إيران: ضربة أمريكية بقنبلة شديدة التدمير ومصير المرشد مجتبى خامنئي مجهول",
       "summary": "استأنفت الولايات المتحدة وإسرائيل، السبت، عملياتهما العسكرية الواسعة ضد إيران بعد أشهر من جهود دبلوماسية لم تفض إلى اتفاق ينهي الحرب، فيما ردت طهران بهجمات استهدفت إسرائيل ودولا خليجية عدة. وأكد الرئيس الأمريكي دونالد ترامب استخدام قنبلة ذات قدرة تدميرية…",
@@ -726,22 +889,41 @@
       "rawCategory": "الشرق الأوسط"
     },
     {
-      "id": "423b68e953a9b6",
-      "title": "إطلالات نساء عائلة ترامب في ليلة رأس السنة.. هل كانت ميلانيا الأكثر أناقة؟",
-      "summary": "استقبلت السيدة الأمريكية الأولى ميلانيا ترامب العام 2027 بإطلالة القميص الأبيض والسروال المعدني، خلال احتفال ليلة رأس السنة في منتجع مارالاغو. وإلى جانبها، اختارت زوجات أبناء ترامب تصاميم سيطر عليها الترتر والألوان الاحتفالية.",
-      "link": "https://arabic.cnn.com/style/article/2027/01/02/melania-trump-and-the-familys-new-years-eve-looks",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354242.jpg",
-      "publishedAt": "2027-01-02T05:05:49.000Z",
-      "publishedMs": 1798866349000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
+      "id": "1ff27fae14911b",
+      "title": "بين جحيم السجون وحرب الأرزاق.. هكذا يدخل الأسرى الفلسطينيون عام 2027",
+      "summary": "من التجويع والقمع داخل السجون إلى مصادرة المركبات والأموال بعد الإفراج، تتواصل معاناة الأسرى الفلسطينيين، في ملاحقة لا تنتهي بمغادرة المعتقل، كما تكشف شهادة أسير محرر ومعطيات مختصين.",
+      "link": "https://www.aljazeera.net/politics/2027/1/2/%d8%a7%d9%84%d8%a3%d8%b3%d8%b1%d9%89-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d9%8a%d9%86-%d8%aa%d8%ac%d9%88%d9%8a%d8%b9-%d9%85%d8%b5%d8%a7%d8%af%d8%b1%d8%a9",
+      "image": "",
+      "publishedAt": "2027-01-02T05:04:32.000Z",
+      "publishedMs": 1798866272000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
       "category": "world",
       "categories": [
         "world"
       ],
-      "rawCategory": "ستايل"
+      "rawCategory": "سياسة"
+    },
+    {
+      "id": "29ba567aed2498",
+      "title": "روبوتان من شركة تسلا يتنافسان في مباراة كرة قدم (فيديو)",
+      "summary": "نشرت شركة \"تسلا\" أول فيديو للجيل الثالث من روبوتها \"أوبتيموس\"، وفيه روبوتان يلعبان كرة قدم.",
+      "link": "https://www.aljazeera.net/sport/2027/1/2/%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d9%86-%d9%85%d9%86-%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d8%b3%d9%84%d8%a7-%d9%8a%d8%aa%d9%86%d8%a7%d9%81%d8%b3%d8%a7%d9%86-%d9%81%d9%8a",
+      "image": "",
+      "publishedAt": "2027-01-02T05:04:00.000Z",
+      "publishedMs": 1798866240000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "sport",
+      "categories": [
+        "world",
+        "sport"
+      ],
+      "rawCategory": "رياضة"
     },
     {
       "id": "c895cc4eee4860",
@@ -778,24 +960,6 @@
         "world"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "bc65659e849f9e",
-      "title": "مصادر تكشف لـCNN مدة العملية الأمريكية الإسرائيلية ضد إيران",
-      "summary": "من المتوقع أن تكون الضربات العسكرية المشتركة بين الولايات المتحدة وإسرائيل في إيران عمليةً ممتدةً تستمر لعدة أيام، وذلك وفقاً لما ذكره 5 مصادر مطلعة على الأمر لشبكة CNN",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/joint-us-israeli-strikes-on-iran-expected-to-continue-for-several-days",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354292.jpg",
-      "publishedAt": "2027-01-02T05:01:09.000Z",
-      "publishedMs": 1798866069000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "103376f8bfee45",
@@ -890,9 +1054,9 @@
       "rawCategory": "سياسة"
     },
     {
-      "id": "cbfa14ca212459",
-      "title": "العملات المشفرة تهوي مع تجدد حرب إيران وبتكوين دون 47 ألف دولار",
-      "summary": "هوت العملات المشفرة مع تجدد الحرب على إيران، لتفقد السوق أكثر من 70 مليار دولار من قيمتها خلال 24 ساعة، وسط تراجع البيتكوين دون 47 ألف دولار وتصاعد مخاوف المستثمرين.",
+      "id": "ffabdf8d539b60",
+      "title": "العملات المشفرة تهوي مع تجدد حرب إيران وبيتكوين دون 47 ألف دولار",
+      "summary": "هوت العملات المشفرة مع تجدد الحرب على إيران، لتفقد السوق أكثر من 70 مليار دولار من قيمتها خلال 24 ساعة، وسط تراجع البيتكوين إلى ما دون 47 ألف دولار وتصاعد مخاوف المستثمرين.",
       "link": "https://www.aljazeera.net/ebusiness/2027/1/2/%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d8%aa%d9%87%d9%88%d9%8a-%d9%85%d8%b9-%d8%aa%d8%ac%d8%af%d8%af-%d8%ad%d8%b1%d8%a8-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86",
       "image": "",
       "publishedAt": "2027-01-02T04:49:58.000Z",
@@ -925,42 +1089,6 @@
         "world"
       ],
       "rawCategory": "أخبار"
-    },
-    {
-      "id": "718ebdae524281",
-      "title": "خامنئي في مرمى النار و\"أم القنابل\" تدخل الحرب",
-      "summary": "افتتح الرئيس الأميركي دونالد ترامب العام الجديد بهجوم عسكري واسع على إيران، استهدف المرشد مجتبى خامنئي وقيادات عسكرية ومنشآت استراتيجية، وسط تهديدات بتدمير قطاعات حيوية من الاقتصاد الإيراني، وتحذيرات من حرب قد تطول.",
-      "link": "https://www.skynewsarabia.com/world/1915193-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%85%D8%B1%D9%85%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%88-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
-      "image": "",
-      "publishedAt": "2027-01-02T04:44:20.000Z",
-      "publishedMs": 1798865060000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "ff9e060e3a4e2e",
-      "title": "انقطاع الإنترنت في إيران بعد الهجوم الأميركي الإسرائيلي",
-      "summary": "تشهد إيران انقطاعا شبه تام في الإنترنت، السبت، تزامنا مع شن الولايات المتحدة وإسرائيل موجة من الضربات.",
-      "link": "https://www.skynewsarabia.com/middle-east/1915196-%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
-      "image": "",
-      "publishedAt": "2027-01-02T04:39:33.000Z",
-      "publishedMs": 1798864773000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "0ed18a5ae4a892",
@@ -1054,24 +1182,6 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "f65bfac6271f9c",
-      "title": "البحرين تعلن التصدي لاعتداءات جوية إيرانية",
-      "summary": "أعلنت القيادة العامة لقوة دفاع البحرين أن منظومات الدفاع الجوية تصدت واعترضت ودمرت عددا من الاعتداءات الجوية الإيرانية الغادرة، السبت.",
-      "link": "https://www.skynewsarabia.com/middle-east/1915185-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
-      "image": "",
-      "publishedAt": "2027-01-02T03:49:24.000Z",
-      "publishedMs": 1798861764000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "4e82dbf36c0b7c",
       "title": "شاهد.. أضرار في جسر أرومية بعد ضربات أمريكية وإسرائيلية غرب إيران",
       "summary": "تظهر مشاهد متداولة نقلتها شاشة الجزيرة الآن أضرارا بجسر أعلى بحيرة أرومية في محافظة أذربيجان الشرقية شمال غرب إيران.",
@@ -1090,9 +1200,9 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "aa39d59162020e",
-      "title": "بين التبرير والتشكيك.. ترمب يكشف وثائق استخباراتية بشأن دوافع ضرب إيران",
-      "summary": "الرئيس الأمريكي دونالد ترمب يحث الكونغرس والعالم على الاطلاع على المعلومات الاستخبارية التي رفعت عنها السرية مؤخرا.",
+      "id": "12ad5da6b2bdc6",
+      "title": "بين التبرير والتشكيك.. ترمب يكشف وثائق استخبارية بشأن دوافع ضرب إيران",
+      "summary": "حث الرئيس الأمريكي دونالد ترمب الكونغرس والعالم على الاطلاع على المعلومات الاستخبارية التي رُفعت عنها السرية مؤخرا، والتي تتهم طهران بتوسيع نطاق مخططاتها لاستهداف مسؤولين ومصالح أمريكية.",
       "link": "https://www.aljazeera.net/news/2027/1/2/%d8%b9%d8%a7%d8%ac%d9%84-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a3%d8%ad%d8%ab-%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%88%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d8%b9%d9%84%d9%89",
       "image": "",
       "publishedAt": "2027-01-02T03:20:57.000Z",
@@ -1105,7 +1215,7 @@
       "categories": [
         "world"
       ],
-      "rawCategory": "أخبار"
+      "rawCategory": "سياسة"
     },
     {
       "id": "9f31ae8fd68e6f",
@@ -1179,62 +1289,6 @@
         "world"
       ],
       "rawCategory": "موسوعة"
-    },
-    {
-      "id": "abb1e4cc8aec86",
-      "title": "الحرس الثوري الإيراني: حظر رسو ناقلات النفط بموانئ الخليج وبحر عمان مساء اليوم",
-      "summary": "حظر الحرس الثوري الإيراني رسو ناقلات النفط في موانئ الخليج وبحر عمان، متوعدا باستهداف السفن المخالفة ونقاط التحميل، وسط مخاوف من اضطراب إمدادات الطاقة العالمية وارتفاع أسعار الخام.",
-      "link": "https://www.aljazeera.net/ebusiness/2027/1/2/%d8%a7%d9%84%d8%ad%d8%b1%d8%b3-%d8%a7%d9%84%d8%ab%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d8%b1%d8%b3%d9%88-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa",
-      "image": "",
-      "publishedAt": "2027-01-02T02:47:15.000Z",
-      "publishedMs": 1798858035000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
-    },
-    {
-      "id": "bd0423f535190a",
-      "title": "دون قيود جغرافية.. إيران تتوعد بضربات مدمرة للولايات المتحدة وإسرائيل وحلفائهما",
-      "summary": "بالتزامن مع إطلاق صواريخ باتجاه إسرائيل، هددت طهران بتوسيع نطاق ردها على الهجمات الأمريكية والإسرائيلية، فيما طلبت عقد جلسة طارئة لمجلس الأمن الدولي.",
-      "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d8%b3%d9%86%d8%b1%d8%af-%d8%a8%d8%b6%d8%b1%d8%a8%d8%a7%d8%aa-%d9%85%d8%af%d9%85%d8%b1%d8%a9",
-      "image": "",
-      "publishedAt": "2027-01-02T02:06:33.000Z",
-      "publishedMs": 1798855593000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "9070b061fa6e12",
-      "title": "ما تأثير تجدد الحرب على اقتصادات الخليج؟",
-      "summary": "بعد عام من الخسائر وتوقعات بنمو يتجاوز 9%، تواجه اقتصادات الخليج مجددا مخاطر تعطل صادرات الطاقة وتراجع السياحة والاستثمارات الأجنبية.",
-      "link": "https://www.aljazeera.net/ebusiness/2027/1/2/%d9%85%d8%a7-%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%aa%d8%ac%d8%af%d8%af-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d8%a7%d8%aa",
-      "image": "",
-      "publishedAt": "2027-01-02T01:55:37.000Z",
-      "publishedMs": 1798854937000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
     },
     {
       "id": "2249a163190e6c",
@@ -1343,42 +1397,6 @@
         "iraq"
       ],
       "rawCategory": "أمن"
-    },
-    {
-      "id": "7f28078e8968ee",
-      "title": "التلفزيون الإيراني: استخدام عدد كبير من الصواريخ في الموجة الأولى من الهجوم",
-      "summary": "بغداد اليوم - أعلن التلفزيون الإيراني استخدام عدد كبير من الصواريخ خلال الموجة الأولى من الهجوم باتجاه الأراضي المحتلة، في إطار الرد الإيراني على الهجوم العسكري الأمريكي الإسرائيلي الذي استهدف إيران. ولم يكشف التلفزيون الإيراني عن العدد الدقيق للصواريخ أو…",
-      "link": "https://baghdadtoday.news/308528-.html",
-      "image": "",
-      "publishedAt": "2027-01-01T23:38:59.000Z",
-      "publishedMs": 1798846739000,
-      "sourceId": "baghdad-today",
-      "sourceName": "بغداد اليوم",
-      "sourceShort": "بغداد اليوم",
-      "sourceColor": "#1d4ed8",
-      "category": "iraq",
-      "categories": [
-        "iraq"
-      ],
-      "rawCategory": "عربي ودولي"
-    },
-    {
-      "id": "bcf244606d7850",
-      "title": "إيران تعلن إطلاق الموجة الأولى من الصواريخ باتجاه الأراضي المحتلة - عاجل",
-      "summary": "بغداد اليوم - متابعات أعلنت إيران إطلاق الموجة الأولى من الصواريخ باتجاه الأراضي المحتلة، في إطار ردها على الهجوم العسكري الأمريكي الإسرائيلي الذي استهدف أراضيها، وسط تصاعد المواجهة العسكرية واتساع نطاق التوتر في المنطقة. ولم تتضح حتى الآن تفاصيل بشأن…",
-      "link": "https://baghdadtoday.news/308527-.html",
-      "image": "",
-      "publishedAt": "2027-01-01T23:37:09.000Z",
-      "publishedMs": 1798846629000,
-      "sourceId": "baghdad-today",
-      "sourceName": "بغداد اليوم",
-      "sourceShort": "بغداد اليوم",
-      "sourceColor": "#1d4ed8",
-      "category": "iraq",
-      "categories": [
-        "iraq"
-      ],
-      "rawCategory": "عربي ودولي"
     },
     {
       "id": "bd1d6db5771a24",
@@ -2592,25 +2610,6 @@
       "rawCategory": ""
     },
     {
-      "id": "da53890d615e27",
-      "title": "أين تتجه ثروات كبار المستثمرين في 2027؟",
-      "summary": "يعيد أثرى مستثمري العالم رسم خريطة محافظهم الاستثمارية لعام 2027 وسط مشهد اقتصادي تحكمه معادلة دقيقة، قوامها الحفاظ على حضور فاعل في طفرة الذكاء الاصطناعي، دون السماح لقطاع التكنولوجيا بالهيمنة الكاملة على الثروات أو تعريضها لهزات التقييمات المبالغ فيها.",
-      "link": "https://www.skynewsarabia.com/business/1914325-%D8%AA%D8%AA%D8%AC%D9%87-%D8%AB%D8%B1%D9%88%D8%A7%D8%AA-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AB%D9%85%D8%B1%D9%8A%D9%86-2027",
-      "image": "",
-      "publishedAt": "2026-12-31T07:50:00.000Z",
-      "publishedMs": 1798703400000,
-      "sourceId": "skynews-business",
-      "sourceName": "سكاي نيوز — اقتصاد",
-      "sourceShort": "سكاي اقتصاد",
-      "sourceColor": "#0f766e",
-      "category": "economy",
-      "categories": [
-        "economy",
-        "tech"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "358215dd5eaa09",
       "title": "التعرض للشمس.. فوائد محتملة ومخاطر لا يمكن تجاهلها",
       "summary": "كشفت دراسة بريطانية عن ارتباط زيادة التعرض لأشعة الشمس بانخفاض معدلات الوفاة وتغيرات في مؤشرات الالتهاب والتمثيل الغذائي، لكنها رصدت في الوقت نفسه ارتفاع خطر الإصابة بسرطان الجلد، مما يثير تساؤلات بشأن كيفية تحقيق التوازن بين الفوائد المحتملة والمخاطر الصحية.",
@@ -3247,24 +3246,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "4361345269b648",
-      "title": "إلى أين تتجه التوترات الحدودية بين السودان وإثيوبيا؟",
-      "summary": "تبلورت الاتهامات العلنية من جانب الحكومة السودانية لإثيوبيا بالتورط في دعم قوات الدعم السريع مطلع عام 2026.",
-      "link": "https://www.bbc.com/arabic/articles/crjww4w7z7e8o",
-      "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/471a/live/bf91c7d0-02f2-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-28T19:42:55.000Z",
-      "publishedMs": 1798486975000,
-      "sourceId": "bbc-arabic",
-      "sourceName": "BBC عربي",
-      "sourceShort": "BBC عربي",
-      "sourceColor": "#b42318",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "8d294996af8626",
       "title": "\"أوقفوا الحروب\".. رونالدو يوجه رسالة لقادة العالم من حفل جوائز غلوب سوكر",
       "summary": "فاز النجم البرتغالي كريستيانو رونالدو بجائزة \"الأعظم\" خلال حفل توزيع جوائز غلوب سوكر، في فندق \"أتلانتس النخلة\" بمدينة دبي الإماراتية، الاثنين.",
@@ -3484,12 +3465,12 @@
     }
   ],
   "categoryCounts": {
-    "all": 192,
+    "all": 191,
     "iraq": 14,
     "world": 94,
-    "economy": 30,
-    "sport": 50,
-    "tech": 30
+    "economy": 28,
+    "sport": 51,
+    "tech": 29
   },
   "sources": [
     {
@@ -3504,8 +3485,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 519,
-        "checkedAt": "2027-01-02T08:06:51.190Z",
+        "latencyMs": 695,
+        "checkedAt": "2027-01-02T08:56:32.603Z",
         "error": null
       }
     },
@@ -3521,8 +3502,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 246,
-        "checkedAt": "2027-01-02T08:06:50.952Z",
+        "latencyMs": 219,
+        "checkedAt": "2027-01-02T08:56:32.261Z",
         "error": null
       }
     },
@@ -3538,8 +3519,8 @@
       "status": {
         "ok": true,
         "count": 15,
-        "latencyMs": 213,
-        "checkedAt": "2027-01-02T08:06:50.920Z",
+        "latencyMs": 433,
+        "checkedAt": "2027-01-02T08:56:32.475Z",
         "error": null
       }
     },
@@ -3555,8 +3536,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 217,
-        "checkedAt": "2027-01-02T08:06:50.925Z",
+        "latencyMs": 517,
+        "checkedAt": "2027-01-02T08:56:32.560Z",
         "error": null
       }
     },
@@ -3572,8 +3553,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 344,
-        "checkedAt": "2027-01-02T08:06:51.053Z",
+        "latencyMs": 411,
+        "checkedAt": "2027-01-02T08:56:32.455Z",
         "error": null
       }
     },
@@ -3589,8 +3570,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 254,
-        "checkedAt": "2027-01-02T08:06:50.964Z",
+        "latencyMs": 373,
+        "checkedAt": "2027-01-02T08:56:32.417Z",
         "error": null
       }
     },
@@ -3606,8 +3587,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 331,
-        "checkedAt": "2027-01-02T08:06:51.041Z",
+        "latencyMs": 415,
+        "checkedAt": "2027-01-02T08:56:32.460Z",
         "error": null
       }
     },
@@ -3623,8 +3604,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 355,
-        "checkedAt": "2027-01-02T08:06:51.066Z",
+        "latencyMs": 535,
+        "checkedAt": "2027-01-02T08:56:32.580Z",
         "error": null
       }
     },
@@ -3640,8 +3621,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 370,
-        "checkedAt": "2027-01-02T08:06:51.082Z",
+        "latencyMs": 586,
+        "checkedAt": "2027-01-02T08:56:32.632Z",
         "error": null
       }
     },
@@ -3657,8 +3638,8 @@
       "status": {
         "ok": true,
         "count": 7,
-        "latencyMs": 362,
-        "checkedAt": "2027-01-02T08:06:51.075Z",
+        "latencyMs": 406,
+        "checkedAt": "2027-01-02T08:56:32.453Z",
         "error": null
       }
     },
@@ -3674,8 +3655,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 320,
-        "checkedAt": "2027-01-02T08:06:51.034Z",
+        "latencyMs": 404,
+        "checkedAt": "2027-01-02T08:56:32.451Z",
         "error": null
       }
     },
@@ -3691,14 +3672,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 364,
-        "checkedAt": "2027-01-02T08:06:51.078Z",
+        "latencyMs": 578,
+        "checkedAt": "2027-01-02T08:56:32.626Z",
         "error": null
       }
     }
   ],
-  "totalAll": 192,
-  "lastUpdated": "2027-01-02T08:06:51.190Z",
+  "totalAll": 191,
+  "lastUpdated": "2027-01-02T08:56:32.633Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
