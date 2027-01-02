@@ -3,15 +3,160 @@
     {
       "id": "93f5a00a8520e9",
       "title": "هجمات متبادلة بين الولايات المتحدة وإسرائيل وإيران، وترامب يرجح مقتل مجتبى خامنئي",
-      "summary": "أعلن الرئيس الأمريكي دونالد ترامب وإسرائيل شنّ هجوم عسكري جديد ضد إيران، فيما أكدت طهران أن قواتها المسلحة بدأت رداً عسكرياً وصفته بالساحق والحاسم.",
+      "summary": "الولايات المتحدة وإسرائيل تشنان ضربات جديدة واسعة النطاق على إيران استهدفت كبار المسؤولين، واستدعت ردوداً انتقامية من طهران، ما أعاد إشعال الحرب التي اندلعت قبل نحو عام في الشرق الأوسط",
       "link": "https://www.bbc.co.uk/arabic/live/c60rr108y98nt",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dec7/live/02047d70-066c-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2027-01-02T09:36:55.410Z",
-      "publishedMs": 1798882615410,
+      "publishedAt": "2027-01-02T10:17:06.495Z",
+      "publishedMs": 1798885026495,
       "sourceId": "bbc-arabic",
       "sourceName": "BBC عربي",
       "sourceShort": "BBC عربي",
       "sourceColor": "#b42318",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "fb1fe6c63ce46c",
+      "title": "جزيرة ألور البركانية.. ملاذ للشعاب المرجانية في قلب مثلث المرجان",
+      "summary": "على مدى ست سنوات، جاب عالِما الأحياء البحرية ومصوّرا الحياة البرية، كريستينا ميترماير وبول نيكلين، الشعاب المرجانية حول العالم، في رحلة استخدما خلالها التصوير الفوتوغرافي والأفلام لتوثيق المحيطات وتسليط الضوء على سبل حمايتها.",
+      "link": "https://arabic.cnn.com/science-and-health/article/2027/01/02/coral-triangle-reefs-mittermeier-nicklen-c2e-spc",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/09/images/352307.jpg",
+      "publishedAt": "2027-01-02T10:15:19.000Z",
+      "publishedMs": 1798884919000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "tech",
+      "categories": [
+        "world",
+        "tech"
+      ],
+      "rawCategory": "علوم وصحة"
+    },
+    {
+      "id": "a8a879cee29aad",
+      "title": "السيد الصدر يرفض استهداف الجيش والحشد ويحذر من استخدام أجواء العراق للاعتداء على الدول",
+      "summary": "بغداد اليوم - بغداد رفض زعيم التيار الوطني الشيعي السيد مقتدى الصدر، استهداف الجيش العراقي والحشد الشعبي ومقراتهما، داعياً الحكومة إلى الوقوف بحزم إزاء هذه التجاوزات وفق الطرق الدولية المعمول بها. وقال الصدر، في بيان تلقته \"بغداد اليوم\"، إن استهداف الجيش…",
+      "link": "https://baghdadtoday.news/308542-.html",
+      "image": "",
+      "publishedAt": "2027-01-02T10:10:44.000Z",
+      "publishedMs": 1798884644000,
+      "sourceId": "baghdad-today",
+      "sourceName": "بغداد اليوم",
+      "sourceShort": "بغداد اليوم",
+      "sourceColor": "#1d4ed8",
+      "category": "iraq",
+      "categories": [
+        "iraq"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
+      "id": "23c227871575a2",
+      "title": "أبوظبي.. إصابة شخص إثر اعتراض مسيرة",
+      "summary": "أعلن مكتب أبوظبي الإعلامي، السبت، إصابة شخص من الجنسية الهندية، إثر اعتراض الدفاعات الجوية بنجاح طائرة مسيرة، وسقوط شظايا في أحد المزارع بمنطقة السمحة في الإمارة.",
+      "link": "https://www.skynewsarabia.com/world/1915254-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B4%D8%AE%D8%B5-%D8%A5%D8%AB%D8%B1-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9",
+      "image": "",
+      "publishedAt": "2027-01-02T10:09:15.000Z",
+      "publishedMs": 1798884555000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "98a30efc85607c",
+      "title": "مسؤول إيراني لـCNN: الضربات الأمريكية تهدف إلى \"صرف الانتباه\" عن إخفاقات ترامب",
+      "summary": "اتهم مسؤول إيراني كبير الرئيس الأمريكي دونالد ترامب بشن ضربات جديدة على إيران لتجنب التعامل مع ما وصفه المسؤول بإخفاقات في السياسة الداخلية لإدارة ترامب.",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/us-strikes-trumps-failings-iranian-official",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354321.jpg",
+      "publishedAt": "2027-01-02T10:07:07.000Z",
+      "publishedMs": 1798884427000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "e91dc0dfcc2f87",
+      "title": "الإمارات تدين العدوان الإيراني وتحتفظ بحق الرد",
+      "summary": "أعربت دولة الإمارات العربية المتحدة عن إدانتها الشديدة للعدوان الإيراني الغادر على الدولة باستخدام الصواريخ الباليستية التي تم التعامل معها من قبل أنظمة الدفاع الجوي، وذلك في تصعيد خطير يمثّل انتهاكاً صارخاً لسيادة الدولة وأمنها واستقرارها، وتهديداً…",
+      "link": "https://www.skynewsarabia.com/middle-east/1915253-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D8%AA%D8%AD%D8%AA%D9%81%D8%B8-%D8%A8%D8%AD%D9%82-%D8%A7%D9%84%D8%B1%D8%AF",
+      "image": "",
+      "publishedAt": "2027-01-02T09:48:15.000Z",
+      "publishedMs": 1798883295000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": ""
+    },
+    {
+      "id": "774336ccee7eec",
+      "title": "الإطار التنسيقي بعد القصف: العراق يحتفظ بحقه في الرد دبلوماسياً وقانونياً",
+      "summary": "بغداد اليوم - بغداد أدان الإطار التنسيقي، اليوم السبت، القصف الأمريكي والإسرائيلي الذي استهدف مواقع مدنية ومقار رسمية للقوات الأمنية في عدد من المحافظات العراقية، معتبراً إياه انتهاكاً لسيادة البلاد وخرقاً للأعراف والمواثيق الدولية. وذكر الإطار في بيان…",
+      "link": "https://baghdadtoday.news/308541-.html",
+      "image": "",
+      "publishedAt": "2027-01-02T09:42:00.000Z",
+      "publishedMs": 1798882920000,
+      "sourceId": "baghdad-today",
+      "sourceName": "بغداد اليوم",
+      "sourceShort": "بغداد اليوم",
+      "sourceColor": "#1d4ed8",
+      "category": "iraq",
+      "categories": [
+        "iraq"
+      ],
+      "rawCategory": "سياسة"
+    },
+    {
+      "id": "e2d7008c6e4104",
+      "title": "وكالة إيرانية: مقتل وزير علوم سابق كانت له صلات بأبحاث الأسلحة النووية في البلاد",
+      "summary": "أعلنت وكالة \"تسنيم\" الإيرانية شبه الرسمية، مقتل كامران دانشجو، وزير العلوم الإيراني الأسبق -الذي يُعتقد أنه كان على صلة وثيقة ببرامج البلاد المتعلقة بتطوير الأسلحة النووية والصواريخ- وذلك في أحدث موجة من الضربات",
+      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/former-iran-science-minister-ties-to-countrys-nuclear-weapons-research-killed",
+      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_123,w_5992,h_3370,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354320.jpg",
+      "publishedAt": "2027-01-02T09:38:27.000Z",
+      "publishedMs": 1798882707000,
+      "sourceId": "cnn-arabic",
+      "sourceName": "CNN بالعربية",
+      "sourceShort": "CNN عربية",
+      "sourceColor": "#be123c",
+      "category": "world",
+      "categories": [
+        "world"
+      ],
+      "rawCategory": "الشرق الأوسط"
+    },
+    {
+      "id": "e7af28d86c7f1d",
+      "title": "التصعيد مع إيران يربك حركة الطيران في الشرق الأوسط",
+      "summary": "شهدت حركة الطيران المدني في الشرق الأوسط اضطرابات واسعة، السبت، عقب استئناف الولايات المتحدة وإسرائيل ضرباتهما العسكرية ضد إيران، والرد الإيراني عليها، وما أعقب ذلك من إغلاق مجالات جوية ومطارات في عدد من دول المنطقة، وتعليق رحلات جوية إلى عدة وجهات.",
+      "link": "https://www.skynewsarabia.com/middle-east/1915252-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D8%B1%D8%A8%D9%83-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "image": "",
+      "publishedAt": "2027-01-02T09:37:35.000Z",
+      "publishedMs": 1798882655000,
+      "sourceId": "skynews",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceShort": "سكاي نيوز",
+      "sourceColor": "#991b1b",
       "category": "world",
       "categories": [
         "world"
@@ -743,22 +888,22 @@
       "rawCategory": "علوم وصحة"
     },
     {
-      "id": "d1473503c490e9",
-      "title": "مكتب أبوظبي الإعلامي يعلن إصابة شخص بسقوط شظايا",
-      "summary": "أعلن مكتب أبوظبي الإعلامي إصابة شخص من الجنسية النيبالية، ووقوع أضرار مادية بسيطة، جراء سقوط شظايا على مبنى إداري تابع لإحدى الشركات.",
-      "link": "https://www.skynewsarabia.com/middle-east/1915208-%D9%85%D9%83%D8%AA%D8%A8-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B4%D8%AE%D8%B5-%D8%A8%D8%B3%D9%82%D9%88%D8%B7-%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7",
+      "id": "243d2d79d18e93",
+      "title": "ألينا فرنانديز.. ابنة كاسترو على شاشات الغرب",
+      "summary": "هي ابنة فيديل كاسترو، لكنها ليست امتدادا له. خرجت من ظل الرجل الذي أراد لكوبا وجها واحدا، لتحمل في المنفى وجها آخر لوطن لا يغادر الذاكرة، مهما ابتعدت عنه المسافات حسب الإعلام الغربي الذي يحتفي بها.",
+      "link": "https://www.aljazeera.net/politics/2027/1/2/%d8%a3%d9%84%d9%8a%d9%86%d8%a7-%d9%81%d8%b1%d9%86%d8%a7%d9%86%d8%af%d9%8a%d8%b2-%d8%a7%d8%a8%d9%86%d8%a9-%d9%83%d8%a7%d8%b3%d8%aa%d8%b1%d9%88-%d8%b9%d9%84%d9%89-%d8%b4%d8%a7%d8%b4%d8%a7%d8%aa",
       "image": "",
-      "publishedAt": "2027-01-02T06:26:11.000Z",
-      "publishedMs": 1798871171000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
+      "publishedAt": "2027-01-02T06:29:51.000Z",
+      "publishedMs": 1798871391000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
       "category": "world",
       "categories": [
         "world"
       ],
-      "rawCategory": ""
+      "rawCategory": "سياسة"
     },
     {
       "id": "551671a5949f4b",
@@ -815,8 +960,8 @@
       "rawCategory": "أمن"
     },
     {
-      "id": "1be955d0407fd3",
-      "title": "بالتزامن مع الهجوم على إيران.. إصابة فلسطينين اثنين بشظايا صواريخ والاحتلال يغلق الأقصى",
+      "id": "9e50a926886eb3",
+      "title": "بالتزامن مع الهجوم على إيران.. إصابة فلسطينيين اثنين بشظايا صواريخ والاحتلال يغلق الأقصى",
       "summary": "أصيب فلسطيني في القدس بجروح خطيرة وآخر بجروح طفيفة نتيجة شظايا صاروخية، في وقت أغلق فيه الاحتلال المسجد الأقصى والبلدة القديمة ومعظم الحواجز العسكرية في الضفة الغربية.",
       "link": "https://www.aljazeera.net/news/2027/1/2/%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%b5%d8%a7%d9%81%d8%b1%d8%a7%d8%aa-%d8%a5%d9%86%d8%b0%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d9%82%d8%b5%d9%89-%d8%ad%d9%88%d8%a7%d8%ac%d8%b2-%d8%a5%d9%8a%d8%b1%d9%86",
       "image": "",
@@ -831,60 +976,6 @@
         "world"
       ],
       "rawCategory": "أخبار"
-    },
-    {
-      "id": "78add6f5aeed14",
-      "title": "ترامب اتخذ القرار الخميس.. مصادر لـCNN تكشف تفاصيل الهجوم الجديد على إيران",
-      "summary": "شنت الولايات المتحدة وإسرائيل ضربات عسكرية مشتركة جديدة على إيران، مساء الجمعة، استهدفت منشآت عسكرية ونووية ومواقع مرتبطة ببرامج الصواريخ والطائرات المسيّرة، وفقًا لمصادر تحدثت إلى CNN.",
-      "link": "https://arabic.cnn.com/middle-east/video/2027/01/02/v208070-us-and-israel-launch-new-strikes-against-iran-hnk-dig",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_145,w_4029,h_2266,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354301.jpg",
-      "publishedAt": "2027-01-02T06:16:29.000Z",
-      "publishedMs": 1798870589000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "bdc4c587dfb1e2",
-      "title": "مقتل جليلي وباقري كني في ضربات على إيران وهجمات تطال أكثر من 27 محافظة",
-      "summary": "بغداد اليوم - متابعة أفادت وسائل إعلام إيرانية، اليوم السبت، بمقتل سعيد جليلي، ممثل المرشد الإيراني في المجلس الأعلى للأمن القومي، وعلي باقري كني، نائب أمين المجلس، جراء الضربات الأميركية والإسرائيلية التي استهدفت إيران فجر اليوم. وذكرت وكالة \"تسنيم\"…",
-      "link": "https://baghdadtoday.news/308532-27.html",
-      "image": "",
-      "publishedAt": "2027-01-02T06:16:09.000Z",
-      "publishedMs": 1798870569000,
-      "sourceId": "baghdad-today",
-      "sourceName": "بغداد اليوم",
-      "sourceShort": "بغداد اليوم",
-      "sourceColor": "#1d4ed8",
-      "category": "iraq",
-      "categories": [
-        "iraq"
-      ],
-      "rawCategory": "عربي ودولي"
-    },
-    {
-      "id": "445546607167d1",
-      "title": "الدفاعات السعودية تعترض صاروخين باليستيين أُطلقا من إيران",
-      "summary": "أعلنت وزارة الدفاع السعودية، السبت، اعتراض وتدمير صاروخين باليستيين أُطلقا من إيران باتجاه محافظة الخرج.",
-      "link": "https://www.skynewsarabia.com/middle-east/1915203-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B1%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D9%8A%D8%B3%D8%AA%D9%8A%D9%8A%D9%86-%D8%A3%D8%B7%D9%84%D9%82%D8%A7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-      "image": "",
-      "publishedAt": "2027-01-02T06:15:08.000Z",
-      "publishedMs": 1798870508000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "1d1924367d3db4",
@@ -903,24 +994,6 @@
         "world"
       ],
       "rawCategory": "أخبار"
-    },
-    {
-      "id": "5dae4d6e297e31",
-      "title": "إسرائيل تبدأ موجة غارات جديدة على إيران",
-      "summary": "الجيش الإسرائيلي يقول إنه بدأ موجة غارات جديدة تستهدف منظومة الصواريخ الباليستية ومنظومات الدفاع الإيرانية",
-      "link": "https://www.skynewsarabia.com/middle-east/1915202-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%85%D9%88%D8%AC%D8%A9-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-      "image": "",
-      "publishedAt": "2027-01-02T06:06:44.000Z",
-      "publishedMs": 1798870004000,
-      "sourceId": "skynews",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceShort": "سكاي نيوز",
-      "sourceColor": "#991b1b",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
     },
     {
       "id": "f8834b1279e8f9",
@@ -961,43 +1034,6 @@
       "rawCategory": "تكنولوجيا"
     },
     {
-      "id": "f7f9e848d33c1e",
-      "title": "ما أسباب الشعور بالغثيان المستمر؟ أبرز الحالات وطرق التعامل معها",
-      "summary": "لا يُعد الغثيان والقيء لدى البالغين علامةً على وجود مشكلة خطيرة في الغالب. وفي معظم الحالات، لا يحتاج الشخص إلى علاجٍ خاص، إذ يمكنه الاعتناء بنفسه في المنزل حتى تتحسن حالته.",
-      "link": "https://arabic.cnn.com/science-and-health/article/2027/01/02/what-are-the-causes-of-persistent-nausea-key-conditions-and-how-to-manage-them",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2026/12/10/images/352409.jpg",
-      "publishedAt": "2027-01-02T05:56:43.000Z",
-      "publishedMs": 1798869403000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "tech",
-      "categories": [
-        "world",
-        "tech"
-      ],
-      "rawCategory": "علوم وصحة"
-    },
-    {
-      "id": "927ae7dc96d2e4",
-      "title": "الحرس الثوري يعلن ما استهدفه في الخليج بأول رد بعد الضربات الأمريكية الإسرائيلية",
-      "summary": "أفادت وسائل إعلام رسمية إيرانية بأن الحرس الثوري الإيراني زعم استهداف قواعد أمريكية في منطقة الخليج، وذلك رداً على الضربات الأمريكية-الإسرائيلية الأخيرة ضد إيران",
-      "link": "https://arabic.cnn.com/middle-east/article/2027/01/02/gulf-nations-report-intercepts-as-iran-claims-it-targeted-us-military-assets",
-      "image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_135,w_4436,h_2495,c_crop/w_1920,h_1080,c_fill,q_auto,g_center/cnnarabic/2027/01/02/images/354299.jpg",
-      "publishedAt": "2027-01-02T05:52:30.000Z",
-      "publishedMs": 1798869150000,
-      "sourceId": "cnn-arabic",
-      "sourceName": "CNN بالعربية",
-      "sourceShort": "CNN عربية",
-      "sourceColor": "#be123c",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
       "id": "d046fd7c6bbb94",
       "title": "اليمن.. إحباط هجوم حوثي بتعز وغارات جوية على 3 محافظات",
       "summary": "تتواصل المواجهات في تعز اليمنية، وسط إعلان القوات الحكومية إحباط هجوم حوثي شرقي المدينة، مقابل اتهامات حوثية للتحالف بشن غارات على مواقع في تعز وصنعاء والحديدة.",
@@ -1032,24 +1068,6 @@
         "world"
       ],
       "rawCategory": "صحة"
-    },
-    {
-      "id": "2cd565720d0d4b",
-      "title": "تجدد الحرب على إيران: ضربة أمريكية بقنبلة شديدة التدمير ومصير المرشد مجتبى خامنئي مجهول",
-      "summary": "استأنفت الولايات المتحدة وإسرائيل، السبت، عملياتهما العسكرية الواسعة ضد إيران بعد أشهر من جهود دبلوماسية لم تفض إلى اتفاق ينهي الحرب، فيما ردت طهران بهجمات استهدفت إسرائيل ودولا خليجية عدة. وأكد الرئيس الأمريكي دونالد ترامب استخدام قنبلة ذات قدرة تدميرية…",
-      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20270102-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D9%82%D9%86%D8%A8%D9%84%D8%A9-%D8%B4%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D9%88%D9%85%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AF-%D9%85%D8%AC%D8%AA%D8%A8%D9%89-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%85%D8%AC%D9%87%D9%88%D9%84",
-      "image": "https://s.france24.com/media/display/64ac3cae-065f-11f2-8a49-59ec80bf33d0/w:1024/p:16x9/2027-01-02T031932Z-1097156791-RC23KPAGLBG0-RTRMADP-3-IRAN-CRISIS.jpg",
-      "publishedAt": "2027-01-02T05:08:13.000Z",
-      "publishedMs": 1798866493000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
     },
     {
       "id": "1ff27fae14911b",
@@ -1089,25 +1107,6 @@
       "rawCategory": "رياضة"
     },
     {
-      "id": "103376f8bfee45",
-      "title": "تكلفة المعيشة بلغت ضعف الراتب 30 مرة.. كيف يدبّر السودانيون حياتهم؟",
-      "summary": "تتسع الفجوة بين دخول السودانيين وتكاليف المعيشة مع قفزة أسعار الغذاء 162% وتآكل الرواتب، مما يدفع الأسر للعمل اليومي أو الإضافي، والاستدانة، وتقليص الاحتياجات لتدبير شؤونها وسط أزمة اقتصادية خانقة.",
-      "link": "https://www.aljazeera.net/ebusiness/2027/1/2/%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d9%8a%d8%b4%d8%a9-%d8%a8%d9%84%d8%ba%d8%aa-30-%d8%b6%d8%b9%d9%81%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d8%a7%d8%aa%d8%a8-%d9%83%d9%8a%d9%81",
-      "image": "",
-      "publishedAt": "2027-01-02T05:00:00.000Z",
-      "publishedMs": 1798866000000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "economy",
-      "categories": [
-        "world",
-        "economy"
-      ],
-      "rawCategory": "اقتصاد"
-    },
-    {
       "id": "8443ef1716c19e",
       "title": "شركة \"ناقلات\".. أسطول قطر البحري العملاق لنقل الطاقة",
       "summary": "شركة مساهمة عامة قطرية تأسست عام 2004، تمتلك أحد أكبر أساطيل نقل الغاز الطبيعي المسال في العالم، وهي الذراع البحرية الرئيسية لتصدير الطاقة القطرية.",
@@ -1125,6 +1124,25 @@
         "economy"
       ],
       "rawCategory": "موسوعة"
+    },
+    {
+      "id": "103376f8bfee45",
+      "title": "تكلفة المعيشة بلغت ضعف الراتب 30 مرة.. كيف يدبّر السودانيون حياتهم؟",
+      "summary": "تتسع الفجوة بين دخول السودانيين وتكاليف المعيشة مع قفزة أسعار الغذاء 162% وتآكل الرواتب، مما يدفع الأسر للعمل اليومي أو الإضافي، والاستدانة، وتقليص الاحتياجات لتدبير شؤونها وسط أزمة اقتصادية خانقة.",
+      "link": "https://www.aljazeera.net/ebusiness/2027/1/2/%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d9%8a%d8%b4%d8%a9-%d8%a8%d9%84%d8%ba%d8%aa-30-%d8%b6%d8%b9%d9%81%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d8%a7%d8%aa%d8%a8-%d9%83%d9%8a%d9%81",
+      "image": "",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "publishedMs": 1798866000000,
+      "sourceId": "aljazeera",
+      "sourceName": "الجزيرة نت",
+      "sourceShort": "الجزيرة",
+      "sourceColor": "#c27803",
+      "category": "economy",
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "rawCategory": "اقتصاد"
     },
     {
       "id": "a808ddc7784316",
@@ -1147,7 +1165,7 @@
     {
       "id": "3b6a14c9dcc7ef",
       "title": "قصف أمريكي إسرائيلي لـ27 محافظة إيرانية وغموض بشأن مصير خامنئي",
-      "summary": "هجوم أمريكي إسرائيلي واسع النطاق شمل 27 محافظة إيرانية من أصل 31، واستهدف قيادات إيرانية ومنشآت نووية وعسكرية، وسط غموض مصير المرشد الأعلى.",
+      "summary": "شمل هجوم أمريكي إسرائيلي واسع النطاق عدد 27 من أصل 31 محافظة إيرانية، واستهدف قيادات ومنشآت نووية وعسكرية، وسط غموض مصير المرشد الأعلى.",
       "link": "https://www.aljazeera.net/news/2027/1/2/%d9%82%d8%b5%d9%81-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d9%84%d9%8027-%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%a9-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a%d8%a9",
       "image": "",
       "publishedAt": "2027-01-02T04:57:38.000Z",
@@ -1309,114 +1327,6 @@
       "rawCategory": "أخبار"
     },
     {
-      "id": "4e82dbf36c0b7c",
-      "title": "شاهد.. أضرار في جسر أرومية بعد ضربات أمريكية وإسرائيلية غرب إيران",
-      "summary": "تظهر مشاهد متداولة نقلتها شاشة الجزيرة الآن أضرارا بجسر أعلى بحيرة أرومية في محافظة أذربيجان الشرقية شمال غرب إيران.",
-      "link": "https://www.aljazeera.net/video/2027/1/2/%d8%b4%d8%a7%d9%87%d8%af-%d8%a3%d8%b6%d8%b1%d8%a7%d8%b1-%d9%81%d9%8a-%d8%ac%d8%b3%d8%b1-%d8%a3%d8%b1%d9%88%d9%85%d9%8a%d8%a9-%d8%a8%d8%b9%d8%af-%d8%b6%d8%b1%d8%a8%d8%a7%d8%aa",
-      "image": "",
-      "publishedAt": "2027-01-02T03:46:57.000Z",
-      "publishedMs": 1798861617000,
-      "sourceId": "aljazeera",
-      "sourceName": "الجزيرة نت",
-      "sourceShort": "الجزيرة",
-      "sourceColor": "#c27803",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أخبار"
-    },
-    {
-      "id": "2249a163190e6c",
-      "title": "بينها فرنسا وإيطاليا والصين.. هجمات سيبرانية تربك الخدمات",
-      "summary": "",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%88%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B1%D8%A8%D9%83-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA",
-      "image": "https://s.france24.com/media/display/8ab4abdc-062a-11f2-8182-59ec80bf33d0/w:1024/p:16x9/AR-20270101-220822-221016-CS.jpg",
-      "publishedAt": "2027-01-02T01:18:33.000Z",
-      "publishedMs": 1798852713000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "69b8539eed6b8b",
-      "title": "بريطانيا ثاني دولة في العالم تحظرالسجائر للمولودين بعد 2009",
-      "summary": "",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%AB%D8%A7%D9%86%D9%8A-%D8%AF%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D8%AD%D8%B8%D8%B1%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%A6%D8%B1-%D9%84%D9%84%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-2009",
-      "image": "https://s.france24.com/media/display/6ce608d2-0628-11f2-87be-595a5dbdf734/w:1024/p:16x9/AR-20270101-201031-201317-CS.jpg",
-      "publishedAt": "2027-01-02T01:11:53.000Z",
-      "publishedMs": 1798852313000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "1ecb11a586dd0e",
-      "title": "تأكيدا لما نشرته \"بغداد اليوم\".. اعلان رسمي لاستهداف أربعة مواقع في العراق بينها مقرات للحشد الشعبي",
-      "summary": "بغداد اليوم - بغداد أعلن مكتب القائد العام للقوات المسلحة تعرض أربعة مواقع في العراق للقصف، شملت مقرات تابعة للحشد الشعبي وموقعا دينيا، في تطورات أمنية متزامنة مع التصعيد العسكري الذي تشهده المنطقة. وأوضح المكتب أن الاستهداف طال مقر اللواء 19 في الحشد…",
-      "link": "https://baghdadtoday.news/308531-.html",
-      "image": "",
-      "publishedAt": "2027-01-02T00:43:40.000Z",
-      "publishedMs": 1798850620000,
-      "sourceId": "baghdad-today",
-      "sourceName": "بغداد اليوم",
-      "sourceShort": "بغداد اليوم",
-      "sourceColor": "#1d4ed8",
-      "category": "iraq",
-      "categories": [
-        "iraq"
-      ],
-      "rawCategory": "أمن"
-    },
-    {
-      "id": "704b11e3a77d6a",
-      "title": "هجمات سيبرانية تعطل خدمات حكومية مصرفية في عدة دول",
-      "summary": "هجمات سيبرانية تعطل خدمات حكومية مصرفية في عدة دول. كان معنا ضيفنا علي العريبي الخبير في مجال الأمن السيبراني للمنشآت الحيوية والحساسة والصناعية.",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270102-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B7%D9%84-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B9%D8%AF%D8%A9-%D8%AF%D9%88%D9%84",
-      "image": "https://s.france24.com/media/display/22069278-0628-11f2-b523-dda51d11c6f2/w:1024/p:16x9/AR-20270101-210231-210917-CS.jpg",
-      "publishedAt": "2027-01-02T00:00:08.000Z",
-      "publishedMs": 1798848008000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "bd1d6db5771a24",
-      "title": "الولايات المتحدة وإسرائيل تستأنفان ضرباتهما على إيران (إعلام أمريكي)",
-      "summary": "",
-      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20270101-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%85%D8%B4%D9%87%D8%AF-%D8%A3%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-      "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
-      "publishedAt": "2027-01-01T23:05:44.000Z",
-      "publishedMs": 1798844744000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "63284634c85367",
       "title": "كيف تفاعلت جورجينا مع عرض جماهيري لفريق النصر في \"ديربي الرياض\"؟",
       "summary": "شاركت جورجينا رودريغيز، زوجة النجم البرتغالي كريستيانو رونالدو، متابعيها في منصة إنستغرام، الجمعة، فيديو لعرض جماهيري لنادي النصر خلال مواجهة منافسه الهلال.",
@@ -1470,24 +1380,6 @@
         "sport"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "c134afd582b9d1",
-      "title": "صحيفة: واشنطن تستعد لجولة ثانية محتملة من الضربات العسكرية على كوبا",
-      "summary": "تستعد واشنطن لشن جولة جديدة من الضربات العسكرية على كوبا، وفق ما أوردته صحيفة وول ستريت جورنال نقلا عن مسؤولين أمريكيين. ويعمل البنتاغون على نشر معدات عسكرية هجومية، فيما جددت الإدارة الأمريكية مطالبها لقادة الجزيرة، بانتظار قرار من الرئيس دونالد ترامب.",
-      "link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20270101-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AC%D9%88%D9%84%D8%A9-%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%83%D9%88%D8%A8%D8%A7",
-      "image": "https://s.france24.com/media/display/d31eaa50-0574-11f2-a78c-b345180e84f4/w:1024/p:16x9/2026-12-31T154246Z-869608013-RC23JPAEZLW3-RTRMADP-3-CUBA-CRISIS.jpg",
-      "publishedAt": "2027-01-01T21:24:24.000Z",
-      "publishedMs": 1798838664000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أمريكا"
     },
     {
       "id": "a90a24fed3ccd8",
@@ -1562,24 +1454,6 @@
       "rawCategory": ""
     },
     {
-      "id": "1d0514a1804660",
-      "title": "الانهيارات الثلجية تخلف 72 قتيلا على الأقل في كشمير الهندية",
-      "summary": "خلّفت الانهيارات الثلجية في الجزء الخاضع للسيطرة الهندية من كشمير عشرات القتلى، في حصيلة مرشحة للارتفاع مع استمرار البحث عن مفقودين، بعدما شهد الإقليم الواقع في جبال الهيملايا عاصفة شتوية استثنائية، تخللتها تساقطات كثيفة للثلوج وأمطار غزيرة أعاقت جهود الإنقاذ.",
-      "link": "https://www.france24.com/ar/%D8%A2%D8%B3%D9%8A%D8%A7/20270101-%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%AC%D9%8A%D8%A9-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9",
-      "image": "https://s.france24.com/media/display/14dec534-05ab-11f2-87c9-b345180e84f4/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg",
-      "publishedAt": "2027-01-01T18:56:12.000Z",
-      "publishedMs": 1798829772000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "آسيا"
-    },
-    {
       "id": "cdcd9ecdb5f776",
       "title": "\"شركاء في كل مجد\".. نادي الاتحاد السعودي يهدي جماهيره الرقم \"1\" بمناسبة مئويته",
       "summary": "خاطب نادي الاتحاد السعودي، الجمعة، جماهيره بمناسبة قرب الاحتفال بمئوية تأسيسه في 26 ديسمبر/كانون الأول 2027، قائلا: \"أنتم أول الحكاية وأنتم امتدادها إلى الأبد\"، مضيفا أنه سيتم تعليق ارتداء القميص رقم (1) وإهداؤه لجمهوره",
@@ -1652,42 +1526,6 @@
       "rawCategory": ""
     },
     {
-      "id": "ded524388ffe41",
-      "title": "سويسرا: عائلات الضحايا والناجون يحيون الذكرى الأولى لحريق كران مونتانا",
-      "summary": "بعد عام على حريق الملهى الليلي في منتجع كران مونتانا السويسري، تجمّعت عائلات الضحايا والناجون لإحياء ذكرى 41 شخصًا قضوا في الحريق الذي أصاب أيضًا 115 آخرين، بحسب التقرير. وقرعت أجراس المنتجع في توقيت اندلاع الحريق، فيما تواصل السلطات السويسرية التحقيق…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%B3%D9%88%D9%8A%D8%B3%D8%B1%D8%A7-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AC%D9%88%D9%86-%D9%8A%D8%AD%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D8%AD%D8%B1%D9%8A%D9%82-%D9%83%D8%B1%D8%A7%D9%86-%D9%85%D9%88%D9%86%D8%AA%D8%A7%D9%86%D8%A7",
-      "image": "https://s.france24.com/media/display/f863edac-0605-11f2-a95a-59ec80bf33d0/w:1024/p:16x9/AR-20270101-161219-161404-CS.jpg",
-      "publishedAt": "2027-01-01T17:36:31.000Z",
-      "publishedMs": 1798824991000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "bb9129feec4152",
-      "title": "غزة: 15 قتيلا بينهم طفلان في غارات إسرائيلية على غزة",
-      "summary": "أفادت مصادر طبية بمقتل 15 شخصًا في غارات وقصف إسرائيلي طال مناطق متفرقة من قطاع غزة في أول أيام عام 2027. وبين القتلى سبعة أفراد من عائلة واحدة، بينهم طفلان، في حي التفاح شرقي مدينة غزة. وفي ظل نقص الغذاء والدواء وصعوبة العثور على مأوى يحمي من البرد، رسم…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%BA%D8%B2%D8%A9-15-%D9%82%D8%AA%D9%8A%D9%84%D9%8B%D8%A7-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-2027",
-      "image": "https://s.france24.com/media/display/a2df1716-0601-11f2-943c-b345180e84f4/w:1024/p:16x9/AR-20270101-160137-160308-CS.jpg",
-      "publishedAt": "2027-01-01T17:20:42.000Z",
-      "publishedMs": 1798824042000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "f450609875873f",
       "title": "فيديو: الروبوتات تدخل المستطيل الأخضر.. ماذا كشفت \"تسلا\"؟",
       "summary": "نشرت شركة \"تسلا\"، الخميس، مقطع فيديو يظهر الجيل الثالث من روبوتاتها الشبيهة بالبشر \"أوبتيموس\"، وهي تؤدي مجموعة من المهام، من بينها لعب كرة القدم.",
@@ -1703,42 +1541,6 @@
       "categories": [
         "tech",
         "sport"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "c57c1de0f58dfb",
-      "title": "أوكرانيا: كييف وموسكو تتبادلان الاتهامات بخرق هدنة رأس السنة",
-      "summary": "استقبل الأوكرانيون العام الجديد في ظل هدنة مدّتها 48 ساعة، تبادلت كييف وموسكو الاتهامات بخرقها. وجاءت الهدنة بعد هجمات أدّت إلى انقطاع الكهرباء والمياه عن مئات آلاف المنازل في أوكرانيا، وتزامنت مع عملية جديدة لتبادل الأسرى. ومن المقرّر الإفراج عن 3400 أسير…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%83%D9%8A%D9%8A%D9%81-%D9%88%D9%85%D9%88%D8%B3%D9%83%D9%88-%D8%AA%D8%AA%D8%A8%D8%A7%D8%AF%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%AE%D8%B1%D9%82-%D9%87%D8%AF%D9%86%D8%A9-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9",
-      "image": "https://s.france24.com/media/display/d1db349c-05dd-11f2-8e52-c96e65c7c051/w:1024/p:16x9/AR-20270101-131000-131145-CS.jpg",
-      "publishedAt": "2027-01-01T15:07:37.000Z",
-      "publishedMs": 1798816057000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "8b01b55b3b1314",
-      "title": "ترامب يدرس تجديد الضربات على إيران وطهران تستعدّ لاستضافة اجتماع إقليمي",
-      "summary": "بحث الرئيس الأمريكي دونالد ترامب مع كبار مستشاريه في مارالاغو الخيارات العسكرية تجاه إيران، بحسب \"نيويورك تايمز\" و\"أكسيوس\"، ولم يحسم قراره بعد. وأعلنت طهران استعدادها للتصدّي لأي هجوم جديد، فيما أفاد \"أكسيوس\" بأنها تعتزم استضافة اجتماع إقليمي لبحث خفض…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF%D9%91-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A",
-      "image": "https://s.france24.com/media/display/49d5410a-05dd-11f2-92d0-c96e65c7c051/w:1024/p:16x9/AR-20270101-120610-120808-CS.jpg",
-      "publishedAt": "2027-01-01T15:03:06.000Z",
-      "publishedMs": 1798815786000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -1759,24 +1561,6 @@
         "sport"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "b274224823cde1",
-      "title": "الضربات الأمريكية تقسم دول أمريكا اللاتينية بين مؤيد لواشنطن وداعٍ إلى احترام سيادة كوبا",
-      "summary": "تباينت مواقف دول أمريكا اللاتينية إزاء الضربات الأمريكية على كوبا، بين تأييد من حلفاء واشنطن المحافظين وتحفظ أو إدانة من حكومات أخرى. وفيما دعت دول إلى الحوار وتجنب التصعيد، شددت البرازيل والمكسيك على ضرورة احترام سيادة الجزيرة وحقها في تقرير المصير.",
-      "link": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20270101-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D9%84%D8%A7%D8%AA%D9%8A%D9%86%D9%8A%D8%A9-%D8%B1%D8%AF%D9%88%D8%AF-%D9%81%D8%B9%D9%84-%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D9%83%D9%88%D8%A8%D8%A7",
-      "image": "https://s.france24.com/media/display/1d04840c-046f-11f2-a4e9-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3JU763-v1-MidRes-VenezuelaCubaUsConflictProtest.jpg",
-      "publishedAt": "2027-01-01T14:42:09.000Z",
-      "publishedMs": 1798814529000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "أمريكا"
     },
     {
       "id": "027107b89dda40",
@@ -1811,24 +1595,6 @@
       "category": "sport",
       "categories": [
         "sport"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "e14776716eebd4",
-      "title": "غزة: ضربات إسرائيلية توقع قتلى وجرحى مع بداية العام الجديد",
-      "summary": "أفاد الصحفي رامي أبو جاموس بمقتل وإصابة عدد من الفلسطينيين في ضربات إسرائيلية طالت مناطق عدّة من قطاع غزة مع بداية العام الجديد. وقال إن من بين القتلى المسعف وليد الخليلي وأفرادًا من عائلته في حيّ التفاح شرقي مدينة غزة. وأشار إلى سقوط ضحايا أيضًا في دير…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%BA%D8%B2%D8%A9-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D9%88%D9%82%D8%B9-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
-      "image": "https://s.france24.com/media/display/a2c69ef4-05dc-11f2-ab75-b345180e84f4/w:1024/p:16x9/AR-20270101-120146-120322-CS.jpg",
-      "publishedAt": "2027-01-01T14:07:05.000Z",
-      "publishedMs": 1798812425000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
       ],
       "rawCategory": ""
     },
@@ -2033,42 +1799,6 @@
       "rawCategory": ""
     },
     {
-      "id": "9dc7ec62815e3f",
-      "title": "سياسة ترامب الخارجية في 2027: التصعيد مع إيران والتنافس مع الصين وتعثر جهود السلام في أوكرانيا",
-      "summary": "لماذا يلوّح الرئيس الأمريكي دونالد ترامب باستئناف الضربات ضد إيران، وإلى أي مدى يستطيع الكونغرس الجديد التأثير في قراراته عبر التمويل؟ من لوس أنجلوس، يناقش المحلّل السياسي توفيق طعمة خيارات واشنطن تجاه طهران، وأثر التنافس على الرقائق والمعادن النادرة في…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-2027-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%85%D8%B9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D9%81%D8%B3-%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%AA%D8%B9%D8%AB%D8%B1-%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
-      "image": "https://s.france24.com/media/display/02924be4-05c9-11f2-a3f2-dda51d11c6f2/w:1024/p:16x9/AR-20270101-081625-082438-CS.jpg",
-      "publishedAt": "2027-01-01T11:39:47.000Z",
-      "publishedMs": 1798803587000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "8cd178ea15b5c1",
-      "title": "فرنسا: عاصفة \"إيريك\" تعطّل رحلات القطارات وتلغي فعاليات رأس السنة",
-      "summary": "تضرب عاصفة \"إيريك\" مناطق واسعة من فرنسا، مع هبّات رياح قد تصل سرعتها إلى 130 كيلومترًا في الساعة على الساحل الغربي. وفي ميناء لاروشيل، ثبّتت فرق الميناء أكثر من خمسة آلاف قارب خشية انجرافها أو اصطدامها. وعلّقت السلطات رحلات قطارات في عدد من المناطق، وأغلقت…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%A5%D9%8A%D8%B1%D9%8A%D9%83-%D8%AA%D8%B9%D8%B7%D9%91%D9%84-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9",
-      "image": "https://s.france24.com/media/display/108965a2-05c9-11f2-8f46-59ec80bf33d0/w:1024/p:16x9/AR-20270101-082503-082644-CS.jpg",
-      "publishedAt": "2027-01-01T11:23:54.000Z",
-      "publishedMs": 1798802634000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
       "id": "e158f2385217ab",
       "title": "فيديو مثير للجدل في باكستان.. ومطالب بتحقيق رسمي",
       "summary": "دعا رواد على مواقع التواصل الاجتماعي السلطات الرياضية في باكستان إلى التحقيق في مقطع فيديو قالوا إنه يظهر رجلا يوجه لكمات إلى شابة ويمسك بها، مشيرين إلى أنها جويرية رحيم، التي قادت منتخب باكستان للسيدات تحت 18 عاما في هوكي الخماسيات في يوليو الماضي.",
@@ -2103,78 +1833,6 @@
         "tech"
       ],
       "rawCategory": ""
-    },
-    {
-      "id": "9c92ce2b274d1b",
-      "title": "من الشرق الأوسط إلى أوكرانيا وكوبا... هدنات هشة وحروب مفتوحة مع دخول 2027",
-      "summary": "يدخل العالم عام 2027 مثقلا بحروب لم تحسم، وهدنات هشة، وخصوم لم تفلح القوة العسكرية في إخضاعهم. واقع يكشف حدود التفوق العسكري وعجزه عن التحول إلى مكاسب سياسية مستدامة. فإيران، على الرغم من الضربات التي ألحقت بها أضرارا جسيمة، لا تزال متماسكة ومتمسكة…",
-      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20270101-2027%D8%AD%D8%B1%D9%88%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%BA%D8%B2%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC",
-      "image": "https://s.france24.com/media/display/5bd46f0e-05cc-11f2-ab9f-b345180e84f4/w:1024/p:16x9/Guerres-du-monde.jpg",
-      "publishedAt": "2027-01-01T11:14:41.000Z",
-      "publishedMs": 1798802081000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "الشرق الأوسط"
-    },
-    {
-      "id": "42068dc964f05f",
-      "title": "لبنان: إصابة أربعة عسكريين خلال احتجاجات لمناصري حزب الله في بيروت",
-      "summary": "تواصلت احتجاجات مناصري حزب الله في بيروت ليلة رأس السنة رغم إعلان الحزب سابقا تعليقها خلال العطلة. وأفاد مراسل فرانس 24 شربل عبود بإصابة أربعة عسكريين بعد إلقاء قنبلة باتجاه قوة من الجيش في شارع بلس. ويواصل الحزب تحرّكاته للضغط على الحكومة كي تتراجع عن حظر…",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
-      "image": "https://s.france24.com/media/display/2b4ad502-05c8-11f2-978a-b345180e84f4/w:1024/p:16x9/AR-20270101-080942-081205-CS.jpg",
-      "publishedAt": "2027-01-01T11:13:54.000Z",
-      "publishedMs": 1798802034000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "6b0600b67117a6",
-      "title": "كوبا: سكان هافانا يستقبلون العام الجديد وسط مخاوف من تجدد الضربات الأمريكية",
-      "summary": "بعد ثلاثة أيام على القصف الأمريكي الذي طال حي كازابلانكا في هافانا، يتفقّد السكان الأضرار التي لحقت بمنازلهم ويروون كيف تبدّلت أجواء رأس السنة.",
-      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20270101-%D9%83%D9%88%D8%A8%D8%A7-%D8%B3%D9%83%D8%A7%D9%86-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%88%D8%B3%D8%B7-%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D9%85%D9%86-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
-      "image": "https://s.france24.com/media/display/5edde8e6-05c8-11f2-b431-c96e65c7c051/w:1024/p:16x9/AR-20270101-081349-081530-CS.jpg",
-      "publishedAt": "2027-01-01T10:49:15.000Z",
-      "publishedMs": 1798800555000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": ""
-    },
-    {
-      "id": "a8407ad25188ee",
-      "title": "العاصفة إريك تقطع الكهرباء عن مئات الآلاف في فرنسا وتعطل حركة النقل",
-      "summary": "تسببت العاصفة \"إريك\" في اضطرابات واسعة بفرنسا، مع انقطاع الكهرباء عن مئات آلاف الأسر وتعطل حركة القطارات والرحلات الجوية، جراء الرياح العاتية والأمطار الغزيرة والثلوج. وأصدرت السلطات تحذيرات من الفيضانات والانهيارات الثلجية، فيما يُتوقع أن تتحرك العاصفة…",
-      "link": "https://www.france24.com/ar/%D9%81%D8%B1%D9%86%D8%B3%D8%A7/20270101-%D8%AB%D9%84%D9%88%D8%AC-%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%A5%D8%B1%D9%8A%D9%83-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%86%D9%82%D9%84-%D9%82%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA",
-      "image": "https://s.france24.com/media/display/7f8bdb4a-05f8-11f2-a385-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-HL-VDELVALLE-3431530-v1-HighRes-FranceStormEricByVincentDelValle.jpg",
-      "publishedAt": "2027-01-01T10:36:59.000Z",
-      "publishedMs": 1798799819000,
-      "sourceId": "france24",
-      "sourceName": "فرانس 24 عربي",
-      "sourceShort": "فرانس 24",
-      "sourceColor": "#0284c7",
-      "category": "world",
-      "categories": [
-        "world"
-      ],
-      "rawCategory": "فرنسا"
     },
     {
       "id": "0342c239729bb8",
@@ -3463,32 +3121,14 @@
         "sport"
       ],
       "rawCategory": "رياضة"
-    },
-    {
-      "id": "49dda124d5349d",
-      "title": "لاتسيو يتوّج بكأس السوبر الإيطالية على حساب إنتر ميلان مؤكدا طموحه في التتويج بلقب الدوري المحلي",
-      "summary": "أحرز لاتسيو لقب كأس السوبر الإيطالية لكرة القدم بفوزه على إنتر ميلان 2-1 في المباراة النهائية التي احتضنها ملعب سان سيرو الثلاثاء، مؤكدا طموحه في التتويج بلقب الدوري المحلي. وبهذا الفوز أنهى لاتسيو سبع سنوات من الانتظار، منذ تتويجه الأخير عام 2019، رافعا…",
-      "link": "https://www.france24.com/ar/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/20261223-%D9%84%D8%A7%D8%AA%D8%B3%D9%8A%D9%88-%D9%81%D9%88%D8%B2-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A5%D9%86%D8%AA%D8%B1-%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A",
-      "image": "https://s.france24.com/media/display/82e2a874-feb3-11f1-b37c-c96e65c7c051/w:1024/p:16x9/AP26356807886834.jpg",
-      "publishedAt": "2026-12-23T10:10:24.000Z",
-      "publishedMs": 1798020624000,
-      "sourceId": "france24-sport",
-      "sourceName": "فرانس 24 — رياضة",
-      "sourceShort": "فرانس 24 رياضة",
-      "sourceColor": "#166534",
-      "category": "sport",
-      "categories": [
-        "sport"
-      ],
-      "rawCategory": "رياضة"
     }
   ],
   "categoryCounts": {
-    "all": 192,
+    "all": 172,
     "iraq": 13,
-    "world": 94,
+    "world": 75,
     "economy": 29,
-    "sport": 51,
+    "sport": 50,
     "tech": 31
   },
   "sources": [
@@ -3504,8 +3144,8 @@
       "status": {
         "ok": true,
         "count": 10,
-        "latencyMs": 617,
-        "checkedAt": "2027-01-02T09:36:55.770Z",
+        "latencyMs": 647,
+        "checkedAt": "2027-01-02T10:17:06.683Z",
         "error": null
       }
     },
@@ -3521,8 +3161,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 102,
-        "checkedAt": "2027-01-02T09:36:55.285Z",
+        "latencyMs": 131,
+        "checkedAt": "2027-01-02T10:17:06.203Z",
         "error": null
       }
     },
@@ -3538,8 +3178,8 @@
       "status": {
         "ok": true,
         "count": 15,
-        "latencyMs": 227,
-        "checkedAt": "2027-01-02T09:36:55.411Z",
+        "latencyMs": 424,
+        "checkedAt": "2027-01-02T10:17:06.497Z",
         "error": null
       }
     },
@@ -3553,11 +3193,11 @@
       "enabled": true,
       "builtin": true,
       "status": {
-        "ok": true,
-        "count": 20,
-        "latencyMs": 150,
-        "checkedAt": "2027-01-02T09:36:55.335Z",
-        "error": null
+        "ok": false,
+        "count": 0,
+        "latencyMs": 97,
+        "checkedAt": "2027-01-02T10:17:06.171Z",
+        "error": "HTTP 403"
       }
     },
     {
@@ -3572,8 +3212,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 128,
-        "checkedAt": "2027-01-02T09:36:55.313Z",
+        "latencyMs": 235,
+        "checkedAt": "2027-01-02T10:17:06.310Z",
         "error": null
       }
     },
@@ -3589,8 +3229,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 136,
-        "checkedAt": "2027-01-02T09:36:55.322Z",
+        "latencyMs": 174,
+        "checkedAt": "2027-01-02T10:17:06.249Z",
         "error": null
       }
     },
@@ -3606,8 +3246,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 133,
-        "checkedAt": "2027-01-02T09:36:55.319Z",
+        "latencyMs": 254,
+        "checkedAt": "2027-01-02T10:17:06.330Z",
         "error": null
       }
     },
@@ -3623,8 +3263,8 @@
       "status": {
         "ok": true,
         "count": 2,
-        "latencyMs": 151,
-        "checkedAt": "2027-01-02T09:36:55.338Z",
+        "latencyMs": 263,
+        "checkedAt": "2027-01-02T10:17:06.340Z",
         "error": null
       }
     },
@@ -3640,8 +3280,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 146,
-        "checkedAt": "2027-01-02T09:36:55.333Z",
+        "latencyMs": 261,
+        "checkedAt": "2027-01-02T10:17:06.338Z",
         "error": null
       }
     },
@@ -3656,9 +3296,9 @@
       "builtin": true,
       "status": {
         "ok": true,
-        "count": 7,
-        "latencyMs": 162,
-        "checkedAt": "2027-01-02T09:36:55.351Z",
+        "count": 6,
+        "latencyMs": 217,
+        "checkedAt": "2027-01-02T10:17:06.296Z",
         "error": null
       }
     },
@@ -3674,8 +3314,8 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 139,
-        "checkedAt": "2027-01-02T09:36:55.328Z",
+        "latencyMs": 267,
+        "checkedAt": "2027-01-02T10:17:06.347Z",
         "error": null
       }
     },
@@ -3691,14 +3331,14 @@
       "status": {
         "ok": true,
         "count": 20,
-        "latencyMs": 348,
-        "checkedAt": "2027-01-02T09:36:55.537Z",
+        "latencyMs": 254,
+        "checkedAt": "2027-01-02T10:17:06.334Z",
         "error": null
       }
     }
   ],
-  "totalAll": 192,
-  "lastUpdated": "2027-01-02T09:36:55.771Z",
+  "totalAll": 172,
+  "lastUpdated": "2027-01-02T10:17:06.684Z",
   "serverless": true,
   "refreshIntervalSec": 60
 }
